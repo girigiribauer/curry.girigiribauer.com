@@ -46,7 +46,10 @@
   <link rel="stylesheet" href="/css/style.css">
   <meta name="google-site-verification" content="Hv81T5d68iOl4aPbcpITvWxzImcZn4eiV-t3N5No7JM" />
   {{ hugo.Generator }}
-  <script defer src="https://analytics.girigiribauer.com/script.js" data-website-id="11f4aad8-a5c7-4df2-bd66-6b45eb356528"></script>
+  {{ if not .Site.IsServer }}
+  <script defer src="https://analytics.girigiribauer.com/script.js"
+    data-website-id="11f4aad8-a5c7-4df2-bd66-6b45eb356528"></script>
+  {{ end }}
 </head>
 
 <body>
@@ -61,25 +64,14 @@
 
   <div class="footer">
     <p><strong>カレー以外の文章はすべてフィクションです。</strong></p>
-    <p>GoogleAnalytics 入ってます。なんかやばいこと書いてあるから直して欲しいなって人は <a href="https://twitter.com/girigiribauer" target="_blank" rel="noopener">@girigiribauer</a> まで</p>
+    <p>なんかやばいこと書いてあるから直して欲しいなって人は <a href="https://bsky.app/profile/girigiribauer.com" target="_blank"
+        rel="noopener">@girigiribauer.com</a> まで</p>
     <p class="links">
       <a href="/">TOP</a>
       <a href="/index.xml">RSS feed</a>
     </p>
   </div>
 
-  {{ if not .Site.IsServer }}
-  {{ with .Site.GoogleAnalytics }}
-  <script defer src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
-  <script defer>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', '{{ . }}');
-  </script>
-  {{ end }}
-  {{ end }}
   <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
   <script>
     WebFont.load({

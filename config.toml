@@ -7,7 +7,6 @@ Paginate = 100
 preserveTaxonomyNames = true
 EnableGitInfo = false
 pluralizelisttitles = false
-googleAnalytics = "UA-36767095-3"
 disableKinds = ["section", "taxonomy", "taxonomyTerm", "sitemap"]
 enableEmoji = true
 
