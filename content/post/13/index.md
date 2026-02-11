@@ -8,41 +8,41 @@ draft: false
 slug: 13
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**カレー前線北上中！ :cherry_blossom: :cherry_blossom: :cherry_blossom:**
+**カレー前線北上中！ 🌸 🌸 🌸**
 
 ---
 
 ひゃっほーう！
 
-**ひゃっほーう！ひゃっほーう！ :yum:**
+**ひゃっほーう！ひゃっほーう！ 😋**
 
 とうとう **本州** にきちゃったぜ！
 
 ---
 
-毎日 **カレー :curry:** で楽しいなー！
+毎日 **カレー 🍛** で楽しいなー！
 
 **昨日** もカレー！
 
 **今日** もカレー！！
 
-**明日もカレー！！！ :curry: :curry: :curry:**
+**明日もカレー！！！ 🍛 🍛 🍛**
 
 ---
 
-**お昼考えなくてわーい！ :hatched_chick: :hatched_chick: :hatched_chick:**
+**お昼考えなくてわーい！ 🐥 🐥 🐥**
 
 ---
 
 みんなも〜
 
-**やってみるといいぞ〜！ :muscle:**
+**やってみるといいぞ〜！ 💪**
 
 ---
 
 今日もカレーは
 
-**こいつさベイベー！ :surfer:**
+**こいつさベイベー！ 🏄**
 
 ---
 
@@ -52,15 +52,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **山口 ふくカレー！**
 
-**わーふくきたー！ :tada: :tada: :tada:**
+**わーふくきたー！ 🎉 🎉 🎉**
 
 ---
 
 **ふく祭じゃー！！**
 
-ふくふく！ :blowfish: :blowfish: わっしょい！ :blowfish: :blowfish:
+ふくふく！ 🐡 🐡 わっしょい！ 🐡 🐡
 
-わっしょい！ :blowfish: :blowfish: ふくふく！ :blowfish: :blowfish:
+わっしょい！ 🐡 🐡 ふくふく！ 🐡 🐡
 
 ---
 
@@ -70,9 +70,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **ふく** って呼ぶんだってー
 
-**いえーい！ :v: :v: :v:**
+**いえーい！ ✌️ ✌️ ✌️**
 
-**ふくをたらふく食うぞー！ :blowfish: :blowfish: :blowfish:**
+**ふくをたらふく食うぞー！ 🐡 🐡 🐡**
 
 ---
 
@@ -84,19 +84,19 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo02.jpg)
 
-**Wow! Sexy fish...!! :sparkling_heart: :fish: :sparkling_heart: :fish: :sparkling_heart:**
+**Wow! Sexy fish...!! 💖 🐟 💖 🐟 💖**
 
-パッケージ、色っぽさ〜〜〜 :sparkling_heart:
+パッケージ、色っぽさ〜〜〜 💖
 
 ---
 
 うんちく、いいよね〜
 
-**今日も読みたいよね〜 :eyeglasses:**
+**今日も読みたいよね〜 👓**
 
 ![うんちく](photo03.jpg)
 
-どれどれ〜？ :mag:
+どれどれ〜？ 🔍
 
 > 河豚本来の味に、香り・辛みが絶妙にマッチした新感覚のカレーを、
 > 河豚食解禁の地、日本一の「河豚の街・下関」からお届けします。
@@ -104,13 +104,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 おお〜っと！
 
-**河の豚って書いて、ふぐって読むんだゾ！ :star:**
+**河の豚って書いて、ふぐって読むんだゾ！ ⭐**
 
 マル幸さんが作ってるのね？
 
 生産者に感謝っ！
 
-**（びしっ） :pray: :pray: :pray:**
+**（びしっ） 🙏 🙏 🙏**
 
 ---
 
@@ -120,19 +120,19 @@ http://marukou-inc.co.jp/
 
 おお〜〜〜
 
-**こりゃ〜〜〜旨そうだ :yum:**
+**こりゃ〜〜〜旨そうだ 😋**
 
-（じゅるり・・・） :yum: :yum: :yum:
+（じゅるり・・・） 😋 😋 😋
 
 こんなん絶対うまいやん〜
 
-**うまいやつやん〜〜〜 :sunglasses:**
+**うまいやつやん〜〜〜 😎**
 
 ---
 
 他にも **美味しいもの** 、
 
-**色々ありそう** だなー :star2:
+**色々ありそう** だなー 🌟
 
 （ぽちっ）
 
@@ -150,23 +150,23 @@ https://shimonoseki.travel/spot/food.html
 
 こらー！
 
-**だじゃれをバカにしてはいけません！ :cop: :cop: :cop:**
+**だじゃれをバカにしてはいけません！ 👮 👮 👮**
 
 毎回こういうのは、
 
-**ちゃんと大人が考えてるんだからー！ :see_no_evil:**
+**ちゃんと大人が考えてるんだからー！ 🙈**
 
-だめだゾ！ :sparkles:
+だめだゾ！ ✨
 
-世の中のおじさんのダジャレもバカにしたらダメだぞ！ :cop:
+世の中のおじさんのダジャレもバカにしたらダメだぞ！ 👮
 
 ---
 
 他にどんな美味しいもの
 
-**あるのかなー？ :thinking_face:**
+**あるのかなー？ 🤔**
 
-わくわくー！ :grinning:
+わくわくー！ 😀
 
 （ぽちっ）
 
@@ -182,9 +182,9 @@ https://www.toyoura.net/charm/index.php?mode=dtl&id=6364d3f0f495b6ab9dcf8d3b5c6e
 
 **瓦そば！**
 
-有名だよね！ :laughing:
+有名だよね！ 😆
 
-**UMASOU!! :yum:**
+**UMASOU!! 😋**
 
 ---
 
@@ -192,7 +192,7 @@ https://www.toyoura.net/charm/index.php?mode=dtl&id=6364d3f0f495b6ab9dcf8d3b5c6e
 
 https://ja.wikipedia.org/wiki/%E7%93%A6%E3%81%9D%E3%81%B0
 
-む？ :thinking_face:
+む？ 🤔
 
 
 
@@ -202,17 +202,17 @@ https://ja.wikipedia.org/wiki/%E7%93%A6%E3%81%9D%E3%81%B0
 
 > 肉などを焼いて食べたという話に参考にして、1961年・・・
 
-**意外と最近だったー！！ :laughing: :laughing: :laughing:**
+**意外と最近だったー！！ 😆 😆 😆**
 
-でも **UMASOU!! :yum:** だからオッケー！
-
-・
+でも **UMASOU!! 😋** だからオッケー！
 
 ・
 
 ・
 
-こまけぇーことはいいんだよ！ :rage: :rage: :rage:
+・
+
+こまけぇーことはいいんだよ！ 😡 😡 😡
 
 ---
 
@@ -220,7 +220,7 @@ https://ja.wikipedia.org/wiki/%E7%93%A6%E3%81%9D%E3%81%B0
 
 https://www.oidemase.or.jp/about-yamaguchi/tourism/bridge/
 
-**Oh... Bridge...! :sparkles: :sparkles: :sparkles:**
+**Oh... Bridge...! ✨ ✨ ✨**
 
 なんとマニアックな・・・
 
@@ -232,7 +232,7 @@ https://www.oidemase.or.jp/about-yamaguchi/tourism/bridge/
 
 **おっ！これ見たことあるぞ！**
 
-**錦帯橋！ :sparkles: :sparkles: :sparkles:**
+**錦帯橋！ ✨ ✨ ✨**
 
 **日本三名橋** のひとつ、
 
@@ -242,9 +242,9 @@ https://www.oidemase.or.jp/about-yamaguchi/tourism/bridge/
 
 行きたい行きたいー！
 
-現地に行って見てみたいぞー！ :rage:
+現地に行って見てみたいぞー！ 😡
 
-**行きたいー行きたいぞー！ :rage: :rage: :rage:**
+**行きたいー行きたいぞー！ 😡 😡 😡**
 
 ---
 
@@ -256,9 +256,9 @@ https://www.asahishuzo.ne.jp/
 
 **だっさーーーい！**
 
-**ダッサイ！ :sake:**
+**ダッサイ！ 🍶**
 
-**獺祭ーっ！！ :sake: :sake: :sake:**
+**獺祭ーっ！！ 🍶 🍶 🍶**
 
 ---
 
@@ -270,39 +270,39 @@ https://www.asahishuzo.ne.jp/
 
 島耕作とコラボして
 
-**被災地に寄付** したんだよねーすごい・・・ :sparkles: :sparkles: :sparkles:
+**被災地に寄付** したんだよねーすごい・・・ ✨ ✨ ✨
 
-**がんばってる地元企業に敬礼っ！ :pray: :pray: :pray:**
+**がんばってる地元企業に敬礼っ！ 🙏 🙏 🙏**
 
 ---
 
-あ〜〜〜 :sake:
+あ〜〜〜 🍶
 
 飲みたい飲みたいー！
 
-現地に行って飲みたいぞー！ :sake: :heart_eyes:
+現地に行って飲みたいぞー！ 🍶 😍
 
-**飲みたいー飲みたいぞー！ :heart_eyes: :sake: :heart_eyes:**
+**飲みたいー飲みたいぞー！ 😍 🍶 😍**
 
 ---
 
 ・・・はっ！
 
-**カレーブログ** だった・・・！ :curry:
+**カレーブログ** だった・・・！ 🍛
 
 食べる場所
 
-探さなきゃー！ :mag:
+探さなきゃー！ 🔍
 
 ---
 
 どこがいいかなー
 
-どこでカレー :curry: 食べよかなー
+どこでカレー 🍛 食べよかなー
 
-**よーし！ :muscle:**
+**よーし！ 💪**
 
-**ここだー！ :dash: :dash: :dash:**
+**ここだー！ 💨 💨 💨**
 
 （ぽちっ）
 
@@ -314,7 +314,7 @@ https://www.asahishuzo.ne.jp/
 
 こら〜
 
-定番すぎるとか言わない〜 :kissing: :kissing: :kissing:
+定番すぎるとか言わない〜 😗 😗 😗
 
 おや？
 
@@ -328,7 +328,7 @@ https://www.asahishuzo.ne.jp/
 
 **関門海峡のすぐ近く**
 
-だったの？？？ :thinking_face:
+だったの？？？ 🤔
 
 ---
 
@@ -336,17 +336,17 @@ https://www.asahishuzo.ne.jp/
 
 https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
-おおー :eyes: :eyes: :eyes:
+おおー 👀 👀 👀
 
-**マジだったー :+1: :+1: :+1:**
+**マジだったー 👍 👍 👍**
 
-知らなかったー :sweat: :sweat: :sweat:
+知らなかったー 😓 😓 😓
 
 ---
 
 じゃあ今日は
 
-**壇ノ浦でカレーだぜ〜 :sunglasses: :sunglasses: :sunglasses:**
+**壇ノ浦でカレーだぜ〜 😎 😎 😎**
 
 ---
 
@@ -354,17 +354,17 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 おおー **謎の大砲** スポット！
 
-**謎コンテンツきたー！！ :alien:**
+**謎コンテンツきたー！！ 👽**
 
-**福岡 vs 山口の戦い・・・ :ocean:**
+**福岡 vs 山口の戦い・・・ 🌊**
 
 ---
 
 ここで **平家を感じながら** 食おう！
 
-平家〜 :zap:
+平家〜 ⚡
 
-**平家〜〜〜 :zap: :zap: :zap:**
+**平家〜〜〜 ⚡ ⚡ ⚡**
 
 ---
 
@@ -376,27 +376,27 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 早く食べよう・・・！
 
-**食べたい食べたい・・・！ :confounded: :confounded: :confounded:**
+**食べたい食べたい・・・！ 😖 😖 😖**
 
 ---
 
 ![カレーとパッケージ](photo16.jpg)
 
-**カレーババーン！！！ :tada: :tada: :tada:**
+**カレーババーン！！！ 🎉 🎉 🎉**
 
 おおおお〜
 
-ふくが・・・！ :heart:
+ふくが・・・！ ❤️
 
-**ふくが目の前に！ :heart: :heart:**
+**ふくが目の前に！ ❤️ ❤️**
 
 ---
 
 ![カレー拡大](photo17.jpg)
 
-**ふく〜〜〜 :heart_eyes:**
+**ふく〜〜〜 😍**
 
-**ふくしゅき〜〜〜 :heart_eyes: :heart_eyes: :heart_eyes:**
+**ふくしゅき〜〜〜 😍 😍 😍**
 
 ---
 
@@ -404,7 +404,7 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 **食べよう！！**
 
-**いただきまーす！！！ :pray: :pray: :pray:**
+**いただきまーす！！！ 🙏 🙏 🙏**
 
 ---
 
@@ -412,7 +412,7 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 ---
 
-**あまぁ〜いー！！！ :satisfied: :satisfied: :satisfied:**
+**あまぁ〜いー！！！ 😆 😆 😆**
 
 ---
 
@@ -422,7 +422,7 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 ---
 
-**あまいうま〜いー！！！ :satisfied: :satisfied: :satisfied:**
+**あまいうま〜いー！！！ 😆 😆 😆**
 
 ---
 
@@ -435,11 +435,11 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 **お口の中がー！**
 
-**ふく祭じゃー！！ :blowfish:**
+**ふく祭じゃー！！ 🐡**
 
-ふくふく！ :blowfish: :blowfish: わっしょい！ :blowfish: :blowfish:
+ふくふく！ 🐡 🐡 わっしょい！ 🐡 🐡
 
-わっしょい！ :blowfish: :blowfish: ふくふく！ :blowfish: :blowfish:
+わっしょい！ 🐡 🐡 ふくふく！ 🐡 🐡
 
 ---
 
@@ -459,7 +459,7 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 ![ホアジャオせんせー](photo19.jpg)
 
-ﾄﾞｩｰﾝ... :sunglasses:
+ﾄﾞｩｰﾝ... 😎
 
 ホアジャオせんせー！！
 
@@ -471,7 +471,7 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 ---
 
-**ほわわわわーん！ :innocent: :innocent: :innocent: :innocent: :innocent: :innocent: :innocent: :innocent:**
+**ほわわわわーん！ 😇 😇 😇 😇 😇 😇 😇 😇**
 
 ---
 
@@ -483,7 +483,7 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**これぞハッピーパウダー・・・！ :innocent:**
+**これぞハッピーパウダー・・・！ 😇**
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
@@ -491,4 +491,4 @@ https://ja.wikipedia.org/wiki/%E5%A3%87%E3%83%8E%E6%B5%A6
 
 **山口 ふくカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

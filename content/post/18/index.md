@@ -8,21 +8,21 @@ draft: false
 slug: 18
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**反省** だ・・・ :monkey: :monkey: :monkey:
+**反省** だ・・・ 🐒 🐒 🐒
 
 ---
 
-最近の **カレーブログ :curry:**
+最近の **カレーブログ 🍛**
 
 妄想が広がりすぎて
 
 **縦に長くなりすぎてるー！**
 
-**:punch: :punch: :punch:**
+**👊 👊 👊**
 
 ---
 
-は、 **反省** だ・・・ :monkey: :monkey: :monkey:
+は、 **反省** だ・・・ 🐒 🐒 🐒
 
 （写真40枚以上も並べたら長くなるに決まってるじゃないか・・・）
 
@@ -30,7 +30,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **長さ！**
 
-測ってみたら〜 :memo:
+測ってみたら〜 📝
 
 島根（前々回）も
 
@@ -40,15 +40,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ひゃああ〜〜〜
 
-**どんだけ〜〜〜 :see_no_evil: :see_no_evil: :see_no_evil:**
+**どんだけ〜〜〜 🙈 🙈 🙈**
 
 ---
 
 カレーブログが目的なんじゃないやい！
 
-**カレー :curry:** を **食う！ :fork_and_knife:**
+**カレー 🍛** を **食う！ 🍴**
 
-ことが目的なんだい！ :rage: :rage: :rage:
+ことが目的なんだい！ 😡 😡 😡
 
 ---
 
@@ -62,17 +62,17 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![パッケージ](photo01.jpg)
 
-**テロレロレ〜ン！ :green_heart:**
+**テロレロレ〜ン！ 💚**
 
 **和歌山 和歌山山椒の山椒カレー！**
 
-いえーい！ :v: :sunglasses: :v:
+いえーい！ ✌️ 😎 ✌️
 
-**どんどんぱふぱふー！ :tada: :tada: :tada:**
+**どんどんぱふぱふー！ 🎉 🎉 🎉**
 
 ---
 
-**説明しよう！ :person_with_blond_hair: (ｷﾘｯ)**
+**説明しよう！ 👱 (ｷﾘｯ)**
 
 ![山椒](photo02.jpg)
 
@@ -86,11 +86,11 @@ https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A7%E3%82%A6
 
 ---
 
-**サンショウせんせー！ :sparkles:**
+**サンショウせんせー！ ✨**
 
-ひゃっほーい！ :clap: :clap: :clap:
+ひゃっほーい！ 👏 👏 👏
 
-こいつは **祭りの予感** だ・・・！ :herb: :herb: :herb:
+こいつは **祭りの予感** だ・・・！ 🌿 🌿 🌿
 
 ---
 
@@ -102,11 +102,11 @@ https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%9B%E3%82%AF%E3%82%B6%E3%83%B3%E3%8
 
 親戚ってだけで
 
-**わくわく** しちゃうね！！ :smirk_cat:
+**わくわく** しちゃうね！！ 😼
 
 は〜〜〜
 
-**たのしみ〜〜〜 :herb: :herb: :herb:**
+**たのしみ〜〜〜 🌿 🌿 🌿**
 
 ---
 
@@ -114,11 +114,11 @@ https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%9B%E3%82%AF%E3%82%B6%E3%83%B3%E3%8
 
 いつもの〜〜
 
-**バックショットはこいつさ〜！ :rocket:**
+**バックショットはこいつさ〜！ 🚀**
 
 ![バックショット](photo04.jpg)
 
-**Wow! Peppery Sexy...!!!  :sparkling_heart: :herb: :sparkling_heart: :herb: :sparkling_heart:**
+**Wow! Peppery Sexy...!!!  💖 🌿 💖 🌿 💖**
 
 なんかもう裏面はシンプルすぎて・・・
 
@@ -126,13 +126,13 @@ https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%9B%E3%82%AF%E3%82%B6%E3%83%B3%E3%8
 
 **表面から感じろ！**
 
-といわんばかりのセクシーさ・・・ :sparkling_heart:
+といわんばかりのセクシーさ・・・ 💖
 
 ---
 
 そんでもってもう一度
 
-**表面だー！ :eyes:**
+**表面だー！ 👀**
 
 ![表面](photo05.jpg)
 
@@ -147,21 +147,21 @@ https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%9B%E3%82%AF%E3%82%B6%E3%83%B3%E3%8
 
 ---
 
-**ぴりり :herb: がわっしょい！ :dancers:**
+**ぴりり 🌿 がわっしょい！ 👯**
 
-**わっしょい :dancers: ぴりり！ :herb:**
+**わっしょい 👯 ぴりり！ 🌿**
 
-**ぴりり :herb: :herb: がわっしょい！ :dancers: :dancers:**
+**ぴりり 🌿 🌿 がわっしょい！ 👯 👯**
 
-**わっしょい :dancers: :dancers: ぴりり！ :herb: :herb: :herb:**
+**わっしょい 👯 👯 ぴりり！ 🌿 🌿 🌿**
 
-わ〜〜〜 :clap: :clap: :clap: :clap: :clap:
+わ〜〜〜 👏 👏 👏 👏 👏
 
 ---
 
 すごいな〜
 
-いいな〜 :herb: :herb: :herb:
+いいな〜 🌿 🌿 🌿
 
 そもそも
 
@@ -179,17 +179,17 @@ http://ag-w.org/archives/1
 
 おおお〜〜〜
 
-**こ、こんなにでかいの・・・？ :frowning: :frowning: :frowning:**
+**こ、こんなにでかいの・・・？ 😦 😦 😦**
 
-ぶどうみたい・・・ :grapes:
+ぶどうみたい・・・ 🍇
 
 というか
 
-**ぶどう山椒 :grapes:** っていうらしいぞ？
+**ぶどう山椒 🍇** っていうらしいぞ？
 
-いいな〜〜 :yum:
+いいな〜〜 😋
 
-**現地でみてみたい〜 :eyes: :eyes: :eyes:**
+**現地でみてみたい〜 👀 👀 👀**
 
 ---
 
@@ -203,7 +203,7 @@ http://ag-w.org/archives/1
 
 へえ〜〜〜
 
-そうなんだあ〜〜〜 :smiley_cat: :smiley_cat: :smiley_cat:
+そうなんだあ〜〜〜 😺 😺 😺
 
 どれどれ〜？
 
@@ -217,7 +217,7 @@ https://wakayama-it.jp/
 
 和歌山ITとかいう、
 
-なんか **ドンピシャな URL** きたー！ :baby:
+なんか **ドンピシャな URL** きたー！ 👶
 
 ---
 
@@ -227,11 +227,11 @@ https://wakayama-it.jp/
 
 どうやら **この辺** に
 
-集まってるらしい :chicken: :baby_chick: :baby_chick: :baby_chick:
+集まってるらしい 🐔 🐤 🐤 🐤
 
 ---
 
-うーむ？ :thinking_face: :thinking_face: :thinking_face:
+うーむ？ 🤔 🤔 🤔
 
 土地勘は行かなきゃ
 
@@ -249,9 +249,9 @@ http://tree.vc/work/406.html
 
 **頑張ってる企業さん** も
 
-**すてきー！ :cupid: :cupid: :cupid:**
+**すてきー！ 💘 💘 💘**
 
-ポリシーもすてきだなあ・・・ :two_hearts:
+ポリシーもすてきだなあ・・・ 💕
 
 ---
 
@@ -263,9 +263,9 @@ http://tree.vc/work/406.html
 
 ---
 
-**だめですよね〜〜 :yum: :yum: :yum:**
+**だめですよね〜〜 😋 😋 😋**
 
-**うぇえ〜〜〜い :fork_and_knife: :yum: :beers:**
+**うぇえ〜〜〜い 🍴 😋 🍻**
 
 （ぽちっ）
 
@@ -273,31 +273,31 @@ http://tree.vc/work/406.html
 
 ![おいしいもの](photo11.jpg)
 
-こういう **ランキング :crown:**
+こういう **ランキング 👑**
 
 から攻めるの
 
-なかなか良いですよね〜 :muscle:
+なかなか良いですよね〜 💪
 
 ・・・
 
-**むむむっ？ :thinking_face: :thinking_face: :thinking_face:**
+**むむむっ？ 🤔 🤔 🤔**
 
 ---
 
 ![おいしいもの](photo12.jpg)
 
-**とれとれ？？？ :thinking_face:**
+**とれとれ？？？ 🤔**
 
-（ぴこんぴこん！ :rotating_light:）
+（ぴこんぴこん！ 🚨）
 
-**おいしいセンサー** が反応しています！ :rotating_light: :rotating_light:
+**おいしいセンサー** が反応しています！ 🚨 🚨
 
-**おいしいセンサー** が反応しています！！ :rotating_light: :rotating_light: :rotating_light:
+**おいしいセンサー** が反応しています！！ 🚨 🚨 🚨
 
 ---
 
-**キーワード！チェーンジ！ :arrows_counterclockwise: :arrows_counterclockwise: :arrows_counterclockwise:**
+**キーワード！チェーンジ！ 🔄 🔄 🔄**
 
 （ぽちぽちぽちっ）
 
@@ -305,13 +305,13 @@ http://tree.vc/work/406.html
 
 ![とれとれ市場](photo13.jpg)
 
-うぇ〜〜〜い！ :v: :sunglasses: :v:
+うぇ〜〜〜い！ ✌️ 😎 ✌️
 
-**うぇいうぇ〜〜い！ :v: :sunglasses: :v:**
+**うぇいうぇ〜〜い！ ✌️ 😎 ✌️**
 
 あ〜
 
-これ絶対 **正解のやつ〜 :+1: :+1: :+1:**
+これ絶対 **正解のやつ〜 👍 👍 👍**
 
 ---
 
@@ -323,9 +323,9 @@ https://toretore.com/ichiba/
 
 この地元のおいしいやつ
 
-**詰まってます感・・・！ :star: :star2: :star: :star2: :star:**
+**詰まってます感・・・！ ⭐ 🌟 ⭐ 🌟 ⭐**
 
-・・・たまらん！ :yum:
+・・・たまらん！ 😋
 
 ---
 
@@ -343,15 +343,15 @@ https://toretore.com/ichiba/ichiba.html
 
 **色々混ざっちゃってるやつ** でしょ？
 
-ずるいわー :rage:
+ずるいわー 😡
 
-**そんなん美味しいに決まってますやん〜 :rage: :rage: :rage:**
+**そんなん美味しいに決まってますやん〜 😡 😡 😡**
 
 ---
 
 ![とれとれパーク](photo16.jpg)
 
-**なんやこれ・・・ :astonished:**
+**なんやこれ・・・ 😲**
 
 なんと、
 
@@ -359,7 +359,7 @@ https://toretore.com/ichiba/ichiba.html
 
 **とれとれパークのいち施設** にしか
 
-すぎなかったのだ・・・！ :scream:
+すぎなかったのだ・・・！ 😱
 
 （なんておそろしい子・・・！）
 
@@ -369,7 +369,7 @@ https://toretore.com/ichiba/ichiba.html
 
 https://toretore.com/sushi/
 
-**はい絶対うまいやつぅー！ :yum: :yum: :yum:**
+**はい絶対うまいやつぅー！ 😋 😋 😋**
 
 ---
 
@@ -377,11 +377,11 @@ https://toretore.com/sushi/
 
 > おいしかったら「うーん、とれとれ！」と、言いましょう。
 
-**「うーん、とれとれ！」 :yum: :yum: :yum:**
+**「うーん、とれとれ！」 😋 😋 😋**
 
 はい **重要キーワード**
 
-いただきましたー :pray:
+いただきましたー 🙏
 
 ---
 
@@ -391,9 +391,9 @@ https://toretore.com/sushi/
 
 やばいやつやん〜
 
-あ〜ここ行きたい :rage:
+あ〜ここ行きたい 😡
 
-**行きたい行きたい行きたいぞー！ :rage: :rage: :rage:**
+**行きたい行きたい行きたいぞー！ 😡 😡 😡**
 
 ---
 
@@ -401,9 +401,9 @@ https://toretore.com/sushi/
 
 そういえば
 
-カレーブログだった・・・！ :curry:
+カレーブログだった・・・！ 🍛
 
-**とれとれ、危険ワードだ〜〜〜 :imp: :imp: :imp:**
+**とれとれ、危険ワードだ〜〜〜 👿 👿 👿**
 
 ---
 
@@ -413,9 +413,9 @@ https://toretore.com/sushi/
 
 結局前回
 
-探してないからなー :cold_sweat: :cold_sweat: :cold_sweat:
+探してないからなー 😰 😰 😰
 
-**どれどれー？ :mag:**
+**どれどれー？ 🔍**
 
 （ぽちっ）
 
@@ -425,7 +425,7 @@ https://toretore.com/sushi/
 
 景色のいい砂浜をみながら
 
-**山椒カレーを食べたいぞ！ :fork_and_knife: :yum: :+1:**
+**山椒カレーを食べたいぞ！ 🍴 😋 👍**
 
 ---
 
@@ -433,9 +433,9 @@ https://toretore.com/sushi/
 
 **うひょー！**
 
-**最高ロケーション！ :surfer: :surfer: :surfer:**
+**最高ロケーション！ 🏄 🏄 🏄**
 
-**ここでカレー食うぞ・・・！ :muscle: :muscle: :muscle:**
+**ここでカレー食うぞ・・・！ 💪 💪 💪**
 
 ---
 
@@ -443,7 +443,7 @@ https://toretore.com/sushi/
 
 **今回もなっが〜い！**
 
-さあカレー作るぞ！ :muscle:
+さあカレー作るぞ！ 💪
 
 ---
 
@@ -453,9 +453,9 @@ https://toretore.com/sushi/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-いえーい！ :v: :v:
+いえーい！ ✌️ ✌️
 
-**出来上がりー！！！ :tada: :tada: :tada:**
+**出来上がりー！！！ 🎉 🎉 🎉**
 
 やばいぜ〜
 
@@ -469,21 +469,21 @@ https://toretore.com/sushi/
 
 おお〜〜〜旨そう！！
 
-**食べたい・・・！ :yum:**
+**食べたい・・・！ 😋**
 
 ---
 
 ![カレー拡大](photo23.jpg)
 
-食べたいよう！！ :rage:
+食べたいよう！！ 😡
 
-**もう我慢できなーい！ :rage: :rage: :rage:**
+**もう我慢できなーい！ 😡 😡 😡**
 
 ---
 
-生産者に感謝して！ :pray:
+生産者に感謝して！ 🙏
 
-**いただきまーす！！！ :pray: :pray: :pray:**
+**いただきまーす！！！ 🙏 🙏 🙏**
 
 ---
 
@@ -491,7 +491,7 @@ https://toretore.com/sushi/
 
 ---
 
-**とれとれっ・・・！ :satisfied: :satisfied: :satisfied:**
+**とれとれっ・・・！ 😆 😆 😆**
 
 ---
 
@@ -503,9 +503,9 @@ https://toretore.com/sushi/
 
 **うーんとれとれっ！**
 
-じゃなかった :sweat:
+じゃなかった 😓
 
-**うまーい！！！ :satisfied: :satisfied: :satisfied:**
+**うまーい！！！ 😆 😆 😆**
 
 最初から山椒の香りと味がくる・・・！
 これはけっこう好みが分かれるかもしれないな・・・。
@@ -527,36 +527,36 @@ https://toretore.com/sushi/
 
 あ、あなたは・・・！
 
-**もしや・・・！ :eyes: :eyes: :eyes:**
+**もしや・・・！ 👀 👀 👀**
 
 ---
 
 ![サンショウせんせー](photo24.jpg)
 
-**ババーン！ :boom:**
+**ババーン！ 💥**
 
-**サンショウせんせーあらわる・・・！ :sparkles: :sparkles: :sparkles:**
+**サンショウせんせーあらわる・・・！ ✨ ✨ ✨**
 
 なに？まだ **ふた口目** だって？
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**どうせ山椒なんだから :sunglasses:**
+**どうせ山椒なんだから 😎**
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**問題ないだろう？ :sunglasses:**
+**問題ないだろう？ 😎**
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**ブーストだブースト！ :rocket: :rocket: :rocket:**
+**ブーストだブースト！ 🚀 🚀 🚀**
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**ほわわわ〜ん :innocent: :innocent: :innocent:**
+**ほわわわ〜ん 😇 😇 😇**
 
 ---
 
 **和歌山 和歌山山椒の山椒カレー！**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

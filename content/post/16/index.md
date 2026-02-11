@@ -12,9 +12,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **島根のターン** がきたぞー！！
 
-神が集まる県、島根県・・・！ :angel:
+神が集まる県、島根県・・・！ 👼
 
-**神在月** 、の県だぞ！ :v:
+**神在月** 、の県だぞ！ ✌️
 
 ---
 
@@ -24,7 +24,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 素敵なカレーだ！
 
-**パンパカパーン！ :confetti_ball: :confetti_ball: :confetti_ball:**
+**パンパカパーン！ 🎊 🎊 🎊**
 
 ---
 
@@ -32,21 +32,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **島根 しまね合鴨カレー プレミアム！**
 
-**プレミアムっ！！ :sparkles: :sparkles: :sparkles:**
+**プレミアムっ！！ ✨ ✨ ✨**
 
 までが名称っぽいぞ！
 
-てかてかっておるぞ〜 :star2:
+てかてかっておるぞ〜 🌟
 
-**てかてかっておるぞ〜〜 :star2: :star2:**
+**てかてかっておるぞ〜〜 🌟 🌟**
 
 ---
 
 ![パッケージ](photo02.jpg)
 
-てかりすぎて、 **スマホ** うつっちゃってるぞ・・・！ :camera:
+てかりすぎて、 **スマホ** うつっちゃってるぞ・・・！ 📷
 
-いや〜ん :flushed:
+いや〜ん 😳
 
 ---
 
@@ -54,11 +54,11 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo03.jpg)
 
-**Oh, Premium Sexy...! :sparkling_heart: :sparkles: :sparkling_heart: :sparkles: :sparkling_heart:**
+**Oh, Premium Sexy...! 💖 ✨ 💖 ✨ 💖**
 
 ---
 
-**ほわわわわ〜ん・・・ :innocent:**
+**ほわわわわ〜ん・・・ 😇**
 
 ---
 
@@ -68,21 +68,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 気付いたら
 
-**島根に、いるな？？？ :thinking_face:**
+**島根に、いるな？？？ 🤔**
 
 ---
 
 ![しまねっこ](photo05.jpg)
 
-**島根にようこそ！ :smile_cat:**
+**島根にようこそ！ 😸**
 
 \ヨウコソ！/
 
 ---
 
-いえーい！ :v:
+いえーい！ ✌️
 
-**きちゃったぜ〜！ :v: :sunglasses: :v:**
+**きちゃったぜ〜！ ✌️ 😎 ✌️**
 
 ---
 
@@ -100,9 +100,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **穴道湖** をはさんで
 
-西側に **出雲大社！ :pray:**
+西側に **出雲大社！ 🙏**
 
-東側に **松江市！ :gem:**
+東側に **松江市！ 💎**
 
 があるのよね〜
 
@@ -110,9 +110,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![出雲大社](photo07.jpg)
 
-おや？ :thinking_face:
+おや？ 🤔
 
-**おや？おや？ :thinking_face: :thinking_face:**
+**おや？おや？ 🤔 🤔**
 
 **出雲大社** にきちゃったぞ？？？
 
@@ -122,15 +122,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 おお〜〜〜
 
-草原だ〜〜〜 :four_leaf_clover:
+草原だ〜〜〜 🍀
 
 じゃなかった
 
-**荘厳だ〜〜〜 :sun_with_face:**
+**荘厳だ〜〜〜 🌞**
 
-神〜 :earth_africa:
+神〜 🌍
 
-**神〜〜〜 :earth_africa: :earth_americas: :earth_asia:**
+**神〜〜〜 🌍 🌎 🌏**
 
 ---
 
@@ -152,13 +152,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **日本三大蕎麦** の一つ
 
-なんだってー :thinking_face:
+なんだってー 🤔
 
-**そうなんだー！！ :satisfied:**
+**そうなんだー！！ 😆**
 
 なーんて言うてるそばから
 
-**そば食うゾ！ :sparkles: :sparkles: :sparkles:**
+**そば食うゾ！ ✨ ✨ ✨**
 
 ---
 
@@ -166,7 +166,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 そばー！
 
-**そばー！そばー！ :yum: :yum: :yum:**
+**そばー！そばー！ 😋 😋 😋**
 
 ---
 
@@ -174,23 +174,23 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![ローカル鉄道](photo13.jpg)
 
-うぇーい！ :train:
+うぇーい！ 🚋
 
-**ローカル鉄道だー！ :+1: :+1: :+1:**
+**ローカル鉄道だー！ 👍 👍 👍**
 
-でんしゃ！ :train:
+でんしゃ！ 🚋
 
-でんしゃに！！ :train: :train:
+でんしゃに！！ 🚋 🚋
 
-**乗っちゃうゾ！ :star2: :star2: :star2:**
+**乗っちゃうゾ！ 🌟 🌟 🌟**
 
 ---
 
 ![松江しんじ湖温泉](photo14.jpg)
 
-**温泉** あるってよ！ :hotsprings:
+**温泉** あるってよ！ ♨️
 
-**足湯** あるってよ！！ :hotsprings:
+**足湯** あるってよ！！ ♨️
 
 （ぽちゃっ）
 
@@ -202,15 +202,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **しじみソフトクリーム**
 
-**うま〜 :icecream: :icecream: :icecream:**
+**うま〜 🍦 🍦 🍦**
 
 ---
 
 そうなのよねー
 
-**しじみ :exclamation:**
+**しじみ ❗**
 
-有名なのよね〜！ :yum:
+有名なのよね〜！ 😋
 
 ---
 
@@ -226,23 +226,23 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **はっ！**
 
-**ラーメン :ramen:** に手を出したら
+**ラーメン 🍜** に手を出したら
 
-**危険だ〜〜〜 :imp: :ramen: :imp: :ramen: :imp:**
+**危険だ〜〜〜 👿 🍜 👿 🍜 👿**
 
 ---
 
 ![松江](photo16.jpg)
 
-松江〜〜〜 :gem:
+松江〜〜〜 💎
 
 ---
 
 ![松江](photo17.jpg)
 
-**松江〜〜〜 :gem: :gem:**
+**松江〜〜〜 💎 💎**
 
-**Matz 江〜〜〜！ :gem: :gem: :gem:**
+**Matz 江〜〜〜！ 💎 💎 💎**
 
 （ごいりょく〜）
 
@@ -252,27 +252,27 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 船乗りたい！
 
-**島行きたいぞ！ :rage:**
+**島行きたいぞ！ 😡**
 
-行きたい行きたい！ :rage:
+行きたい行きたい！ 😡
 
-**行きたいぞー！！ :rage: :rage: :rage:**
+**行きたいぞー！！ 😡 😡 😡**
 
 ---
 
 ![高速船](photo18.jpg)
 
-**行っちゃうぞぉ！ :sunglasses: :sunglasses: :sunglasses:**
+**行っちゃうぞぉ！ 😎 😎 😎**
 
 高速船〜
 
-**うぇ〜〜〜い :v:**
+**うぇ〜〜〜い ✌️**
 
 ---
 
 ![高速船](photo19.jpg)
 
-**超高速移動だぞ！ :v: :sunglasses: :v:**
+**超高速移動だぞ！ ✌️ 😎 ✌️**
 
 ---
 
@@ -284,39 +284,39 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 島！
 
-最高だ！！ :kissing_smiling_eyes:
+最高だ！！ 😙
 
 ---
 
-**はぁ〜〜〜島〜〜〜 :heart_eyes: :heart_eyes: :heart_eyes:**
+**はぁ〜〜〜島〜〜〜 😍 😍 😍**
 
 ---
 
 ![謎のスポット](photo21.jpg)
 
-謎スポット！ :alien:
+謎スポット！ 👽
 
 ---
 
 ![謎のスポット](photo22.jpg)
 
-謎スポット！！ :alien: :alien:
+謎スポット！！ 👽 👽
 
 ---
 
 ![壇鏡の滝](photo23.jpg)
 
-**謎スポット！！！ :alien: :alien: :alien:**
+**謎スポット！！！ 👽 👽 👽**
 
 ・・・
 
-**壇鏡（だんぎょう）の滝とな？ :thinking_face:**
+**壇鏡（だんぎょう）の滝とな？ 🤔**
 
 ---
 
 ![壇鏡の滝](photo24.jpg)
 
-謎スポット感ぱない〜〜〜 :older_man: :older_man: :older_man:
+謎スポット感ぱない〜〜〜 👴 👴 👴
 
 ---
 
@@ -324,9 +324,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![壇鏡の滝](photo26.jpg)
 
-だんぎょ〜〜〜！ :sparkling_heart:
+だんぎょ〜〜〜！ 💖
 
-**だんぎょ〜すげえ！！ :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**だんぎょ〜すげえ！！ 💖 💖 💖**
 
 ---
 
@@ -338,19 +338,19 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![壇鏡の滝](photo28.jpg)
 
-**Oh, Sexy Waterfall...! :sparkling_heart: :sparkles: :sparkling_heart: :sparkles: :sparkling_heart:**
+**Oh, Sexy Waterfall...! 💖 ✨ 💖 ✨ 💖**
 
 ---
 
 ![サザエ村](photo29.jpg)
 
-ここで突然の **サザエ村どーん！ :point_right:**
+ここで突然の **サザエ村どーん！ 👉**
 
 ---
 
 ![サザエ村](photo30.jpg)
 
-**どどんがどーん！ :point_right: :point_right: :point_right:**
+**どどんがどーん！ 👉 👉 👉**
 
 ・
 
@@ -358,29 +358,29 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ・
 
-**どどんが丼・・・？ :thinking_face: :thinking_face: :thinking_face:**
+**どどんが丼・・・？ 🤔 🤔 🤔**
 
 Oh, Yes!
 
 **Sazae-don!**
 
-**plus! :boom:**
+**plus! 💥**
 
-**extra!!! :boom: :boom:**
+**extra!!! 💥 💥**
 
-**sazae...!!!!!! :sunglasses: :sunglasses: :sunglasses:**
+**sazae...!!!!!! 😎 😎 😎**
 
 ---
 
 ![フェリー](photo31.jpg)
 
-**:droplet: :cyclone: :zap: でフェリー** だぞ！
+**💧 🌀 ⚡ でフェリー** だぞ！
 
-**うわあああ〜〜〜 :cyclone: :cyclone: :cyclone:**
+**うわあああ〜〜〜 🌀 🌀 🌀**
 
 （ぐるんぐるん・・・）
 
-**うわあああ〜〜〜 :cyclone: :cyclone: :cyclone:**
+**うわあああ〜〜〜 🌀 🌀 🌀**
 
 （ぐるんぐるん・・・）
 
@@ -400,9 +400,9 @@ http://okiwebshop.com/user_data/haruka.php
 
 **当たりにくい** おいしい **カキ** が
 
-育つんだぞ！ :muscle:
+育つんだぞ！ 💪
 
-**圧倒的成長！ :muscle: :muscle: :muscle:**
+**圧倒的成長！ 💪 💪 💪**
 
 ---
 
@@ -412,11 +412,11 @@ http://okiwebshop.com/user_data/haruka.php
 
 これが噂の
 
-**岩ガキ春香・・・！ :fork_and_knife: :yum: :+1:**
+**岩ガキ春香・・・！ 🍴 😋 👍**
 
-ちゅるちゅる〜 :heart_eyes_cat:
+ちゅるちゅる〜 😻
 
-**ちゅるちゅる〜 :heart_eyes_cat: :heart_eyes_cat:**
+**ちゅるちゅる〜 😻 😻**
 
 ---
 
@@ -424,21 +424,21 @@ http://okiwebshop.com/user_data/haruka.php
 
 ![カキ](photo34.jpg)
 
-ちゅるちゅる〜 :heart_eyes_cat:
+ちゅるちゅる〜 😻
 
-**ちゅるちゅる〜！ :heart_eyes_cat: :heart_eyes_cat:**
+**ちゅるちゅる〜！ 😻 😻**
 
 ---
 
 ![ラーメン](photo35.jpg)
 
-**ここで突然のラーメン :ramen: どーん！ :boom:**
+**ここで突然のラーメン 🍜 どーん！ 💥**
 
 ラーメンには
 
 あれほど **手を出すな** と・・・！
 
-言ったのに・・・！！！ :smiling_imp: :smiling_imp: :smiling_imp:
+言ったのに・・・！！！ 😈 😈 😈
 
 ---
 
@@ -446,15 +446,15 @@ http://okiwebshop.com/user_data/haruka.php
 
 しじみラーメン
 
-ちゅるちゅる〜！ :heart_eyes_cat: :ramen:
+ちゅるちゅる〜！ 😻 🍜
 
-**ちゅるちゅる〜！！ :heart_eyes_cat: :ramen: :heart_eyes_cat: :ramen:**
+**ちゅるちゅる〜！！ 😻 🍜 😻 🍜**
 
 ---
 
 **島根**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**
 
 ---
 
@@ -462,13 +462,13 @@ http://okiwebshop.com/user_data/haruka.php
 
 ## 実食！！
 
-**カレー食ってねえよ！ :curry:**
+**カレー食ってねえよ！ 🍛**
 
 ---
 
 は〜〜〜
 
-**妄想旅きけんすぎる〜〜〜 :smiling_imp: :smiling_imp: :smiling_imp:**
+**妄想旅きけんすぎる〜〜〜 😈 😈 😈**
 
 ---
 
@@ -486,13 +486,13 @@ http://okiwebshop.com/user_data/haruka.php
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**じゃじゃーん！ :+1: :+1: :+1:**
+**じゃじゃーん！ 👍 👍 👍**
 
-**合鴨カレーの完成だっ！ :curry: :curry: :curry:**
+**合鴨カレーの完成だっ！ 🍛 🍛 🍛**
 
 さすがに腹がへって腹がへって
 
-**たまりませぬ〜〜〜 :weary: :weary: :weary:**
+**たまりませぬ〜〜〜 😩 😩 😩**
 
 ---
 
@@ -502,13 +502,13 @@ http://okiwebshop.com/user_data/haruka.php
 
 うまそう！
 
-ウマソウ！！ :yum:
+ウマソウ！！ 😋
 
-**UMASOU...!!! :yum: :yum: :yum:**
+**UMASOU...!!! 😋 😋 😋**
 
 ---
 
-よだれだるーん :droplet: :droplet: :droplet:
+よだれだるーん 💧 💧 💧
 
 ってなっちゃうね・・・！！！
 
@@ -518,37 +518,37 @@ http://okiwebshop.com/user_data/haruka.php
 
 ![カレー](photo38.jpg)
 
-う〜〜〜 :rage:
+う〜〜〜 😡
 
-**もう〜〜 :rage: :rage:**
+**もう〜〜 😡 😡**
 
-**待ちきれないよ〜〜〜！ :confounded: :confounded: :confounded:**
+**待ちきれないよ〜〜〜！ 😖 😖 😖**
 
 ---
 
 こんかいも！
 
-生産者に感謝して！ :pray:
+生産者に感謝して！ 🙏
 
-**いただきまーす！！！ :pray: :pray: :pray:**
-
----
-
-（モグッ）
-
----
-
-**おおっ・・・！ :satisfied: :satisfied: :satisfied:**
+**いただきまーす！！！ 🙏 🙏 🙏**
 
 ---
 
 （モグッ）
 
+---
+
+**おおっ・・・！ 😆 😆 😆**
+
+---
+
+（モグッ）
+
 （モグッ）
 
 ---
 
-**うまいうまーい！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーい！！！ 😆 😆 😆**
 
 ---
 
@@ -572,7 +572,7 @@ http://okiwebshop.com/user_data/haruka.php
 
 ![ホアジャオせんせー](photo39.jpg)
 
-わしゃもうだめだ・・・ :old_man:
+わしゃもうだめだ・・・ 👴
 
 **ホアジャオせんせー！**
 
@@ -586,16 +586,16 @@ http://okiwebshop.com/user_data/haruka.php
 
 ホアジャオせんせーが
 
-**し、死んでしまった・・・！ :innocent:**
+**し、死んでしまった・・・！ 😇**
 
 ---
 
 **続く！**
 
-**（ドンッ）  :anger:**
+**（ドンッ）  💢**
 
 ---
 
 **島根 しまね合鴨カレー プレミアム**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

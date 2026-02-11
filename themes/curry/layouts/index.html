@@ -14,10 +14,10 @@
     {{- if $featureOrigin }}
     {{- $feature = $featureOrigin.Resize "800x q60" }}
     {{- end }}
-    <a class="box articlebox" href="{{ .Permalink }}">
+    <a class="box articlebox" href="{{ .RelPermalink }}">
       <span class="no">#{{ .Slug }}</span>
       {{ with $feature }}
-      <img class="feature" src="{{ .Permalink }}" alt="" width="400" height="300" loading="lazy">
+      <img class="feature" src="{{ .RelPermalink }}" alt="" width="400" height="300" loading="lazy">
       {{ else }}
       <img class="feature" src="/images/img-comingsoon.jpg" width="400" height="300" alt="" loading="lazy">
       {{ end }}

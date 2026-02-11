@@ -24,11 +24,11 @@
     {{- if $featureOrigin }}
     {{- $feature = $featureOrigin.Resize "800x q60" }}
     {{- end }}
-    <a class="box box-next articlebox" href="{{ .Permalink }}">
+    <a class="box box-next articlebox" href="{{ .RelPermalink }}">
       <span class="label">Next</span>
       <span class="no">#{{ .Slug }}</span>
       {{ with $feature }}
-      <img class="feature" src="{{ .Permalink }}" alt="" loading="lazy">
+      <img class="feature" src="{{ .RelPermalink }}" alt="" loading="lazy">
       {{ end }}
       <h2 class="heading">{{ $title }}</h2>
       <p class="summary">{{ .Summary }}</p>
@@ -51,11 +51,11 @@
     {{- if $featureOrigin }}
     {{- $feature = $featureOrigin.Resize "400x q60" }}
     {{- end }}
-    <a class="box box-prev articlebox" href="{{ .Permalink }}">
+    <a class="box box-prev articlebox" href="{{ .RelPermalink }}">
       <span class="label">Prev</span>
       <span class="no">#{{ .Slug }}</span>
       {{ with $feature }}
-      <img class="feature" src="{{ .Permalink }}" alt="" loading="lazy">
+      <img class="feature" src="{{ .RelPermalink }}" alt="" loading="lazy">
       {{ end }}
       <h2 class="heading">{{ $title }}</h2>
       <p class="summary">{{ .Summary }}</p>

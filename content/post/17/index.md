@@ -8,13 +8,13 @@ draft: false
 slug: 17
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-生きるのに厳しい土地・・・ :cyclone: :cyclone: :cyclone:
+生きるのに厳しい土地・・・ 🌀 🌀 🌀
 
 **鳥取・・・！**
 
 ![砂漠](photo01.jpg)
 
-**（ひゅううう〜〜〜） :cyclone: :cyclone: :cyclone:**
+**（ひゅううう〜〜〜） 🌀 🌀 🌀**
 
 ---
 
@@ -24,21 +24,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 生きる人々を描く、
 
-**群像ドラマ** である・・・ :ocean:
+**群像ドラマ** である・・・ 🌊
 
-**（ひゅううう〜〜〜） :cyclone: :cyclone: :cyclone:**
-
----
-
-・
-
-・
-
-・
+**（ひゅううう〜〜〜） 🌀 🌀 🌀**
 
 ---
 
-**今日のカレーはこいつだ！ :sunglasses:**
+・
+
+・
+
+・
+
+---
+
+**今日のカレーはこいつだ！ 😎**
 
 ---
 
@@ -46,15 +46,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **ババン！**
 
-**鳥取 二十世紀梨カレー！ :tada: :tada: :tada:**
+**鳥取 二十世紀梨カレー！ 🎉 🎉 🎉**
 
 なんかやさしそう！！
 
 想像と！
 
-**全然違う！！！！ :satisfied: :satisfied: :satisfied:**
+**全然違う！！！！ 😆 😆 😆**
 
-UMASOU...!!! :yum:
+UMASOU...!!! 😋
 
 ---
 
@@ -70,29 +70,29 @@ UMASOU...!!! :yum:
 
 **モーニングカレー祭り** じゃー！
 
-**おはよう！ :sun_with_face: :sun_with_face: かれー！ :curry: :curry:**
+**おはよう！ 🌞 🌞 かれー！ 🍛 🍛**
 
-**かれーで :curry: :curry: おはよう！ :sun_with_face: :sun_with_face:**
+**かれーで 🍛 🍛 おはよう！ 🌞 🌞**
 
-**うぇ〜〜〜〜い！ :v: :sunglasses: :v:**
+**うぇ〜〜〜〜い！ ✌️ 😎 ✌️**
 
 ---
 
-バックショット、どーん！ :boom: :boom:
+バックショット、どーん！ 💥 💥
 
 ![バックショット](photo03.jpg)
 
-**Oh, Twentieth century Sexy...!:sparkling_heart:  :sparkling_heart: :two: :zero: :sparkling_heart: :sparkling_heart:**
+**Oh, Twentieth century Sexy...!💖  💖 2️⃣ 0️⃣ 💖 💖**
 
-生産者の方々に感謝！ :pray:
+生産者の方々に感謝！ 🙏
 
 ---
 
 うんちく〜
 
-**毎回楽しみだよね〜！ :smile: :smile: :smile:**
+**毎回楽しみだよね〜！ 😄 😄 😄**
 
-どれどれ〜？ :mag: :mag: :mag:
+どれどれ〜？ 🔍 🔍 🔍
 
 ![さんこうえん](photo04.jpg)
 
@@ -101,9 +101,9 @@ UMASOU...!!! :yum:
 > 鳥取砂丘の近くに位置する「さんこうえん」は、鳥取県内で最も歴史が古い梨園です。
 > 自慢の梨を使って爽やかでサラッと食べられるフルーツカレーにしました。やさしくフルーティな味はパンとの相性も良く、朝食にもぴったりです。
 
-**鳥取で・・・爽やか？やさしく？ :thinking_face:**
+**鳥取で・・・爽やか？やさしく？ 🤔**
 
-**:thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔**
 
 ---
 
@@ -111,19 +111,19 @@ UMASOU...!!! :yum:
 
 鳥取が、
 
-**生きるのに厳しい :cyclone: :cyclone: :cyclone:**
+**生きるのに厳しい 🌀 🌀 🌀**
 
 土地だってことを・・・！！！
 
 ---
 
-**ほわわわわ〜ん・・・ :innocent:**
+**ほわわわわ〜ん・・・ 😇**
 
 ---
 
 ![妖怪](photo05.jpg)
 
-**き、きたろうだー！ :eyes: :eyes: :eyes:**
+**き、きたろうだー！ 👀 👀 👀**
 
 今回もいつの間にか
 
@@ -135,7 +135,7 @@ UMASOU...!!! :yum:
 
 **島根** と **鳥取**
 
-**めっちゃ近く** で行き来も多いんだぞ！ :star2: :star2: :star2:
+**めっちゃ近く** で行き来も多いんだぞ！ 🌟 🌟 🌟
 
 ---
 
@@ -155,19 +155,19 @@ UMASOU...!!! :yum:
 
 ![妖怪](photo08.jpg)
 
-妖怪に用かい〜？ :japanese_ogre: :japanese_ogre: :japanese_ogre:
+妖怪に用かい〜？ 👹 👹 👹
 
 ---
 
 ![妖怪](photo09.jpg)
 
-**妖怪に用かい〜？ :japanese_goblin: :japanese_goblin: :japanese_goblin:**
+**妖怪に用かい〜？ 👺 👺 👺**
 
 ---
 
 ![妖怪](photo10.jpg)
 
-**妖怪に用かい、の出待ち〜 :kissing_smiling_eyes: :kissing_smiling_eyes: :kissing_smiling_eyes:**
+**妖怪に用かい、の出待ち〜 😙 😙 😙**
 
 ---
 
@@ -181,7 +181,7 @@ UMASOU...!!! :yum:
 
 鳥取・・・
 
-**なめてはいけない・・・ :runner: :runner: :runner:**
+**なめてはいけない・・・ 🏃 🏃 🏃**
 
 思ったより、
 
@@ -195,11 +195,11 @@ UMASOU...!!! :yum:
 
 **良い子は島根から一気に鳥取砂丘へ**
 
-**行ってはいけないぞ・・・！ :bow:**
+**行ってはいけないぞ・・・！ 🙇**
 
 ---
 
-**生きるのに厳しい・・・！ :cyclone: :cyclone: :cyclone:**
+**生きるのに厳しい・・・！ 🌀 🌀 🌀**
 
 ---
 
@@ -229,7 +229,7 @@ UMASOU...!!! :yum:
 
 これが続く・・・
 
-**生きるのに厳しい・・・！ :tired_face:**
+**生きるのに厳しい・・・！ 😫**
 
 ---
 
@@ -243,9 +243,9 @@ UMASOU...!!! :yum:
 
 これを観光地にしてるなんて
 
-**狂気の沙汰じゃない・・・！ :dizzy_face: :dizzy_face: :dizzy_face:**
+**狂気の沙汰じゃない・・・！ 😵 😵 😵**
 
-**狂ってる・・・！！ :persevere: :persevere: :persevere:**
+**狂ってる・・・！！ 😣 😣 😣**
 
 ---
 
@@ -255,9 +255,9 @@ UMASOU...!!! :yum:
 
 ![砂漠](photo20.jpg)
 
-**生きるのに厳しい・・・！ :tired_face:**
+**生きるのに厳しい・・・！ 😫**
 
-**こんなん無理・・・ッ！ :tired_face: :tired_face: :tired_face:**
+**こんなん無理・・・ッ！ 😫 😫 😫**
 
 ---
 
@@ -265,7 +265,7 @@ UMASOU...!!! :yum:
 
 遠近感・・・
 
-**仕事しろ・・・っっっ！！ :angry: :angry: :angry:**
+**仕事しろ・・・っっっ！！ 😠 😠 😠**
 
 ---
 
@@ -273,7 +273,7 @@ UMASOU...!!! :yum:
 
 鳥取砂丘は
 
-**他県民には難易度が高すぎる・・・！ :cold_sweat:**
+**他県民には難易度が高すぎる・・・！ 😰**
 
 室内コンテンツだ！
 
@@ -293,13 +293,13 @@ UMASOU...!!! :yum:
 
 ![コナン](photo22.jpg)
 
-**真実はいつもひとつ！ :point_right:**
+**真実はいつもひとつ！ 👉**
 
 そう！
 
 **鳥取** は **名探偵コナン** もあるのだ！
 
-**ずるいぞずるいぞー！ :rage: :rage: :rage:**
+**ずるいぞずるいぞー！ 😡 😡 😡**
 
 ---
 
@@ -313,25 +313,25 @@ UMASOU...!!! :yum:
 
 それぞれ空港があるんだな〜
 
-**すごいな〜 :open_mouth:**
+**すごいな〜 😮**
 
 ---
 
 だが、
 
-**生きるのに厳しい・・・ :cyclone: :cyclone: :cyclone:**
+**生きるのに厳しい・・・ 🌀 🌀 🌀**
 
 ---
 
 ![コナン](photo24.jpg)
 
-**コナンっぽい！ :bust_in_silhouette: :bust_in_silhouette:**
+**コナンっぽい！ 👤 👤**
 
 ---
 
 ![コナン](photo25.jpg)
 
-**コナンっぽい！ :bust_in_silhouette: :bust_in_silhouette: :bust_in_silhouette:**
+**コナンっぽい！ 👤 👤 👤**
 
 ---
 
@@ -355,13 +355,13 @@ UMASOU...!!! :yum:
 
 ![コナン](photo29.jpg)
 
-**余裕だぜ〜〜〜 :sunglasses:**
+**余裕だぜ〜〜〜 😎**
 
 えっ？どんなクイズだったかって？
 
 そんなの
 
-現地に行ってやったらいいじゃないー :sunglasses: :sunglasses: :sunglasses:
+現地に行ってやったらいいじゃないー 😎 😎 😎
 
 ---
 
@@ -375,7 +375,7 @@ UMASOU...!!! :yum:
 
 そういう **大人の事情** に
 
-触れるんじゃありません・・・！ :rage: :rage: :rage:
+触れるんじゃありません・・・！ 😡 😡 😡
 
 ---
 
@@ -385,7 +385,7 @@ UMASOU...!!! :yum:
 
 ![すなば](photo31.jpg)
 
-**すなば珈琲〜！ :coffee: :coffee: :coffee:**
+**すなば珈琲〜！ ☕ ☕ ☕**
 
 ---
 
@@ -399,9 +399,9 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 スターバックスさん・・・
 
-**生きるのに厳しい** 土地で・・・ :cyclone: :cyclone: :cyclone:
+**生きるのに厳しい** 土地で・・・ 🌀 🌀 🌀
 
-**戦っていく決意・・・！ :muscle: :muscle: :muscle:**
+**戦っていく決意・・・！ 💪 💪 💪**
 
 ---
 
@@ -419,9 +419,9 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 はっ・・・！
 
-**カレーブログだったことを忘れてた・・・ :curry:**
+**カレーブログだったことを忘れてた・・・ 🍛**
 
-**妄想旅、危険だ〜〜〜 :imp: :imp: :imp:**
+**妄想旅、危険だ〜〜〜 👿 👿 👿**
 
 ---
 
@@ -433,11 +433,11 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 この辺らしいのよね〜！
 
-ぴょんぴょん〜！ :rabbit:
+ぴょんぴょん〜！ 🐰
 
-**もふもふ〜 :rabbit: :rabbit: :rabbit:**
+**もふもふ〜 🐰 🐰 🐰**
 
-**もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: :rabbit: :rabbit: :rabbit:**
+**もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 🐰 🐰 🐰**
 
 ---
 
@@ -449,11 +449,11 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 **穏やかな海** を眺めながら
 
-**ウサギ :rabbit:** が **ぴょんぴょん :rabbit:**
+**ウサギ 🐰** が **ぴょんぴょん 🐰**
 
 飛び移ったのを想像しながら
 
-**カレー :curry:**を食うのも **良いかも〜！ :fork_and_knife: :yum: :+1:**
+**カレー 🍛**を食うのも **良いかも〜！ 🍴 😋 👍**
 
 ---
 
@@ -461,7 +461,7 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 ![因幡の白兎](photo35.jpg)
 
-**あっ・・・ :neutral_face:**
+**あっ・・・ 😐**
 
 これは・・・
 
@@ -471,7 +471,7 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 ## 実食！！
 
-**カレーどこいっちゃったよ！ :curry:**
+**カレーどこいっちゃったよ！ 🍛**
 
 ---
 
@@ -483,17 +483,17 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 生活しててすごいって
 
-**超尊敬** してるんだからね！ :bow: :bow: :bow:
+**超尊敬** してるんだからね！ 🙇 🙇 🙇
 
 ---
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**パンパカパーン！ :tada: :tada: :tada:**
+**パンパカパーン！ 🎉 🎉 🎉**
 
 鳥取が誇る！
 
-**二十世紀梨のカレーが完成だゾ！ :muscle:**
+**二十世紀梨のカレーが完成だゾ！ 💪**
 
 **やべえ・・・！チャレンジングで旨そう！！！**
 
@@ -505,7 +505,7 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 すり下ろした感なのかな？
 
-**わくわくだ・・・！ :yum: :yum: :yum:**
+**わくわくだ・・・！ 😋 😋 😋**
 
 ---
 
@@ -513,33 +513,33 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 うっひょー！！
 
-**もう我慢できないよー！！！ :tired_face: :tired_face: :tired_face:**
+**もう我慢できないよー！！！ 😫 😫 😫**
 
 ---
 
 早くいただいちゃおう！
 
-鳥取の自然が生み出した幸に感謝して！ :pray:
+鳥取の自然が生み出した幸に感謝して！ 🙏
 
-**いただきまーす！！！ :pray: :pray: :pray:**
-
----
-
-（モグッ）
-
----
-
-**あまっ・・・！ :satisfied: :satisfied: :satisfied:**
+**いただきまーす！！！ 🙏 🙏 🙏**
 
 ---
 
 （モグッ）
 
+---
+
+**あまっ・・・！ 😆 😆 😆**
+
+---
+
+（モグッ）
+
 （モグッ）
 
 ---
 
-**あまくてうまーい！！！ :satisfied: :satisfied: :satisfied:**
+**あまくてうまーい！！！ 😆 😆 😆**
 
 ---
 
@@ -563,11 +563,11 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 ![ホアジャオ劇場](photo38.jpg)
 
-せんせー！ :cry:
+せんせー！ 😢
 
-**せんせー！！ :cry: :cry:**
+**せんせー！！ 😢 😢**
 
-残されたわれわれはいったいどうすれば・・・！ :cold_sweat:
+残されたわれわれはいったいどうすれば・・・！ 😰
 
 ---
 
@@ -579,11 +579,11 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 ![ホアジャオ劇場](photo39.jpg)
 
-**じゃじゃーん！ :sparkles: :sparkles: :sparkles:**
+**じゃじゃーん！ ✨ ✨ ✨**
 
 **弟子！**
 
-**その1その2その3その4ー！ :fire: :fire: :fire: :fire:**
+**その1その2その3その4ー！ 🔥 🔥 🔥 🔥**
 
 みんなあわせて〜
 
@@ -591,16 +591,16 @@ https://nlab.itmedia.co.jp/nl/articles/1505/23/news026.html
 
 ![ホアジャオ劇場](photo40.jpg)
 
-**ハッピーパウダー戦隊！！！ :confetti_ball: :confetti_ball: :confetti_ball:**
+**ハッピーパウダー戦隊！！！ 🎊 🎊 🎊**
 
-**爆誕・・・！ :bomb: :bomb: :bomb:**
+**爆誕・・・！ 💣 💣 💣**
 
 ---
 
-**ドーン！！！ :boom: :boom: :boom:**
+**ドーン！！！ 💥 💥 💥**
 
 ---
 
 **鳥取 二十世紀梨カレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

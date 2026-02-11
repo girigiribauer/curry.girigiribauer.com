@@ -8,11 +8,11 @@ draft: false
 slug: 23
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**カレー食ってハッピー！ :curry: :revolving_hearts:**
+**カレー食ってハッピー！ 🍛 💞**
 
-楽しみだなー :star:
+楽しみだなー ⭐
 
-**楽しみすぎるなー :star2: :star2:**
+**楽しみすぎるなー 🌟 🌟**
 
 ---
 
@@ -20,7 +20,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 あながち的外れでも
 
-ないんだゾ！ :smile:
+ないんだゾ！ 😄
 
 ---
 
@@ -28,11 +28,11 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
-カレー食うと！ :curry:
+カレー食うと！ 🍛
 
-腸から **セロトニン** が吸収されて :innocent:
+腸から **セロトニン** が吸収されて 😇
 
-**ハッピー :revolving_hearts:** になる！らしい！
+**ハッピー 💞** になる！らしい！
 
 せんせー！
 
@@ -42,25 +42,25 @@ http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
 はー **今日のカレー** も
 
-そわそわしちゃう・・・ :nose: :dash:
+そわそわしちゃう・・・ 👃 💨
 
-**そわそわ・・・ :sun_with_face:**
+**そわそわ・・・ 🌞**
 
-**そわそわ・・・ :sun_with_face:**
+**そわそわ・・・ 🌞**
 
 ---
 
 今日はこいつ！
 
-**ばばばんっ！ :sparkles:**
+**ばばばんっ！ ✨**
 
 ---
 
 ![パッケージ](photo02.jpg)
 
-**滋賀 近江牛カレー！ :tada:**
+**滋賀 近江牛カレー！ 🎉**
 
-**うぇ〜〜〜い :metal: :sunglasses: :metal:**
+**うぇ〜〜〜い 🤘 😎 🤘**
 
 いよいよ関西・近畿付近の最後の県だぜ〜
 
@@ -68,7 +68,7 @@ http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
 ここまでくると
 
-肉だけじゃ驚かないぜ〜 :sunglasses:
+肉だけじゃ驚かないぜ〜 😎
 
 ---
 
@@ -76,39 +76,39 @@ http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
 ![バックショット](photo03.jpg)
 
-**Wow! Sexy Beef!!! :sparkling_heart: :cow: :sparkling_heart: :cow: :sparkling_heart:**
+**Wow! Sexy Beef!!! 💖 🐮 💖 🐮 💖**
 
-**近江限定** だぜ〜 :smirk_cat:
+**近江限定** だぜ〜 😼
 
 限定って言っておきながら
 
-**レトルトにしちゃった・・・ :scream_cat:**
+**レトルトにしちゃった・・・ 🙀**
 
-こいつは **ギルティだぜ〜 :alien:**
+こいつは **ギルティだぜ〜 👽**
 
 ---
 
 あ〜〜〜
 
-近江・・・！行きたい・・・！ :information_desk_person:
+近江・・・！行きたい・・・！ 💁
 
-行きたい！行きたい！ :rage:
+行きたい！行きたい！ 😡
 
-行きたい行きたい **行きたいぞ！！ :rage: :rage:**
+行きたい行きたい **行きたいぞ！！ 😡 😡**
 
 いきたーい！
 
-（ほわわわーん :innocent: :innocent: :innocent:）
+（ほわわわーん 😇 😇 😇）
 
 ---
 
 ![近江八幡駅](photo04.jpg)
 
-**おやおや〜？ :thinking_face:**
+**おやおや〜？ 🤔**
 
 またまた気付いたら
 
-**近江八幡駅に、いるぞ？？ :kissing_closed_eyes:**
+**近江八幡駅に、いるぞ？？ 😚**
 
 ---
 
@@ -116,27 +116,27 @@ http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
 そう！
 
-ここは **近江商人発祥の地 :checkered_flag:**
+ここは **近江商人発祥の地 🏁**
 
 なのだ！
 
-わー :tada:
+わー 🎉
 
-**わーわー :tada: :tada:**
+**わーわー 🎉 🎉**
 
 ---
 
 ![近江商人](photo06.jpg)
 
-**三方よし！ :arrow_left: :arrow_up: :arrow_right:**
+**三方よし！ ⬅️ ⬆️ ➡️**
 
 三方よし！は
 
-**売り手よし！ :v:**
+**売り手よし！ ✌️**
 
-**買い手よし！ :v: :v:**
+**買い手よし！ ✌️ ✌️**
 
-**世間よし！ :v: :v: :v:**
+**世間よし！ ✌️ ✌️ ✌️**
 
 の3つのことだぞ！
 
@@ -144,19 +144,19 @@ http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
 どうやら現地で
 
-それを **体現しちゃってる会社 :office:** が
+それを **体現しちゃってる会社 🏢** が
 
 あるらしい・・・！
 
-そりゃー **行かなきゃ！ :dash:**
+そりゃー **行かなきゃ！ 💨**
 
 ---
 
 ![たねや](photo07.jpg)
 
-たねやー！ :+1:
+たねやー！ 👍
 
-ラコリーナ！ :+1:
+ラコリーナ！ 👍
 
 ---
 
@@ -164,7 +164,7 @@ http://www.recruit-mp.co.jp/news/release/2015/1029_2771.html
 
 https://taneya.jp/la_collina/
 
-**おお〜 :ear_of_rice: :ear_of_rice: :ear_of_rice:**
+**おお〜 🌾 🌾 🌾**
 
 **たねや** さんがやってる、
 
@@ -172,7 +172,7 @@ https://taneya.jp/la_collina/
 
 **田舎のど真ん中** にある施設だぞ！
 
-（まじで周りなんもないぞ :sweat_smile:）
+（まじで周りなんもないぞ 😅）
 
 ---
 
@@ -184,7 +184,7 @@ https://taneya.jp/la_collina/
 
 ![たねや](photo10.jpg)
 
-**おお〜〜〜 :sparkles: :sparkles: :sparkles:**
+**おお〜〜〜 ✨ ✨ ✨**
 
 自然たっぷりの施設〜
 
@@ -194,37 +194,37 @@ https://taneya.jp/la_collina/
 
 こんな感じで
 
-メインは **バウムクーヘン！ :yum:**
+メインは **バウムクーヘン！ 😋**
 
 ---
 
 ![たねや](photo12.jpg)
 
-ひゃあああ！ :yum:
+ひゃあああ！ 😋
 
-**うまそう！ :yum: ウマソウ！ :yum:**
+**うまそう！ 😋 ウマソウ！ 😋**
 
-**UMASOU...!!! :yum: :yum: :yum:**
+**UMASOU...!!! 😋 😋 😋**
 
 でも・・・
 
 ---
 
-**1本 21,600 円でございますー！ :moneybag: :moneybag: :moneybag:**
+**1本 21,600 円でございますー！ 💰 💰 💰**
 
-**ひゃあああ！ :scream:**
-
----
-
-**まんまんまんぞく〜**
-
-**1本まんぞく〜 :yum:**
+**ひゃあああ！ 😱**
 
 ---
 
 **まんまんまんぞく〜**
 
-**1本（21,600円）まんぞく〜！！ :yum: :yum: :yum:**
+**1本まんぞく〜 😋**
+
+---
+
+**まんまんまんぞく〜**
+
+**1本（21,600円）まんぞく〜！！ 😋 😋 😋**
 
 ---
 
@@ -240,9 +240,9 @@ https://taneya.jp/la_collina/
 
 **カフェで食べちゃうぞ！**
 
-うぇ〜〜〜い :ok_woman:
+うぇ〜〜〜い 🙆‍♀️
 
-**女子力〜〜〜 :muscle: :woman: :fork_and_knife:**
+**女子力〜〜〜 💪 👩 🍴**
 
 ---
 
@@ -250,29 +250,29 @@ https://taneya.jp/la_collina/
 
 少し **街並み散策** しよ・・・
 
-**るーんるーん :notes:**
+**るーんるーん 🎶**
 
 ---
 
 ![おまえだれや](photo15.jpg)
 
-**:exclamation: :question: :exclamation: :question: :exclamation: :question:**
+**❗ ❓ ❗ ❓ ❗ ❓**
 
-おまえ、だれや・・・！ :astonished: :astonished:
+おまえ、だれや・・・！ 😲 😲
 
-**ま、マネキンか・・・びっくりした・・・ :dizzy_face:**
+**ま、マネキンか・・・びっくりした・・・ 😵**
 
 近江には、
 
 こういう **罠** が隠されているのか・・・
 
-おそろしい子・・・ :baby:
+おそろしい子・・・ 👶
 
 ---
 
 ![tworabbits](photo16.jpg)
 
-**おやおやぁ〜？ :rabbit: :rabbit:**
+**おやおやぁ〜？ 🐰 🐰**
 
 ---
 
@@ -280,9 +280,9 @@ https://taneya.jp/la_collina/
 
 https://tworabbitsbrewing.com/
 
-おやおやぁ〜？ :rabbit: :rabbit:
+おやおやぁ〜？ 🐰 🐰
 
-**おやおやぁ〜〜〜？？ :rabbit: :rabbit:**
+**おやおやぁ〜〜〜？？ 🐰 🐰**
 
 ---
 
@@ -292,21 +292,21 @@ https://tworabbitsbrewing.com/
 
 ![ビール](photo19.jpg)
 
-**ビール :beer:**
+**ビール 🍺**
 
-**どーん！ :beers: :beers: :beers:**
+**どーん！ 🍻 🍻 🍻**
 
 近江で！
 
 **近江のビールが飲み比べ** られるなんて
 
-**最高じゃないか！！！ :kissing_cat:**
+**最高じゃないか！！！ 😽**
 
 ---
 
 **Two Rabbits** さん！
 
-**最高でございます・・・！ :confetti_ball:**
+**最高でございます・・・！ 🎊**
 
 ---
 
@@ -314,13 +314,13 @@ https://tworabbitsbrewing.com/
 
 あ〜〜〜
 
-**こんなん絶対うまいやつぅ〜〜〜！ :sparkling_heart:**
+**こんなん絶対うまいやつぅ〜〜〜！ 💖**
 
 こんなんつまみながら
 
 **飲み比べ** できちゃったら
 
-**無限に飲めちゃうじゃないかー！ :rabbit: :beers: :rabbit:**
+**無限に飲めちゃうじゃないかー！ 🐰 🍻 🐰**
 
 ---
 
@@ -328,11 +328,11 @@ https://tworabbitsbrewing.com/
 
 ああ、いい・・・！
 
-こういうの、いい・・・！ :sunglasses:
+こういうの、いい・・・！ 😎
 
 酔ってるから
 
-もう **すべてが最高** に見える・・・！ :revolving_hearts:
+もう **すべてが最高** に見える・・・！ 💞
 
 ---
 
@@ -348,11 +348,11 @@ https://tworabbitsbrewing.com/
 
 **商い双六** でもやりながら、
 
-寝て明日続き回るか〜〜〜 :zzz:
+寝て明日続き回るか〜〜〜 💤
 
 ---
 
-**（ほわわわ〜〜〜ん :innocent: :zzz: :innocent: :zzz: :innocent: :zzz:）**
+**（ほわわわ〜〜〜ん 😇 💤 😇 💤 😇 💤）**
 
 ---
 
@@ -360,21 +360,21 @@ https://tworabbitsbrewing.com/
 
 **はっ！**
 
-寝て起きたら **長浜市に居たわ・・・！ :open_mouth:**
+寝て起きたら **長浜市に居たわ・・・！ 😮**
 
-びっくりびっくりー！ :stuck_out_tongue_winking_eye:
+びっくりびっくりー！ 😜
 
-**長浜** も色々ありそうだぞ！ :yum:
+**長浜** も色々ありそうだぞ！ 😋
 
-**わくわくだぞ！ :yum: :yum: :yum:**
+**わくわくだぞ！ 😋 😋 😋**
 
 ---
 
 ![恐竜](photo26.jpg)
 
-**誰！？！？ :crocodile:**
+**誰！？！？ 🐊**
 
-**何！？！？ :crocodile:**
+**何！？！？ 🐊**
 
 ---
 
@@ -386,7 +386,7 @@ http://www.shiga-amuze.com/
 
 へーー
 
-**こういうのもあるのね :thinking_face:**
+**こういうのもあるのね 🤔**
 
 ただ、そういうのばっかりじゃなくて・・・
 
@@ -396,7 +396,7 @@ http://www.shiga-amuze.com/
 
 長浜は長浜で
 
-**古い街並みがあって面白い・・・！ :mag:**
+**古い街並みがあって面白い・・・！ 🔍**
 
 ---
 
@@ -404,7 +404,7 @@ http://www.shiga-amuze.com/
 
 わー！
 
-**ガラス館！ :gem:**
+**ガラス館！ 💎**
 
 ---
 
@@ -412,35 +412,35 @@ http://www.shiga-amuze.com/
 
 わー！
 
-**オルゴール館！ :musical_note:**
+**オルゴール館！ 🎵**
 
 ---
 
 ![長濱浪漫ビール](photo32.jpg)
 
-**おやおやぁ〜？ :whale: :whale:**
+**おやおやぁ〜？ 🐳 🐳**
 
 ---
 
 ![長濱浪漫ビール](photo33.jpg)
 
-おやおやぁ〜？ :whale: :whale:
+おやおやぁ〜？ 🐳 🐳
 
-**おやおやぁ〜〜〜？？ :whale: :whale:**
+**おやおやぁ〜〜〜？？ 🐳 🐳**
 
 ---
 
 ![長濱浪漫ビール](photo34.jpg)
 
-ぶらぶらあてもなく :v:
+ぶらぶらあてもなく ✌️
 
-ふらついていたら :v: :v:
+ふらついていたら ✌️ ✌️
 
-たまたま偶然 :v: :v: :v:
+たまたま偶然 ✌️ ✌️ ✌️
 
-クラフトビールを :v: :v: :v: :v:
+クラフトビールを ✌️ ✌️ ✌️ ✌️
 
-見つけてしまったぞぉー？ :v: :v: :v: :v: :v:
+見つけてしまったぞぉー？ ✌️ ✌️ ✌️ ✌️ ✌️
 
 ---
 
@@ -448,19 +448,19 @@ http://www.shiga-amuze.com/
 
 そしてまさかの
 
-**蒸留所きたー！！！ :tada:**
+**蒸留所きたー！！！ 🎉**
 
-**わー！！！ :tada: :confetti_ball: :rocket: :barber: :cocktail:**
+**わー！！！ 🎉 🎊 🚀 💈 🍸**
 
-**わーわーわー！！！ :tada: :confetti_ball: :rocket: :barber: :cocktail: :tada: :confetti_ball: :rocket: :barber: :cocktail: :tada: :confetti_ball: :rocket: :barber: :cocktail:**
+**わーわーわー！！！ 🎉 🎊 🚀 💈 🍸 🎉 🎊 🚀 💈 🍸 🎉 🎊 🚀 💈 🍸**
 
 ---
 
 ![長濱浪漫ビール](photo36.jpg)
 
-まずは **ビール・・・！ :beer:**
+まずは **ビール・・・！ 🍺**
 
-**うぇ〜〜い :metal: :metal: :metal:**
+**うぇ〜〜い 🤘 🤘 🤘**
 
 ---
 
@@ -472,13 +472,13 @@ http://www.shiga-amuze.com/
 
 **鮒寿司、しじみの佃煮、赤こんにゃく**
 
-**どれもうまい！ :yum:**
+**どれもうまい！ 😋**
 
 ---
 
 わ〜〜〜
 
-楽しいな〜〜〜 :grinning: :grinning: :grinning:
+楽しいな〜〜〜 😀 😀 😀
 
 ---
 
@@ -498,9 +498,9 @@ http://www.shiga-amuze.com/
 
 **AMAHAGAN...!!!**
 
-**うぇ〜〜〜い！ :metal: :metal: :metal:**
+**うぇ〜〜〜い！ 🤘 🤘 🤘**
 
-逆から読むと〜？ :thinking_face:
+逆から読むと〜？ 🤔
 
 **NAGAHAMA...!!!**
 
@@ -508,15 +508,15 @@ http://www.shiga-amuze.com/
 
 ---
 
-飲み比べ・・・！ :cocktail:
+飲み比べ・・・！ 🍸
 
-**たまらん・・・！ :cocktail: :cocktail:**
+**たまらん・・・！ 🍸 🍸**
 
-ひゃっほーい！！ :innocent: :innocent:
+ひゃっほーい！！ 😇 😇
 
 ---
 
-（ほわわわーん :innocent: :innocent: :innocent:）
+（ほわわわーん 😇 😇 😇）
 
 ---
 
@@ -524,7 +524,7 @@ http://www.shiga-amuze.com/
 
 妄想旅で1泊してしまった〜
 
-**危険だ〜〜〜 :smiling_imp: :smiling_imp: :smiling_imp:**
+**危険だ〜〜〜 😈 😈 😈**
 
 ---
 
@@ -532,7 +532,7 @@ http://www.shiga-amuze.com/
 
 **妄想旅で1泊** ってどんなだよ！
 
-**カレー :curry:**どこいっちゃったよ！
+**カレー 🍛**どこいっちゃったよ！
 
 ---
 
@@ -540,13 +540,13 @@ http://www.shiga-amuze.com/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**これだ〜〜〜！ :tada: :tada: :tada:**
+**これだ〜〜〜！ 🎉 🎉 🎉**
 
 ---
 
 ![カレー](photo41.jpg)
 
-**なんだこれ！ :heartbeat:**
+**なんだこれ！ 💓**
 
 カレールーが **とろっとろ！**
 
@@ -560,33 +560,33 @@ http://www.shiga-amuze.com/
 
 うおおおお〜〜
 
-早く食べよう・・・！ :muscle:
+早く食べよう・・・！ 💪
 
 ---
 
-では、 **生産者さん** と〜 :pray:
+では、 **生産者さん** と〜 🙏
 
-**地元で頑張ってる企業さん** に感謝して〜 :pray: :pray:
+**地元で頑張ってる企業さん** に感謝して〜 🙏 🙏
 
-**いただきます！！ :pray: :pray: :pray:**
-
----
-
-（パクッ）
-
----
-
-**うまっ・・・？ :flushed:**
+**いただきます！！ 🙏 🙏 🙏**
 
 ---
 
 （パクッ）
 
+---
+
+**うまっ・・・？ 😳**
+
+---
+
+（パクッ）
+
 （パクッ）
 
 ---
 
-**うまいうまーい〜〜〜！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーい〜〜〜！！！ 😆 😆 😆**
 
 ---
 
@@ -594,7 +594,7 @@ http://www.shiga-amuze.com/
 
 具材がたくさん入っていて具材自体も楽しめる！マッシュルームもいいね！
 肉が予想外にすごい！そんなに入ってないんだけど、一口食べたら肉こそがとろっとろで感激した！
-これがたくさん入ったカレー食べたいよお・・・ :yum:
+これがたくさん入ったカレー食べたいよお・・・ 😋
 
 ---
 
@@ -604,4 +604,4 @@ http://www.shiga-amuze.com/
 
 **滋賀 近江牛カレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

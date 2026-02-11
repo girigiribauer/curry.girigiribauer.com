@@ -8,45 +8,45 @@ draft: false
 slug: 20
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**パンパカパーン！ :confetti_ball: :confetti_ball: :confetti_ball:**
+**パンパカパーン！ 🎊 🎊 🎊**
 
-**わーわー！ :clap: :clap: :clap:**
+**わーわー！ 👏 👏 👏**
 
 なななんと！
 
 このご当地カレーブログ！！
 
-**今回で20杯目ですー！ :tada: :tada: :tada:**
+**今回で20杯目ですー！ 🎉 🎉 🎉**
 
 ---
 
 **わーおめでとー！**
 
-やったー！ :+1: :+1: :+1:
+やったー！ 👍 👍 👍
 
 こんなどうでもいい駄文を
 
-書き続けて **えらい！ :+1:**
+書き続けて **えらい！ 👍**
 
 こんなくだらないブログを
 
-毎回 **読みにきてくれてすごい！ :pray:**
+毎回 **読みにきてくれてすごい！ 🙏**
 
-**チョア〜〜〜！！！ :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**チョア〜〜〜！！！ 😻 😻 😻**
 
 ---
 
-**ちょあーー？？？ :thinking_face:**
+**ちょあーー？？？ 🤔**
 
 ---
 
 ![チョアー！](photo12.jpg)
 
-**チョア〜〜〜！！！ :tired_face: :tired_face: :tired_face:**
+**チョア〜〜〜！！！ 😫 😫 😫**
 
 ---
 
-**:thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔**
 
 ---
 
@@ -62,11 +62,11 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **今日のカレーは**
 
-なんじゃろなー？？？ :yum: :yum: :yum:
+なんじゃろなー？？？ 😋 😋 😋
 
 ---
 
-今日はこいつ！ :point_right: :point_right: :point_right:
+今日はこいつ！ 👉 👉 👉
 
 ---
 
@@ -74,17 +74,17 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **兵庫 淡路牛玉ねぎカレー！**
 
-**いえー〜い :metal: :metal:**
+**いえー〜い 🤘 🤘**
 
 ---
 
 こ、こいつ・・・！
 
-**すごい・・・！ :man_with_turban:**
+**すごい・・・！ 👳‍♂️**
 
 とうとうパッケージに
 
-**カレー :curry:** じゃなくて
+**カレー 🍛** じゃなくて
 
 素材である **玉ねぎ** を載せてるぜ・・・
 
@@ -94,33 +94,33 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **やばいぜ〜〜〜**
 
-**絶対自信あるマン** だ・・・ :man:
+**絶対自信あるマン** だ・・・ 👨
 
 そのわりには
 
 **淡路牛** も
 
-さらっとアピールしてるような・・・？ :thinking_face:
+さらっとアピールしてるような・・・？ 🤔
 
 ---
 
-**バックショット** 、かもーん！ :kissing_cat: :kissing_cat: :kissing_cat:
+**バックショット** 、かもーん！ 😽 😽 😽
 
 ![バックショット](photo03.jpg)
 
-**Oh, Sexy Onion...!!! :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**Oh, Sexy Onion...!!! 💖 💖 💖**
 
 > 淡路島の玉ねぎは、糖度も高く香りも優れており、玉ねぎ特有の辛みも比較的少なく繊維も柔らかい玉ねぎです。
 
-ほえええ〜〜 :person_frowning:
+ほえええ〜〜 ☹️
 
 **すっごくあまーい！**
 
-玉ねぎなのかあ :thinking_face:
+玉ねぎなのかあ 🤔
 
 気になる！
 
-**気になるぞ！ :smiley_cat:**
+**気になるぞ！ 😺**
 
 ---
 
@@ -146,7 +146,7 @@ https://higashinakaseika.co.jp/
 
 どこの玉ねぎが使われてるかまではわかんないけど、
 
-**生産者に感謝・・・！ :pray: :pray: :pray:**
+**生産者に感謝・・・！ 🙏 🙏 🙏**
 
 ---
 
@@ -160,25 +160,25 @@ http://eki.uzunokuni.com/etc/hamburger.html
 
 入ってるんだって！
 
-**すごい！！ :hamburger: :hamburger: :hamburger:**
+**すごい！！ 🍔 🍔 🍔**
 
 ---
 
 ![ご当地バーガー](photo07.jpg)
 
-**あ〜〜これ絶対うまいやつぅ〜！ :hamburger:**
+**あ〜〜これ絶対うまいやつぅ〜！ 🍔**
 
-**こんなんずるいでしょー！ :hamburger: :yum: :hamburger:**
+**こんなんずるいでしょー！ 🍔 😋 🍔**
 
-ずるいゾー！ :smiling_imp:
+ずるいゾー！ 😈
 
-**ずるいゾずるいゾー！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**ずるいゾずるいゾー！ 😈 😈 😈**
 
 ---
 
 ![](photo08.jpg)
 
-他にどんな **おいしいもの :yum:**
+他にどんな **おいしいもの 😋**
 
 あるのかしらねー
 
@@ -186,7 +186,7 @@ http://eki.uzunokuni.com/etc/hamburger.html
 
 ---
 
-なになに〜？ :mag:
+なになに〜？ 🔍
 
 （ぽちっ）
 
@@ -196,7 +196,7 @@ http://eki.uzunokuni.com/etc/hamburger.html
 
 https://www.rakuten.co.jp/akashi-dako/
 
-**明石だこ！ :octopus:**
+**明石だこ！ 🐙**
 
 たこ！だいすき！
 
@@ -208,23 +208,23 @@ https://www.rakuten.co.jp/akashi-dako/
 
 流れの早いところに住んでるのが
 
-**おいしい** んだって・・・！ :octopus:
+**おいしい** んだって・・・！ 🐙
 
 ---
 
 タコカレーとかも
 
-**あったら今度食べよう・・・！ :curry: :octopus:**
+**あったら今度食べよう・・・！ 🍛 🐙**
 
 きっとあるでしょ！
 
-調べないけど :stuck_out_tongue_winking_eye: :stuck_out_tongue_winking_eye: :stuck_out_tongue_winking_eye:
+調べないけど 😜 😜 😜
 
 ---
 
 他にはどんな
 
-**美味しいものあるかなー？？ :yum: :yum: :yum:**
+**美味しいものあるかなー？？ 😋 😋 😋**
 
 （ぽちぽちっ）
 
@@ -234,7 +234,7 @@ https://www.rakuten.co.jp/akashi-dako/
 
 https://www.itakon.com/floor-guide
 
-**昆虫・・・！？ :thinking_face: :thinking_face: :thinking_face:**
+**昆虫・・・！？ 🤔 🤔 🤔**
 
 ここで唐突な・・・ **昆虫・・・！**
 
@@ -244,7 +244,7 @@ https://www.itakon.com/floor-guide
 
 こういうマニアックなところも
 
-**すき〜〜 :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**すき〜〜 😻 😻 😻**
 
 ---
 
@@ -252,27 +252,27 @@ https://www.itakon.com/floor-guide
 
 **昆虫** といえば・・・
 
-**あれ** しか・・・ :beetle:
+**あれ** しか・・・ 🪲
 
 ---
 
 ![昆虫](photo11.jpg)
 
-**昆虫おじさんだー！ :beetle: :bug: :honeybee:**
+**昆虫おじさんだー！ 🪲 🐛 🐝**
 
 ---
 
 ![チョアー！](photo12.jpg)
 
-**チョア〜〜〜！！！ :tired_face: :tired_face: :tired_face:**
+**チョア〜〜〜！！！ 😫 😫 😫**
 
 ---
 
 兵庫
 
-**謎スポット :rocket:**
+**謎スポット 🚀**
 
-**意外とあるぞ？ :thinking_face: :thinking_face: :thinking_face:**
+**意外とあるぞ？ 🤔 🤔 🤔**
 
 ---
 
@@ -282,13 +282,13 @@ https://syasin.biz/tinspo/nazoparad/
 
 **淡路島ナゾのパラダイス・・・！**
 
-ち、地方によくありそうなやつ・・・！ :sweat_smile:
+ち、地方によくありそうなやつ・・・！ 😅
 
 ---
 
 ![チョアー！](photo12.jpg)
 
-**チョア〜〜〜！！！ :tired_face: :tired_face: :tired_face:**
+**チョア〜〜〜！！！ 😫 😫 😫**
 
 ---
 
@@ -296,17 +296,17 @@ https://syasin.biz/tinspo/nazoparad/
 
 https://www.itamiwake.com/2013/08/b-spot.hyogo.tegarayama.html
 
-**ス、スリラー城・・・ :european_castle:**
+**ス、スリラー城・・・ 🏰**
 
 な、なんでこんなもん
 
-**作ったんや・・・ :sweat:**
+**作ったんや・・・ 😓**
 
 ---
 
 ![チョアー！](photo12.jpg)
 
-**チョア〜〜〜！！！ :tired_face: :tired_face: :tired_face:**
+**チョア〜〜〜！！！ 😫 😫 😫**
 
 ---
 
@@ -316,19 +316,19 @@ https://www.awajikoku.com/
 
 なんやこれ・・・
 
-**バーチャン・リアリティ・・・？ :thinking_face:**
+**バーチャン・リアリティ・・・？ 🤔**
 
 なんか
 
 だんだん
 
-**兵庫県が怖くなってきた・・・ :hear_no_evil: :hear_no_evil: :hear_no_evil:**
+**兵庫県が怖くなってきた・・・ 🙉 🙉 🙉**
 
 ---
 
 なかなか **個性的な方々** が
 
-**多いのね・・・ :cold_sweat: :cold_sweat: :cold_sweat:**
+**多いのね・・・ 😰 😰 😰**
 
 ---
 
@@ -346,13 +346,13 @@ https://www.awajikoku.com/
 
 どこからギャグなのか
 
-**ぜんぜんわからーん！w :dash: :dash: :dash:**
+**ぜんぜんわからーん！w 💨 💨 💨**
 
 ---
 
 ![チョアー！](photo12.jpg)
 
-**チョア〜〜〜！！！ :tired_face: :tired_face: :tired_face:**
+**チョア〜〜〜！！！ 😫 😫 😫**
 
 ---
 
@@ -362,11 +362,11 @@ https://www.awajikoku.com/
 
 ・
 
-こらあ！ :cop:
+こらあ！ 👮
 
-**チョアー！ :tired_face:** で
+**チョアー！ 😫** で
 
-**ごまかすんじゃない・・・！ :cop: :cop: :cop:**
+**ごまかすんじゃない・・・！ 👮 👮 👮**
 
 ---
 
@@ -374,15 +374,15 @@ https://www.awajikoku.com/
 
 兵庫の謎スポット探検
 
-**危険だ〜〜〜 :cold_sweat: :cold_sweat: :cold_sweat:**
+**危険だ〜〜〜 😰 😰 😰**
 
-**いろんな意味で危険〜 :imp: :imp: :imp:**
+**いろんな意味で危険〜 👿 👿 👿**
 
 ---
 
-さて、今日はどこで **カレー** 食べよかな！ :fork_and_knife: :yum: :curry:
+さて、今日はどこで **カレー** 食べよかな！ 🍴 😋 🍛
 
-**どれどれ〜？ :mag: :mag: :mag:**
+**どれどれ〜？ 🔍 🔍 🔍**
 
 （ぽちっ）
 
@@ -396,7 +396,7 @@ https://www.awajikoku.com/
 
 持って行かれすぎたから
 
-**スタンダード** なところがいい！ :star: :star: :star:
+**スタンダード** なところがいい！ ⭐ ⭐ ⭐
 
 ---
 
@@ -408,7 +408,7 @@ https://www.awajikoku.com/
 
 異国情緒あふれる街で
 
-**カレーを食う・・・！ :curry:**
+**カレーを食う・・・！ 🍛**
 
 ---
 
@@ -416,29 +416,29 @@ https://www.awajikoku.com/
 
 あああ〜〜
 
-**ここでしょ〜〜 :cupid: :cupid: :cupid:**
+**ここでしょ〜〜 💘 💘 💘**
 
-**風見鶏の館** っていうらしい！ :two_hearts: :two_hearts: :two_hearts:
+**風見鶏の館** っていうらしい！ 💕 💕 💕
 
-**ここにきーめた！ :sunglasses:**
+**ここにきーめた！ 😎**
 
 ---
 
 ## 実食！！
 
-**実食までが段々近くなっててえらい！ :tada:**
+**実食までが段々近くなっててえらい！ 🎉**
 
 ---
 
 ![チョアー！](photo12.jpg)
 
-**チョア〜〜〜！！！ :tired_face: :tired_face: :tired_face:**
+**チョア〜〜〜！！！ 😫 😫 😫**
 
 ---
 
 こら〜
 
-**そういうとこやぞ！ :fire: :fire: :fire:**
+**そういうとこやぞ！ 🔥 🔥 🔥**
 
 ---
 
@@ -446,17 +446,17 @@ https://www.awajikoku.com/
 
 ---
 
-**かんせーい！ :confetti_ball: :confetti_ball: :confetti_ball:**
+**かんせーい！ 🎊 🎊 🎊**
 
-完成かんせーい！ :raised_hands:
+完成かんせーい！ 🙌
 
 ![カレーとパッケージ](heroimage.jpg)
 
-旨そう！ :yum:
+旨そう！ 😋
 
-ウマソウ！ :yum: :yum:
+ウマソウ！ 😋 😋
 
-**UMASOU...!!! :yum: :yum: :yum:**
+**UMASOU...!!! 😋 😋 😋**
 
 ---
 
@@ -464,41 +464,41 @@ https://www.awajikoku.com/
 
 はあああ〜〜〜
 
-どんな味がするんだろう？ :satisfied:
+どんな味がするんだろう？ 😆
 
-**楽しみすぎる・・・！ :satisfied: :satisfied:**
+**楽しみすぎる・・・！ 😆 😆**
 
 ---
 
 ![カレー](photo22.jpg)
 
-もう・・・！ :rage:
+もう・・・！ 😡
 
-はやく・・・！ :rage: :rage:
+はやく・・・！ 😡 😡
 
-**食べたいので・・・！  :rage:  :rage:  :rage:**
-
----
-
-**いただきまーす！ :pray: :pray: :pray:**
+**食べたいので・・・！  😡  😡  😡**
 
 ---
 
-（モグッ）
-
----
-
-**おおっ・・・！ :flushed:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
 （モグッ）
 
+---
+
+**おおっ・・・！ 😳**
+
+---
+
+（モグッ）
+
 （モグッ）
 
 ---
 
-**うまいうまーい！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーい！！！ 😆 😆 😆**
 
 ---
 
@@ -510,15 +510,15 @@ https://www.awajikoku.com/
 
 ---
 
-こいつはうめえ・・・！ :yum:
+こいつはうめえ・・・！ 😋
 
-こいつはうめえ・・・！！ :yum: :yum:
+こいつはうめえ・・・！！ 😋 😋
 
 ---
 
 そろそろせんせーを呼ぼう・・・！
 
-今日も **せんせーの出番** だ・・・！ :innocent:
+今日も **せんせーの出番** だ・・・！ 😇
 
 さあみんな一緒にー！
 
@@ -534,24 +534,24 @@ https://www.awajikoku.com/
 
 ![ホアジャオせんせー](photo23.jpg)
 
-**ほわわわわ〜ん！ :innocent: :innocent: :innocent:**
+**ほわわわわ〜ん！ 😇 😇 😇**
 
-はい :sunglasses:
-
-（ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
-
-きょうも :sunglasses:
+はい 😎
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-ふりふり :sunglasses:
+きょうも 😎
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-しましょうねえ〜 :innocent:
+ふりふり 😎
+
+（ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
+
+しましょうねえ〜 😇
 
 ---
 
 **兵庫 淡路牛玉ねぎカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

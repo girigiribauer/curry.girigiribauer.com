@@ -11,7 +11,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **ご当地カレーブログ** の1日は
 
-布を敷くことから始まる :sparkles: :sparkles: :sparkles:
+布を敷くことから始まる ✨ ✨ ✨
 
 ・
 
@@ -27,37 +27,37 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 実は **100円で買ったやつ**
 
-なんですよねえ〜 :moneybag:
+なんですよねえ〜 💰
 
 ---
 
-**唐突なチープ感！！ :moneybag:**
+**唐突なチープ感！！ 💰**
 
-:pig: :pig: :pig:
+🐷 🐷 🐷
 
-気持ちは豪華にいくゾー！ :muscle:
+気持ちは豪華にいくゾー！ 💪
 
 ---
 
-今日の **カレー :curry:** はこれ！
+今日の **カレー 🍛** はこれ！
 
 ---
 
 ![パッケージ](photo02.jpg)
 
-**山梨 小林牧場の甲州ワインビーフカレー！ :tada:**
+**山梨 小林牧場の甲州ワインビーフカレー！ 🎉**
 
 とうとう **山梨** までやってきたー！
 
 この **『なんとか牧場』** って名前のやつ
 
-**しゅき〜〜 :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**しゅき〜〜 😻 😻 😻**
 
 ---
 
 今回は
 
-**小林牧場** さん！ :cow:
+**小林牧場** さん！ 🐮
 
 ---
 
@@ -67,21 +67,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ・・・
 
-そ、そんなことないぞ！ :worried: :worried: :worried:
+そ、そんなことないぞ！ 😟 😟 😟
 
 ---
 
-**バックショットはこれ！ :dancer:**
+**バックショットはこれ！ 💃**
 
 ---
 
 ![バックショット](photo03.jpg)
 
-**Foo! Wine and Beef Sexy...!!! :sparkling_heart: :wine_glass: :sparkling_heart: :cow: :sparkling_heart:**
+**Foo! Wine and Beef Sexy...!!! 💖 🍷 💖 🐮 💖**
 
-**ワインビーフ** って、なんぞ？ :thinking_face:
+**ワインビーフ** って、なんぞ？ 🤔
 
-ワイン飲ませてるのかな・・・ :wine_glass:
+ワイン飲ませてるのかな・・・ 🍷
 
 そんなまさか〜
 
@@ -93,7 +93,7 @@ https://www.winebeef.co.jp/kobayashi
 
 **山梨の小林牧場** さん！
 
-ウェブサイト、ちゃんとあっていいね！ :+1:
+ウェブサイト、ちゃんとあっていいね！ 👍
 
 ---
 
@@ -101,7 +101,7 @@ https://www.winebeef.co.jp/kobayashi
 
 https://www.winebeef.co.jp/beef
 
-なるほどー！ :hatched_chick:
+なるほどー！ 🐥
 
 ワインのために絞った
 
@@ -111,17 +111,17 @@ https://www.winebeef.co.jp/beef
 
 ---
 
-うしうしー :cow:
+うしうしー 🐮
 
-**うしうしー :cow: :cow:**
+**うしうしー 🐮 🐮**
 
 ・・・じゃなかった
 
-**うまうまー :horse: :horse:**
+**うまうまー 🐴 🐴**
 
 美味いもん
 
-**食べてるぜー！ :yum: :cow: :fork_and_knife:**
+**食べてるぜー！ 😋 🐮 🍴**
 
 ---
 
@@ -129,9 +129,9 @@ https://www.winebeef.co.jp/beef
 
 おお〜スタッフのみなさんだ
 
-**生産者さんに感謝・・・！ :pray: :pray: :pray:**
+**生産者さんに感謝・・・！ 🙏 🙏 🙏**
 
-おいしいカレーをありがとう・・・ :curry: :pray:
+おいしいカレーをありがとう・・・ 🍛 🙏
 
 ---
 
@@ -139,7 +139,7 @@ https://www.winebeef.co.jp/beef
 
 なんで **ワインビーフ** なんだろ〜？
 
-有名なのかな〜？ :thinking_face:
+有名なのかな〜？ 🤔
 
 （ぽちっ）
 
@@ -151,23 +151,23 @@ https://www.suntory.co.jp/wine/nihon/column/daihyo01.html
 
 **甲州ワイン！**
 
-聞いたこと、あるぞ！ :v:
+聞いたこと、あるぞ！ ✌️
 
 山梨！
 
-**ブドウ** で有名らしい！ :grapes:
+**ブドウ** で有名らしい！ 🍇
 
 **ブドウ祭りじゃー！**
 
-ブドウ :grapes: でわっしょい！ :grapes:
+ブドウ 🍇 でわっしょい！ 🍇
 
-わっしょい！ :grapes: ブドウ！！ :grapes:
+わっしょい！ 🍇 ブドウ！！ 🍇
 
-**ブドウ :grapes: :grapes: でわっしょい！ :grapes: :grapes:**
+**ブドウ 🍇 🍇 でわっしょい！ 🍇 🍇**
 
-**わっしょい！ :grapes: :grapes: ブドウ！！ :grapes: :grapes:**
+**わっしょい！ 🍇 🍇 ブドウ！！ 🍇 🍇**
 
-**わーーー :clap: :clap: :clap:**
+**わーーー 👏 👏 👏**
 
 ---
 
@@ -175,19 +175,19 @@ https://www.suntory.co.jp/wine/nihon/column/daihyo01.html
 
 https://www.yamanashi-kankou.jp/taste/wine/about03.html
 
-ふむふむ〜？ :thinking_face:
+ふむふむ〜？ 🤔
 
 > 甲州ぶどう自体は紫がかったピンク色。しかし果汁は白く、通常この果汁のみからワインを造るため、甲州は「白ワイン」なのです。ときおりほんのりと色づくことはりますが、決して赤ワインにはならないのが特徴です。
 
-**なるほど！甲州ワイン :wine_glass:**
+**なるほど！甲州ワイン 🍷**
 
 **へーそうなんだー！白ワイン！**
 
 飲みたい！飲みたくなってきたぞ！
 
-**飲みたい！ :rage:**
+**飲みたい！ 😡**
 
-**飲みたい飲みたいぞー！ :rage: :rage:**
+**飲みたい飲みたいぞー！ 😡 😡**
 
 ---
 
@@ -201,11 +201,11 @@ https://www.yamanashi-kankou.jp/taste/wine/about03.html
 
 ![ハローキティ](photo09.jpg)
 
-**:exclamation: :question: :exclamation: :question: :exclamation: :question: :exclamation: :question:**
+**❗ ❓ ❗ ❓ ❗ ❓ ❗ ❓**
 
-えっなにこれ・・・ :sweat_smile:
+えっなにこれ・・・ 😅
 
-**どういうことなの・・・ :sweat_smile: :sweat_smile: :sweat_smile:**
+**どういうことなの・・・ 😅 😅 😅**
 
 ---
 
@@ -217,11 +217,11 @@ https://www.sanrio.co.jp/areasolution/case/yamanashi/
 
 あんた、本当に・・・
 
-**仕事選びませんな・・・ :star2:**
+**仕事選びませんな・・・ 🌟**
 
 **世界で一番働く猫**
 
-かもしれない・・・ :heart_eyes_cat:
+かもしれない・・・ 😻
 
 ---
 
@@ -229,49 +229,49 @@ https://www.sanrio.co.jp/areasolution/case/yamanashi/
 
 **実はあまり関係がな・・・**
 
-**あっいやなんでも・・・ :neutral_face:**
+**あっいやなんでも・・・ 😐**
 
 ---
 
-**こらー！ :cop:**
+**こらー！ 👮**
 
 そういう **大人の事情** 的なことを
 
-**言ってはいけません！ :cop: :rotating_light:**
+**言ってはいけません！ 👮 🚨**
 
 ---
 
-そろそろ美味しいもの :yum:
+そろそろ美味しいもの 😋
 
 **食べたいなー（唐突な脱線）**
 
 ---
 
-![小作](photo11.jpg):rotating_light:
+![小作](photo11.jpg)🚨
 
 http://www.kosaku.co.jp/
 
 **小作** 、って店のほうとう
 
-おいしいらしい・・・！ :yum: :yum:
+おいしいらしい・・・！ 😋 😋
 
-美味しいって **ほんとう〜？ :thinking_face:**
-
-・
+美味しいって **ほんとう〜？ 🤔**
 
 ・
 
 ・
 
-**ってこらー！ :cop:**
+・
+
+**ってこらー！ 👮**
 
 でも実際食べなきゃ
 
-**わかんないよねえ〜〜〜！ :sunglasses:**
+**わかんないよねえ〜〜〜！ 😎**
 
-ほうとう〜食べたい〜〜 :two_hearts:
+ほうとう〜食べたい〜〜 💕
 
-**ほうとう〜食べたい〜食べたい〜〜 :two_hearts: :two_hearts:**
+**ほうとう〜食べたい〜食べたい〜〜 💕 💕**
 
 ---
 
@@ -285,15 +285,15 @@ http://www.kosaku.co.jp/
 
 ---
 
-**かぼちゃほうとう！ :jack_o_lantern:**
+**かぼちゃほうとう！ 🎃**
 
 > 甲州ほうとうの基本。ほうとうはここから始まりました。
 
-**まじかー、しらなかったー :grinning:**
+**まじかー、しらなかったー 😀**
 
 こりゃ〜
 
-**現地で食べないとだな！ :sunglasses:**
+**現地で食べないとだな！ 😎**
 
 ---
 
@@ -305,7 +305,7 @@ https://www.mt-fuji.gr.jp/
 
 山梨の富士五湖も有名だよね！
 
-**富士山の北側にある5つの湖！ :raised_hand:**
+**富士山の北側にある5つの湖！ ✋**
 
 ---
 
@@ -317,15 +317,15 @@ https://www.mt-fuji.gr.jp/
 
 **すごく行きやすくなっているのだ！**
 
-行きたい〜 :train:
+行きたい〜 🚋
 
-**行きたい〜 :train: 行きたい〜 :train: :train:**
+**行きたい〜 🚋 行きたい〜 🚋 🚋**
 
-行きたい！行きたい！ **行きたいぞー！ :rage:**
+行きたい！行きたい！ **行きたいぞー！ 😡**
 
 ---
 
-（ほわわわわ〜ん :innocent: :innocent: :innocent:）
+（ほわわわわ〜ん 😇 😇 😇）
 
 ・
 
@@ -337,15 +337,15 @@ https://www.mt-fuji.gr.jp/
 
 ![河口湖駅](photo15.jpg)
 
-**はっ！ :dizzy_face:**
+**はっ！ 😵**
 
 気付いたら
 
-**河口湖駅に居た・・・！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**河口湖駅に居た・・・！ 😈 😈 😈**
 
 ---
 
-**ぶいーん！ :car: :dash:**
+**ぶいーん！ 🚗 💨**
 
 ---
 
@@ -355,9 +355,9 @@ https://www.mt-fuji.gr.jp/
 
 本栖湖の **浩庵キャンプ場** に
 
-きちゃったぞ！ :tent:
+きちゃったぞ！ ⛺
 
-**いえーい！ :v: :v:**
+**いえーい！ ✌️ ✌️**
 
 ---
 
@@ -367,15 +367,15 @@ https://www.mt-fuji.gr.jp/
 
 こんなとこでみんな
 
-**キャンプ :tent:** してるのかー！
+**キャンプ ⛺** してるのかー！
 
 ---
 
 ![富士山](photo18.jpg)
 
-**富士山・・・ :mount_fuji:**
+**富士山・・・ 🗻**
 
-最高やないか・・・ :sparkles: :sparkles: :sparkles:
+最高やないか・・・ ✨ ✨ ✨
 
 ---
 
@@ -383,29 +383,29 @@ https://www.mt-fuji.gr.jp/
 
 おおっと！
 
-**焚き火台** と **薪** があるな・・・？ :thinking_face:
+**焚き火台** と **薪** があるな・・・？ 🤔
 
-**これをこうして・・・ :muscle:**
+**これをこうして・・・ 💪**
 
 ---
 
 ![焚き火](photo20.jpg)
 
-**こうじゃ・・・！ :muscle: :muscle: :muscle:**
+**こうじゃ・・・！ 💪 💪 💪**
 
 ---
 
 そして〜〜〜
 
-**ファイヤー！ :fire: :fire: :fire:**
+**ファイヤー！ 🔥 🔥 🔥**
 
 ---
 
 ![焚き火](photo21.jpg)
 
-**いえーい！ :tada: :tada: :tada:**
+**いえーい！ 🎉 🎉 🎉**
 
-**焚き火だいえーい！ :v: :v: :v:**
+**焚き火だいえーい！ ✌️ ✌️ ✌️**
 
 ---
 
@@ -413,27 +413,27 @@ https://www.mt-fuji.gr.jp/
 
 全然飽きない・・・
 
-**無限に見ていられる・・・ :sparkles: :star: :sparkles: :star: :sparkles: :star:**
+**無限に見ていられる・・・ ✨ ⭐ ✨ ⭐ ✨ ⭐**
 
 ---
 
 ![富士山](photo23.jpg)
 
-ときどき **風景見ながら・・・ :mount_fuji:**
+ときどき **風景見ながら・・・ 🗻**
 
 ---
 
 ![焚き火](photo24.jpg)
 
-そして **また焚き火を見る・・・ :fire:**
+そして **また焚き火を見る・・・ 🔥**
 
 ---
 
 ![焚き火](photo25.jpg)
 
-気付いたら夜・・・！ :fire:
+気付いたら夜・・・！ 🔥
 
-**焚き火、危険だ〜 :smiling_imp: :fire: :smiling_imp: :fire: :smiling_imp:**
+**焚き火、危険だ〜 😈 🔥 😈 🔥 😈**
 
 ・・・
 
@@ -449,17 +449,17 @@ https://www.mt-fuji.gr.jp/
 
 **アルミホイルに包んで**
 
-**雑に食べ物投げ込んじゃう！ :apple:**
+**雑に食べ物投げ込んじゃう！ 🍎**
 
-**雑キャン :tent:** だぜ〜
+**雑キャン ⛺** だぜ〜
 
 ---
 
 ![焚き火](photo27.jpg)
 
-**雑に食べ物焼いちゃう！ :fire:**
+**雑に食べ物焼いちゃう！ 🔥**
 
-**雑キャン :tent: :tent: :tent:** だぜ〜
+**雑キャン ⛺ ⛺ ⛺** だぜ〜
 
 ---
 
@@ -469,9 +469,9 @@ https://www.mt-fuji.gr.jp/
 
 **食べ終わっても！！**
 
-**焚き火を！！ :fire:**
+**焚き火を！！ 🔥**
 
-**やめない！！！ :smiling_imp:**
+**やめない！！！ 😈**
 
 ---
 
@@ -481,15 +481,15 @@ https://www.mt-fuji.gr.jp/
 
 **なっても！！**
 
-**焚き火を！！ :fire:**
+**焚き火を！！ 🔥**
 
-**やめない！！！ :smiling_imp:**
+**やめない！！！ 😈**
 
 ---
 
 ![焚き火](photo30.jpg)
 
-**焚き火、危険すぎる〜 :smiling_imp: :fire: :smiling_imp: :fire: :smiling_imp:**
+**焚き火、危険すぎる〜 😈 🔥 😈 🔥 😈**
 
 ---
 
@@ -499,21 +499,21 @@ https://www.mt-fuji.gr.jp/
 
 ・
 
-**はっ！ :hushed:**
+**はっ！ 😯**
 
-気付いたら **焚き火ブログ :fire:** になってた〜
+気付いたら **焚き火ブログ 🔥** になってた〜
 
-**危険だ〜 :rage: :rage: :rage:**
+**危険だ〜 😡 😡 😡**
 
 ---
 
-もうカレー食べるの :curry:
+もうカレー食べるの 🍛
 
-ここでいいでしょ〜〜 :sparkling_heart: :sparkling_heart: :sparkling_heart:
+ここでいいでしょ〜〜 💖 💖 💖
 
 ![富士山](photo18.jpg)
 
-**これ！ :mount_fuji: :mount_fuji: :mount_fuji:**
+**これ！ 🗻 🗻 🗻**
 
 ---
 
@@ -527,11 +527,11 @@ https://www.mt-fuji.gr.jp/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**ででーん！ :confetti_ball: :confetti_ball: :confetti_ball:**
+**ででーん！ 🎊 🎊 🎊**
 
 **小林牧場の甲州ワインビーフカレー** の
 
-できあがり〜 :tada: :tada:
+できあがり〜 🎉 🎉
 
 **肉が旨そう** だ〜
 
@@ -543,9 +543,9 @@ https://www.mt-fuji.gr.jp/
 
 ![カレー](photo31.jpg)
 
-**はあ〜〜〜 :yum: :cupid:**
+**はあ〜〜〜 😋 💘**
 
-**食べたい〜〜〜 :yum: :fork_and_knife:**
+**食べたい〜〜〜 😋 🍴**
 
 ---
 
@@ -553,7 +553,7 @@ https://www.mt-fuji.gr.jp/
 
 ではでは
 
-**いただきまーす！ :pray: :pray: :pray:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
@@ -561,7 +561,7 @@ https://www.mt-fuji.gr.jp/
 
 ---
 
-**おおっ・・・！ :flushed:**
+**おおっ・・・！ 😳**
 
 ---
 
@@ -571,7 +571,7 @@ https://www.mt-fuji.gr.jp/
 
 ---
 
-**うまいうまーい！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーい！！！ 😆 😆 😆**
 
 ---
 
@@ -584,12 +584,12 @@ https://www.mt-fuji.gr.jp/
 
 ![2代目ホアジャオせんせー、死す](photo33.jpg)
 
-**2代目ホアジャオせんせー、死す・・・！ :innocent:**
+**2代目ホアジャオせんせー、死す・・・！ 😇**
 
-せんせー **「ジャオ〜・・・ :innocent: :innocent: :innocent:」**
+せんせー **「ジャオ〜・・・ 😇 😇 😇」**
 
 ---
 
 **山梨 小林牧場の甲州ワインビーフカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

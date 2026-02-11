@@ -8,25 +8,25 @@ draft: false
 slug: 14
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**気づいちゃったんだよね・・・ :smirk:**
+**気づいちゃったんだよね・・・ 😏**
 
 ---
 
 毎日のカレーのわくわく感・・・
 
-これ **給食のわくわく感だー！ :two_men_holding_hands:**
+これ **給食のわくわく感だー！ 👬**
 
 ---
 
-お昼まだかなー！ :boy:
+お昼まだかなー！ 👦
 
-（そわそわ・・・） :boy:
+（そわそわ・・・） 👦
 
-お昼まだかなー！ :girl:
+お昼まだかなー！ 👧
 
-（そわそわ・・・） :girl:
+（そわそわ・・・） 👧
 
-**ってことなのよ！！ :muscle:**
+**ってことなのよ！！ 💪**
 
 ---
 
@@ -36,7 +36,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 わくわくわくわく・・・！
 
-**わくわくわくわく・・・！ :smile:**
+**わくわくわくわく・・・！ 😄**
 
 ---
 
@@ -54,15 +54,15 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 ---
 
-まじかー :thinking_face: :thinking_face: :thinking_face:
+まじかー 🤔 🤔 🤔
 
-時代はやはり **YouTuber :star2:** かあー :flushed: :flushed: :flushed:
+時代はやはり **YouTuber 🌟** かあー 😳 😳 😳
 
 ---
 
 気を取り直して！
 
-今日の **カレー :curry:** はこいつじゃ！
+今日の **カレー 🍛** はこいつじゃ！
 
 ---
 
@@ -72,9 +72,9 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 いえーい！
 
-**どんどんぱふぱふー :confetti_ball: :confetti_ball: :confetti_ball:**
+**どんどんぱふぱふー 🎊 🎊 🎊**
 
-**肉じゃがきたー！ :yum: :yum: :yum:**
+**肉じゃがきたー！ 😋 😋 😋**
 
 **UMASOU!!!**
 
@@ -86,7 +86,7 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 > 肉じゃがの素材感を大切にしました。
 
-**ですって！！ :v:**
+**ですって！！ ✌️**
 
 ---
 
@@ -94,15 +94,15 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 いいえ
 
-**肉じゃがカレーです！(ﾄﾞﾔｧ) :smiling_imp:**
+**肉じゃがカレーです！(ﾄﾞﾔｧ) 😈**
 
 ---
 
 バックショット、見たいじゃろ？
 
-**すけべじゃのう〜 :blush:**
+**すけべじゃのう〜 😊**
 
-**すけべえじゃのう〜 :blush: :blush: :blush:**
+**すけべえじゃのう〜 😊 😊 😊**
 
 ---
 
@@ -112,7 +112,7 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 ![バックショット](photo05.jpg)
 
-**Oh, Beauty and Sexy...!  :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**Oh, Beauty and Sexy...!  💖 💖 💖**
 
 具が大きいのが自慢ですって！！
 
@@ -124,11 +124,11 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 だったらしいぞ！
 
-**僕は毎日カレーだ！ :curry: :curry: :curry:**
+**僕は毎日カレーだ！ 🍛 🍛 🍛**
 
-うぇーい！ :v: :stuck_out_tongue_winking_eye: :v:
+うぇーい！ ✌️ 😜 ✌️
 
-**うぇいうぇーい！ :v: :stuck_out_tongue_winking_eye: :v:**
+**うぇいうぇーい！ ✌️ 😜 ✌️**
 
 ---
 
@@ -136,7 +136,7 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 **行きたいとこ**
 
-**たくさんある** んじゃけぇ〜 :baby:
+**たくさんある** んじゃけぇ〜 👶
 
 （ぽちっ）
 
@@ -146,7 +146,7 @@ https://www.youtube.com/channel/UCdCsSSokazx-GBM-6boSpiA
 
 https://www.hiroshima-kankou.com
 
-**ひろしま観光ナビ！ :eyes:**
+**ひろしま観光ナビ！ 👀**
 
 カープっぽさ〜
 
@@ -162,25 +162,25 @@ https://www.hiroshima-kankou.com
 
 https://www.hiroshima-kankou.com/usagi/usagi/top
 
-**はわわわわ〜〜〜〜！！！ :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**はわわわわ〜〜〜〜！！！ 😻 😻 😻**
 
 これがうわさに聞く
 
-**うさぎ島・・・！ :rabbit:**
+**うさぎ島・・・！ 🐰**
 
-これは行きたい！ :exclamation: :exclamation:
+これは行きたい！ ❗ ❗
 
 ---
 
 行きたい！
 
-**行きたいよぅ！ :tired_face:**
+**行きたいよぅ！ 😫**
 
-もふもふしたいよぅ！！！ :rabbit:
+もふもふしたいよぅ！！！ 🐰
 
 **もふもふ祭りじゃー！！**
 
-**もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit: もふ :rabbit:** **もふ :rabbit: :rabbit: もふ :rabbit: :rabbit: もふ :rabbit: :rabbit: もふ :rabbit: :rabbit: もふ :rabbit: :rabbit: もふ :rabbit: :rabbit: もふ :rabbit: :rabbit:**
+**もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰 もふ 🐰** **もふ 🐰 🐰 もふ 🐰 🐰 もふ 🐰 🐰 もふ 🐰 🐰 もふ 🐰 🐰 もふ 🐰 🐰 もふ 🐰 🐰**
 
 ---
 
@@ -188,7 +188,7 @@ https://www.hiroshima-kankou.com/usagi/usagi/top
 
 しまなみ街道も行きたーい！
 
-**行きたいんだよね！ :bicyclist:**
+**行きたいんだよね！ 🚴**
 
 （ぽちっ）
 
@@ -200,21 +200,21 @@ https://www.hiroshima-kankou.com/shimanami/island/top
 
 **サイクリング** の聖地ー！
 
-こぎこぎ・・・ :bicyclist:
+こぎこぎ・・・ 🚴
 
-**こぎこぎ・・・ :bicyclist: :bicyclist:**
+**こぎこぎ・・・ 🚴 🚴**
 
 ---
 
 なんか
 
-**サイクリング :bicyclist:** に
+**サイクリング 🚴** に
 
 色々 **やさしい場所！**
 
 なんだって！
 
-**へえ〜〜〜 :open_mouth:**
+**へえ〜〜〜 😮**
 
 ---
 
@@ -222,13 +222,13 @@ https://www.hiroshima-kankou.com/shimanami/island/top
 
 https://www.hiroshima-kankou.com/cycling/cycling/top
 
-**ほえー！ :smiley:**
+**ほえー！ 😃**
 
 すごい！
 
 こんなにも
 
-**サイクリング :bicyclist:**
+**サイクリング 🚴**
 
 に **おすすめのスポット** が用意されてる！
 
@@ -240,19 +240,19 @@ http://hiroshima-welcome.jp/kanpai/special/jitensya/
 
 ひゃああ！
 
-行きたい！ :rage:
+行きたい！ 😡
 
-**行きたいぞ！！ :rage: :rage: :rage:**
+**行きたいぞ！！ 😡 😡 😡**
 
 ---
 
 **愛媛県今治市** から！
 
-自転車こぎーの！ :bicyclist:
+自転車こぎーの！ 🚴
 
-しまなみ街道通りーの！ :bicyclist: :bicyclist:
+しまなみ街道通りーの！ 🚴 🚴
 
-**自転車こぎーの！ :bicyclist: :bicyclist: :bicyclist:**
+**自転車こぎーの！ 🚴 🚴 🚴**
 
 **尾道** 到着しぃーの・・・
 
@@ -262,15 +262,15 @@ http://hiroshima-welcome.jp/kanpai/special/jitensya/
 
 http://www.onomichi-matsuri.jp/jizakana/
 
-**ご褒美ドーン！ :star: :star: :star:**
+**ご褒美ドーン！ ⭐ ⭐ ⭐**
 
-**はああああ〜〜〜〜 :innocent: :innocent: :innocent:**
+**はああああ〜〜〜〜 😇 😇 😇**
 
 ---
 
 妄想旅・・・！
 
-**危険すぎる・・・！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**危険すぎる・・・！ 😈 😈 😈**
 
 ---
 
@@ -282,15 +282,15 @@ https://www.jalan.net/news/article/102929/
 
 尾道ラーメンが
 
-**あるな？？？ :ramen:**
+**あるな？？？ 🍜**
 
 （ここから罠のターン）
 
 ---
 
-ラーメンは危険・・・ :ramen:
+ラーメンは危険・・・ 🍜
 
-**ラーメンは危険・・・！ :ramen: :ramen: :ramen:**
+**ラーメンは危険・・・！ 🍜 🍜 🍜**
 
 ・
 
@@ -308,9 +308,9 @@ https://www.jalan.net/news/article/102929/
 
 https://aumo.jp/articles/24865
 
-どわーん！ :ramen:
+どわーん！ 🍜
 
-**どわわわーん！！ :ramen: :ramen: :ramen:**
+**どわわわーん！！ 🍜 🍜 🍜**
 
 こんなん **絶対うまいやつぅー！**
 
@@ -328,33 +328,33 @@ https://aumo.jp/articles/24865
 
 https://pizza-links.com/
 
-**ピザの自販機 :pizza:** きたー！
+**ピザの自販機 🍕** きたー！
 
 時代の **最先端** を行ってるぜ・・・！
 
-**:pizza: :pizza: :pizza:**
+**🍕 🍕 🍕**
 
 ---
 
-ラーメン！ :ramen: ピザ！ :pizza:
-ラーメン！ :ramen: ピザ！ :pizza:
-ラーメン！ :ramen: ピザ！ :pizza:
-ラーメン！ :ramen: ピザ！ :pizza:
-ラーメン！ :ramen: ピザ！ :pizza:
-ラーメン！ :ramen: ピザ！ :pizza:
+ラーメン！ 🍜 ピザ！ 🍕
+ラーメン！ 🍜 ピザ！ 🍕
+ラーメン！ 🍜 ピザ！ 🍕
+ラーメン！ 🍜 ピザ！ 🍕
+ラーメン！ 🍜 ピザ！ 🍕
+ラーメン！ 🍜 ピザ！ 🍕
 
-**ラーメン！ :ramen: ピザ！ :pizza:**
-**ラーメン！ :ramen: ピザ！ :pizza:**
-**ラーメン！ :ramen: ピザ！ :pizza:**
-**ラーメン！ :ramen: ピザ！ :pizza:**
-**ラーメン！ :ramen: ピザ！ :pizza:**
-**ラーメン！ :ramen: ピザ！ :pizza:**
+**ラーメン！ 🍜 ピザ！ 🍕**
+**ラーメン！ 🍜 ピザ！ 🍕**
+**ラーメン！ 🍜 ピザ！ 🍕**
+**ラーメン！ 🍜 ピザ！ 🍕**
+**ラーメン！ 🍜 ピザ！ 🍕**
+**ラーメン！ 🍜 ピザ！ 🍕**
 
 ---
 
 ・・・はっ！
 
-**これは危険すぎる・・・！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**これは危険すぎる・・・！ 😈 😈 😈**
 
 そういえば、
 
@@ -362,17 +362,17 @@ https://pizza-links.com/
 
 ---
 
-**カレーブログだったー！ :curry: :curry: :curry:**
+**カレーブログだったー！ 🍛 🍛 🍛**
 
 きけん〜〜〜
 
 ---
 
-カレー食べる場所さがそう！ :mag:
+カレー食べる場所さがそう！ 🔍
 
 ![マップ](photo15.jpg)
 
-**どこがいいかなー？ :fork_and_knife: :yum: :+1:**
+**どこがいいかなー？ 🍴 😋 👍**
 
 ---
 
@@ -380,19 +380,19 @@ https://pizza-links.com/
 
 ああああ〜
 
-やっぱ **尾道** でしょ〜 :eyes:
+やっぱ **尾道** でしょ〜 👀
 
 この **尾道を見下ろす風景** を眺めながら
 
-カレー :curry: を食う・・・！
+カレー 🍛 を食う・・・！
 
-**圧倒的警官！ :cop: :cop: :cop:**
+**圧倒的警官！ 👮 👮 👮**
 
 ---
 
-じゃなかった :sweat:
+じゃなかった 😓
 
-**圧倒的景観！ :muscle: :muscle: :muscle:**
+**圧倒的景観！ 💪 💪 💪**
 
 ---
 
@@ -412,7 +412,7 @@ https://pizza-links.com/
 
 一瞬で
 
-**作るぞ！ :muscle: :muscle: :muscle:**
+**作るぞ！ 💪 💪 💪**
 
 ---
 
@@ -422,15 +422,15 @@ https://pizza-links.com/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**じゃじゃーーん！ :tada:**
+**じゃじゃーーん！ 🎉**
 
-**肉じゃがカレーの出来上がりー！ :confetti_ball: :confetti_ball: :confetti_ball:**
+**肉じゃがカレーの出来上がりー！ 🎊 🎊 🎊**
 
 ---
 
-いえーい！ :v: :v: :v:
+いえーい！ ✌️ ✌️ ✌️
 
-**うえいうえーい！ :ghost: :ghost: :ghost:**
+**うえいうえーい！ 👻 👻 👻**
 
 ---
 
@@ -440,15 +440,15 @@ https://pizza-links.com/
 
 圧倒的 **具材感・・・！**
 
-ごろごろしてるーぅ！ :facepunch:
+ごろごろしてるーぅ！ 👊
 
 ---
 
 ![カレー拡大](photo18.jpg)
 
-**ひゃあああ！！！ :confounded:**
+**ひゃあああ！！！ 😖**
 
-**もうたまらーん！ :tired_face: :tired_face: :tired_face:**
+**もうたまらーん！ 😫 😫 😫**
 
 ---
 
@@ -456,7 +456,7 @@ https://pizza-links.com/
 
 **感謝して！**
 
-**いただきます！！ :pray: :pray: :pray:**
+**いただきます！！ 🙏 🙏 🙏**
 
 ---
 
@@ -464,7 +464,7 @@ https://pizza-links.com/
 
 ---
 
-**ほふほふ・・・！ :satisfied: :satisfied: :satisfied:**
+**ほふほふ・・・！ 😆 😆 😆**
 
 ---
 
@@ -474,7 +474,7 @@ https://pizza-links.com/
 
 ---
 
-**ごろごろでうま〜いー！！！ :satisfied: :satisfied: :satisfied:**
+**ごろごろでうま〜いー！！！ 😆 😆 😆**
 
 ---
 
@@ -486,7 +486,7 @@ https://pizza-links.com/
 
 ---
 
-はー！ :sweat_drops:
+はー！ 💦
 
 今日も **せんせー** を呼ばなきゃ・・・！
 
@@ -500,7 +500,7 @@ https://pizza-links.com/
 
 ---
 
-せーの！ :loudspeaker:
+せーの！ 📢
 
 ---
 
@@ -516,7 +516,7 @@ https://pizza-links.com/
 
 ---
 
-**以下略！ :sunglasses:**
+**以下略！ 😎**
 
 **ドン！**
 
@@ -524,4 +524,4 @@ https://pizza-links.com/
 
 **広島 呉海軍亭肉じゃがカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

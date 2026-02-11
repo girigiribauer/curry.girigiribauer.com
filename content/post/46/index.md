@@ -9,41 +9,41 @@ slug: 46
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
 
-とうとう・・・！ :sob:
+とうとう・・・！ 😭
 
 とうとう **本州の北の端** まできた！！
 
-きたぞ・・・！！ :raised_hands: :raised_hands:
+きたぞ・・・！！ 🙌 🙌
 
 ---
 
-本州最後のカレーは〜？？？ :curry:
+本州最後のカレーは〜？？？ 🍛
 
-**これっ！ :boom:**
+**これっ！ 💥**
 
 ---
 
 ![パッケージ](photo01.jpg)
 
-**青森 大間まぐろカレー！！ :fish: :fish: :fish:**
+**青森 大間まぐろカレー！！ 🐟 🐟 🐟**
 
-ど直球ストレートきたー！ :fish:
+ど直球ストレートきたー！ 🐟
 
 ---
 
-バックショットは〜 :eyes:
+バックショットは〜 👀
 
 ---
 
 ![バックショット](photo02.jpg)
 
-**Oh, Sexy Tuna...!!! :sparkling_heart: :fish: :sparkling_heart: :fish: :sparkling_heart:**
+**Oh, Sexy Tuna...!!! 💖 🐟 💖 🐟 💖**
 
 そして安定の
 
-賞味期限切れ〜〜〜 :sweat: :sweat: :sweat:
+賞味期限切れ〜〜〜 😓 😓 😓
 
-**すまん〜 :pray: :pray: :bow: :bow:**
+**すまん〜 🙏 🙏 🙇 🙇**
 
 （さっさと終わらせんからや・・・）
 
@@ -52,15 +52,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 だが！
 
-頑張って **食べて** 終わらせる・・・！ :muscle:
+頑張って **食べて** 終わらせる・・・！ 💪
 
 ---
 
-大間かあ〜〜〜 :thinking_face:
+大間かあ〜〜〜 🤔
 
-行ったことないんだよなあ〜〜 :thinking_face: :thinking_face:
+行ったことないんだよなあ〜〜 🤔 🤔
 
-（ぽちぽち〜 :mag: ）
+（ぽちぽち〜 🔍 ）
 
 ---
 
@@ -68,9 +68,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 https://www.town.ooma.lg.jp/kanko
 
-ほほー **大間崎ー :fu:**
+ほほー **大間崎ー 🖕**
 
-北の端だぜー :sparkles:
+北の端だぜー ✨
 
 ---
 
@@ -78,11 +78,11 @@ https://www.town.ooma.lg.jp/kanko
 
 なんかこういうの
 
-**行ったった感** あるよねー :trophy:
+**行ったった感** あるよねー 🏆
 
 北海道まで
 
-けっこう近いらしい・・・！ :eyes:
+けっこう近いらしい・・・！ 👀
 
 ---
 
@@ -90,11 +90,11 @@ https://www.town.ooma.lg.jp/kanko
 
 https://www.tsugarukaikyo.co.jp/
 
-**船ー！！ :ferry:**
+**船ー！！ ⛴️**
 
-**フェリー！！！ :ferry: :ferry:**
+**フェリー！！！ ⛴️ ⛴️**
 
-**Foo!!! :swimmer: :swimmer: :swimmer:**
+**Foo!!! 🏊 🏊 🏊**
 
 やーさすがに泳げないけど・・・
 
@@ -102,7 +102,7 @@ https://www.tsugarukaikyo.co.jp/
 
 ![津軽海峡フェリー](photo06.jpg)
 
-でも **近いよね！ :runner:**
+でも **近いよね！ 🏃**
 
 **片道90分** ですって！！
 
@@ -118,7 +118,7 @@ https://r.gnavi.co.jp/g-interview/entry/another/2437
 
 なになに〜？
 
-**のっけ丼？？ :yum:**
+**のっけ丼？？ 😋**
 
 ---
 
@@ -138,7 +138,7 @@ https://r.gnavi.co.jp/g-interview/entry/another/2437
 
 **のっけーの！**
 
-わー :clap: :clap: :clap:
+わー 👏 👏 👏
 
 ---
 
@@ -152,11 +152,11 @@ https://nokkedon.jp/
 
 ![のっけ丼](photo12.jpg)
 
-あ〜〜〜 :yum:
+あ〜〜〜 😋
 
-**季節** によって違うやつ〜 :cherry_blossom: :sunflower: :fallen_leaf: :snowflake:
+**季節** によって違うやつ〜 🌸 🌻 🍂 ❄️
 
-こんなん絶対うまいじゃん！ :rage:
+こんなん絶対うまいじゃん！ 😡
 
 ---
 
@@ -166,7 +166,7 @@ https://www.hirosaki-kanko.or.jp/
 
 あ〜そうそう〜
 
-**弘前** も気になってるのよ :ear:
+**弘前** も気になってるのよ 👂
 
 ひろさきひろさきー
 
@@ -174,7 +174,7 @@ https://www.hirosaki-kanko.or.jp/
 
 ![りんご公園](photo14.jpg)
 
-**弘前市りんご公園！ :apple: :park:**
+**弘前市りんご公園！ 🍎 ��️**
 
 わーすごいイメージ通りの公園きたー
 
@@ -182,7 +182,7 @@ https://www.hirosaki-kanko.or.jp/
 
 ![りんご公園](photo15.jpg)
 
-なんかいろいろありそうだぞ？ :grinning:
+なんかいろいろありそうだぞ？ 😀
 
 ---
 
@@ -190,11 +190,11 @@ https://www.hirosaki-kanko.or.jp/
 
 なんじゃこれ！
 
-**このりんごづくしメニュー！！ :apple: :apple: :apple:**
+**このりんごづくしメニュー！！ 🍎 🍎 🍎**
 
-**りんごカツカレー :curry:** に
+**りんごカツカレー 🍛** に
 
-**りんごラーメン :ramen: ？！**
+**りんごラーメン 🍜 ？！**
 
 どゆこと・・・
 
@@ -203,9 +203,9 @@ https://www.hirosaki-kanko.or.jp/
 
 ![りんご公園](photo17.jpg)
 
-**収穫体験** までやってるって！ :apple:
+**収穫体験** までやってるって！ 🍎
 
-**りんご :apple:** の掘り下げがすごい・・・！
+**りんご 🍎** の掘り下げがすごい・・・！
 
 ---
 
@@ -213,53 +213,53 @@ https://www.hirosaki-kanko.or.jp/
 
 へーりんごにも種類があるからなんだ、へー
 
-これは **行かねば・・・！ :runner:**
+これは **行かねば・・・！ 🏃**
 
 ---
 
 ## 実食！！
 
-さーて **食べるぞ食べるぞー :muscle:**
+さーて **食べるぞ食べるぞー 💪**
 
 ---
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**ずーん！！ :crown:**
+**ずーん！！ 👑**
 
 ---
 
 ![カレー](photo18.jpg)
 
-**ばばーん！！！ :crown: :crown:**
+**ばばーん！！！ 👑 👑**
 
 どうやら **りんごとわかめ** が入ってるらしい
 
-どういう味なのか想像つかないぞ？？？ :thinking_face:
+どういう味なのか想像つかないぞ？？？ 🤔
 
 ---
 
-では生産者さんに感謝して・・・ :pray:
+では生産者さんに感謝して・・・ 🙏
 
-**いただきます！ :pray: :pray: :pray:**
-
----
-
-（パクッ）
-
----
-
-**うまーーーい！！！ :satisfied: :satisfied: :satisfied:**
+**いただきます！ 🙏 🙏 🙏**
 
 ---
 
 （パクッ）
 
+---
+
+**うまーーーい！！！ 😆 😆 😆**
+
+---
+
+（パクッ）
+
 （パクッ）
 
 ---
 
-**うまいうまーーーい！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーーーい！！！ 😆 😆 😆**
 
 ---
 
@@ -271,9 +271,9 @@ https://www.hirosaki-kanko.or.jp/
 
 やーーーー
 
-**うまかったーーー :yum:**
+**うまかったーーー 😋**
 
-あおもり・・・いいな・・・ :apple:
+あおもり・・・いいな・・・ 🍎
 
 ---
 
@@ -281,10 +281,10 @@ https://www.hirosaki-kanko.or.jp/
 
 https://www.jreast.co.jp/akita/gonosen/menu/15.html
 
-**青森にいらっしゃいビーム！！！ :sparkles: :sparkles: :sparkles:**
+**青森にいらっしゃいビーム！！！ ✨ ✨ ✨**
 
 ---
 
 **青森 大間まぐろカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

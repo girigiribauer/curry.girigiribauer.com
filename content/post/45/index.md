@@ -11,13 +11,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 さてさて？
 
-本日のカレーは？？ :curry:
+本日のカレーは？？ 🍛
 
 ![パッケージ？](photo01.jpg)
 
-じゃじゃーん！ :confetti_ball:
+じゃじゃーん！ 🎊
 
-**鯖カレー！ :fish: :curry:**
+**鯖カレー！ 🐟 🍛**
 
 ---
 
@@ -25,7 +25,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット？](photo02.jpg)
 
-**Oh, Sexy sava...!!! :sparkling_heart: :fish: :sparkling_heart: :fish: :sparkling_heart:**
+**Oh, Sexy sava...!!! 💖 🐟 💖 🐟 💖**
 
 ---
 
@@ -33,55 +33,55 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ・・・
 
-**:thinking_face:**
+**🤔**
 
 ---
 
 ![パッケージ？](photo01.jpg)
 
-よく見ると **お菓子** じゃないかー :boy: :girl:
+よく見ると **お菓子** じゃないかー 👦 👧
 
 ---
 
 ![サヴァ缶プレッツェル](photo03.jpg)
 
-サヴァ？缶のお菓子だってよ :lollipop: :cookie:
+サヴァ？缶のお菓子だってよ 🍭 🍪
 
-**すげー :yum:**
+**すげー 😋**
 
 ---
 
-じゃなくて :sweat:
+じゃなくて 😓
 
-ほんものの方はこっち！ :point_down:
+ほんものの方はこっち！ 👇
 
 ![パッケージ](photo04.jpg)
 
 どーん！
 
-岩手の **小岩井クリームチーズカレー！ :curry:**
+岩手の **小岩井クリームチーズカレー！ 🍛**
 
 ---
 
-**ミルクだぜー！ :baby_bottle: :baby_bottle: :baby_bottle:**
+**ミルクだぜー！ 🍼 🍼 🍼**
 
-**チーズだぜー！ :cheese: :cheese: :cheese:**
+**チーズだぜー！ 🧀 🧀 🧀**
 
 ---
 
 そして〜
 
-**バックショット** どーん！ :collision:
+**バックショット** どーん！ 💥
 
 ---
 
 ![バックショット](photo05.jpg)
 
-**Oh, Sexy milk...!!! :sparkling_heart: :baby_bottle: :sparkling_heart: :baby_bottle: :sparkling_heart:**
+**Oh, Sexy milk...!!! 💖 🍼 💖 🍼 💖**
 
 あの有名な小岩井のカレーが食べられるなんて・・・！
 
-生産者に感謝・・・！ :pray:
+生産者に感謝・・・！ 🙏
 
 ---
 
@@ -89,21 +89,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo05.jpg)
 
-って、賞味期限きれてるじゃーん :dash:
+って、賞味期限きれてるじゃーん 💨
 
 ---
 
-2年も食べずに残したままにするからじゃーん :angry:
+2年も食べずに残したままにするからじゃーん 😠
 
-**反省しよー :no_mouth:**
+**反省しよー 😶**
 
-よーし食べて終わらせるぞー :fork_and_knife: :muscle:
+よーし食べて終わらせるぞー 🍴 💪
 
 ---
 
 ところで
 
-さっきの **お菓子** はなんなんだ？ :thinking_face:
+さっきの **お菓子** はなんなんだ？ 🤔
 
 ---
 
@@ -113,17 +113,17 @@ https://www.iwatekensan.co.jp/cava/
 
 > 三陸からオリジナルブランドの加工品を発信しようと、国産サバを使用したオリジナルの洋風缶詰として誕生
 
-なるほどー！ :fish:
+なるほどー！ 🐟
 
 > 「Ça va?（サヴァ）?」はフランス語『元気ですか？』という意味。
 
-なるほどなるほどー！ :laughing:
+なるほどなるほどー！ 😆
 
 ---
 
 おっ、なんか
 
-**バーチャル物産展 :department_store:**
+**バーチャル物産展 🏬**
 
 やってるみたいだな
 
@@ -133,21 +133,21 @@ https://www.iwatekensan.co.jp/cava/
 
 https://iwks-netshop.com/
 
-ほほー！ :eyes:
+ほほー！ 👀
 
 ---
 
 ![バーチャル物産展](photo08.jpg)
 
-**海産物！ :fish:**
+**海産物！ 🐟**
 
-**畜産物！！ :pig:**
+**畜産物！！ 🐷**
 
-**農産物！！！ :ear_of_rice:**
+**農産物！！！ 🌾**
 
 ---
 
-あ〜〜これは **いつもの流れ！ :yum:**
+あ〜〜これは **いつもの流れ！ 😋**
 
 ---
 
@@ -157,23 +157,23 @@ https://www.kankou385.jp/spacial2018/
 
 そうそう！
 
-**瓶ドン！！ :fish: :baby_bottle:**
+**瓶ドン！！ 🐟 🍼**
 
 ---
 
 **瓶ドン** っていうのが
 
-最近、有名なのよね！ :wink:
+最近、有名なのよね！ 😉
 
 ---
 
 ![瓶ドン](photo10.jpg)
 
-**瓶に〜 :baby_bottle:**
+**瓶に〜 🍼**
 
-**ウニとか海産物を〜 :fish:**
+**ウニとか海産物を〜 🐟**
 
-**ドーン！！** とね :yum:
+**ドーン！！** とね 😋
 
 ---
 
@@ -181,7 +181,7 @@ https://www.kankou385.jp/spacial2018/
 
 > この独特のスタイルからヒントを得て、考案されたのが「瓶ドン」です。
 
-なるほどー **ウニ** を詰めてたらしい :thinking_face:
+なるほどー **ウニ** を詰めてたらしい 🤔
 
 ---
 
@@ -189,9 +189,9 @@ https://www.kankou385.jp/spacial2018/
 
 https://onsennews.com/news181123_bindon_miyako/
 
-**カラフルー :rainbow:**
+**カラフルー 🌈**
 
-**映え映え〜〜〜 :tropical_drink:**
+**映え映え〜〜〜 🍹**
 
 ---
 
@@ -199,9 +199,9 @@ https://onsennews.com/news181123_bindon_miyako/
 
 https://www.city.kuji.iwate.jp/kanko/kanko/kosodeamacenter.html
 
-**あまちゃん！ :ocean: :woman:**
+**あまちゃん！ 🌊 👩**
 
-海 :ocean: の女 :woman: と書いて **海女！**
+海 🌊 の女 👩 と書いて **海女！**
 
 ---
 
@@ -209,15 +209,15 @@ https://www.city.kuji.iwate.jp/kanko/kanko/kosodeamacenter.html
 
 https://www.city.kuji.iwate.jp/kanko/kanko/ama.html
 
-**素潜り** すごいわねー :expressionless: :expressionless: :expressionless:
+**素潜り** すごいわねー 😑 😑 😑
 
-絶対息続かないわ :innocent:
+絶対息続かないわ 😇
 
 ---
 
 どうやら平安時代から
 
-有名なお寺もあるらしいぞ :mag:
+有名なお寺もあるらしいぞ 🔍
 
 ---
 
@@ -225,7 +225,7 @@ https://www.city.kuji.iwate.jp/kanko/kanko/ama.html
 
 https://www.chusonji.or.jp/
 
-ほほーここが **中尊寺・・・！** :running:
+ほほーここが **中尊寺・・・！** 🏃
 
 なんだか広そうね〜
 
@@ -233,19 +233,19 @@ https://www.chusonji.or.jp/
 
 ![中尊寺](photo15.jpg)
 
-どうやら **国宝** もあるし :star:
+どうやら **国宝** もあるし ⭐
 
-**世界遺産** にもなってるらしい！ :star2:
+**世界遺産** にもなってるらしい！ 🌟
 
-うーん、レガシ〜 :pray: :pray: :pray:
+うーん、レガシ〜 🙏 🙏 🙏
 
 ---
 
 ![中尊寺](photo16.jpg)
 
-**お茶** も飲めるっぽい！ :tea:
+**お茶** も飲めるっぽい！ 🍵
 
-本格的なやつ！ :tea: :tea:
+本格的なやつ！ 🍵 🍵
 
 ---
 
@@ -253,17 +253,17 @@ https://www.chusonji.or.jp/
 
 座禅の体験もやってるらしい！
 
-こころを無にするのです・・・ :cyclone: :cyclone: :cyclone:
+こころを無にするのです・・・ 🌀 🌀 🌀
 
 ---
 
 いいなあお寺・・・
 
-お寺行きたい・・・ :sparkles:
+お寺行きたい・・・ ✨
 
-**行きたいぞ〜 :running:**
+**行きたいぞ〜 🏃**
 
-どの辺にあるんだろ？ :thinking_face:
+どの辺にあるんだろ？ 🤔
 
 ---
 
@@ -277,23 +277,23 @@ https://www.chusonji.or.jp/
 
 これは **仙台** から **盛岡** へ
 
-行く予定を立てなくては・・・ :thought_balloon: :thought_balloon: :thought_balloon:
+行く予定を立てなくては・・・ 💭 💭 💭
 
-（新幹線よりは、 **在来線** がいいな・・・ :train: :train: :train: ）
+（新幹線よりは、 **在来線** がいいな・・・ 🚋 🚋 🚋 ）
 
 ---
 
 ## 実食！！
 
-さあ、そろそろ **カレー :curry:** の時間！ :clock:
+さあ、そろそろ **カレー 🍛** の時間！ 🕰️
 
 ---
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**うぇ〜〜い :baby_bottle: :cheese: :curry:**
+**うぇ〜〜い 🍼 🧀 🍛**
 
-クリームチーズの香りするする〜 :nose: :dash:
+クリームチーズの香りするする〜 👃 💨
 
 ---
 
@@ -301,7 +301,7 @@ https://www.chusonji.or.jp/
 
 それでは！
 
-**いただきまーす！ :pray: :pray: :pray:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
@@ -309,7 +309,7 @@ https://www.chusonji.or.jp/
 
 ---
 
-**おおっ・・・！ :flushed:**
+**おおっ・・・！ 😳**
 
 ---
 
@@ -319,7 +319,7 @@ https://www.chusonji.or.jp/
 
 ---
 
-**うまいうまーい！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーい！！！ 😆 😆 😆**
 
 ---
 
@@ -329,7 +329,7 @@ https://www.chusonji.or.jp/
 
 ---
 
-**まじうまだった・・・ :curry: :pray:**
+**まじうまだった・・・ 🍛 🙏**
 
 ---
 
@@ -345,4 +345,4 @@ https://iwatetabi.jp/wanko/introduction
 
 **岩手 小岩井クリームチーズカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

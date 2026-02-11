@@ -9,11 +9,11 @@ slug: 15
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
 
-**パンパカパーン！ :tada: :tada: :tada:**
+**パンパカパーン！ 🎉 🎉 🎉**
 
 **今日のカレー** は
 
-**とんでもないカレー :curry:** だぞ！
+**とんでもないカレー 🍛** だぞ！
 
 さっそく **ドーン！**
 
@@ -21,23 +21,23 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![ネイキッドカレー](photo01.jpg)
 
-**ネイキッドカレー！ :sparkles: :sparkles: :sparkles:**
+**ネイキッドカレー！ ✨ ✨ ✨**
 
 『ばか者には見えない **カレールー！** 』
 
 旨そう！ウマソウ！
 
-**UMASOU!!! :yum: :yum: :yum:**
+**UMASOU!!! 😋 😋 😋**
 
 ---
 
 ![ネイキッドカレー](photo02.jpg)
 
-**透明感** ハンパないわー！ :sunglasses:
+**透明感** ハンパないわー！ 😎
 
 透明すぎて・・・
 
-**何もみえねえー！ :joy_cat: :joy_cat: :joy_cat:**
+**何もみえねえー！ 😹 😹 😹**
 
 ---
 
@@ -53,21 +53,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![パッケージ](photo03.jpg)
 
-**ドン！ :dash:**
+**ドン！ 💨**
 
-**岡山 津山ホルモンカレー！ :tada: :tada: :tada:**
+**岡山 津山ホルモンカレー！ 🎉 🎉 🎉**
 
 いえーい！
 
-**岡山** のカレー :curry:
+**岡山** のカレー 🍛
 
-きたぜ〜〜〜 :sunglasses:
+きたぜ〜〜〜 😎
 
 ---
 
 なんか気になる名前が
 
-右下にあるぞ？？？ :thinking_face:
+右下にあるぞ？？？ 🤔
 
 ---
 
@@ -75,7 +75,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **津山ホルモンうどん研究会！**
 
-**うどーん！ :dash:**
+**うどーん！ 💨**
 
 すごい！
 
@@ -83,9 +83,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 うどんを捨てて！
 
-**カレーを作ってるぅー！ :hammer: :hammer: :hammer:**
+**カレーを作ってるぅー！ 🔨 🔨 🔨**
 
-うどんどこいったー！ :loudspeaker:
+うどんどこいったー！ 📢
 
 ---
 
@@ -93,13 +93,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo05.jpg)
 
-**Wow! Sexy dynamite...! :sparkling_heart: :bomb: :sparkling_heart: :bomb: :sparkling_heart:**
+**Wow! Sexy dynamite...! 💖 💣 💖 💣 💖**
 
 ---
 
 今日は行っちゃうぞー
 
-**岡山へ行っちゃうぞぉーー :sunglasses:**
+**岡山へ行っちゃうぞぉーー 😎**
 
 (ﾋｭｰﾝ...!)
 
@@ -109,7 +109,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 (ｼｭﾀｯ!)
 
-ついたぞ **岡山ー！ :confetti_ball:**
+ついたぞ **岡山ー！ 🎊**
 
 ---
 
@@ -117,7 +117,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![岡山](photo08.jpg)
 
-**岡山！ :v: :smiley: :v:**
+**岡山！ ✌️ 😃 ✌️**
 
 ---
 
@@ -125,9 +125,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **路面電車** あるってよ！
 
-むむっ？ :thinking_face:
+むむっ？ 🤔
 
-**これは・・・？？？ :thinking_face: :thinking_face: :thinking_face:**
+**これは・・・？？？ 🤔 🤔 🤔**
 
 ---
 
@@ -135,7 +135,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 https://l-tike.com/leisure/feature/okaden-chuggington/19030400/
 
-**チャギントーン！ :train:**
+**チャギントーン！ 🚋**
 
 **チャギントン** っていう
 
@@ -149,37 +149,37 @@ https://l-tike.com/leisure/feature/okaden-chuggington/19030400/
 
 ![路面電車](photo12.jpg)
 
-**路面電車** 、いいよね〜 :railway_car:
+**路面電車** 、いいよね〜 🚃
 
-**うぇーい！ :v:  :railway_car: :v:**
+**うぇーい！ ✌️  🚃 ✌️**
 
 最近減ってきてるのかな？
 
 なんかゆっくり走ってるの、
 
-見てて **心がやすらぐ〜 :heartpulse:**
+見てて **心がやすらぐ〜 💗**
 
 ---
 
 ![カツ丼](photo13.jpg)
 
-唐突に **カツ丼** 食べるゾ :fork_and_knife: :yum: :fork_and_knife:
+唐突に **カツ丼** 食べるゾ 🍴 😋 🍴
 
 ---
 
 ![カツ丼](photo14.jpg)
 
-**カツ丼！ :smiley:**
+**カツ丼！ 😃**
 
 ・・・
 
-カツ丼・・・？ :thinking_face:
+カツ丼・・・？ 🤔
 
 ---
 
 ![カツ丼](photo15.jpg)
 
-**:thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔**
 
 ---
 
@@ -189,7 +189,7 @@ https://l-tike.com/leisure/feature/okaden-chuggington/19030400/
 
 **デミソースカツ丼！** なんだって！
 
-へえ〜〜〜 :cow: :cow: :cow:
+へえ〜〜〜 🐮 🐮 🐮
 
 ---
 
@@ -199,7 +199,7 @@ https://l-tike.com/leisure/feature/okaden-chuggington/19030400/
 
 どっかで見たことある！
 
-そうそう **マラソン！ :running: :running: :running:**
+そうそう **マラソン！ 🏃 🏃 🏃**
 
 ---
 
@@ -209,7 +209,7 @@ https://l-tike.com/leisure/feature/okaden-chuggington/19030400/
 
 誰でも知ってる
 
-**超有名地元百貨店だぞ！ :star2: :star2: :star2:**
+**超有名地元百貨店だぞ！ 🌟 🌟 🌟**
 
 ---
 
@@ -223,15 +223,15 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 地元で頑張ってる企業さんに敬礼っ！
 
-（ビシッ！） :pray: :pray: :pray:
+（ビシッ！） 🙏 🙏 🙏
 
 ---
 
-は〜〜〜〜 :rage: :rage:
+は〜〜〜〜 😡 😡
 
 唐突に
 
-**倉敷行きたくなってきたー！ :rage: :rage: :rage:**
+**倉敷行きたくなってきたー！ 😡 😡 😡**
 
 （ﾋﾞｭｰﾝ...)
 
@@ -245,7 +245,7 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 ![倉敷](photo19.jpg)
 
-**倉敷ー！倉敷ー！ :satisfied:**
+**倉敷ー！倉敷ー！ 😆**
 
 倉敷には、
 
@@ -253,7 +253,7 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 **美観地区**
 
-っていうのがあるんだゾ！ :star2: :star2: :star2:
+っていうのがあるんだゾ！ 🌟 🌟 🌟
 
 ---
 
@@ -265,7 +265,7 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 ![美観地区](photo21.jpg)
 
-美観〜 :heart_eyes:
+美観〜 😍
 
 ---
 
@@ -275,23 +275,23 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 ![美観地区](photo24.jpg)
 
-**美観〜！！！ :heart_eyes: :heart_eyes: :heart_eyes:**
+**美観〜！！！ 😍 😍 😍**
 
 ---
 
 ![星野仙一記念館](photo25.jpg)
 
-**:thinking_face: :thinking_face: :thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔 🤔 🤔**
 
 ---
 
 ![星野仙一記念館](photo26.jpg)
 
-**ここで突然の星野仙一！ :baseball: :baseball: :baseball:**
+**ここで突然の星野仙一！ ⚾ ⚾ ⚾**
 
 ---
 
-**どういうことじゃあ〜〜〜 :cop:**
+**どういうことじゃあ〜〜〜 👮**
 
 こまったら〜〜
 
@@ -299,21 +299,21 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 ![詐欺](photo27.jpg)
 
-**まずは相談じゃあ〜〜〜 :cop: :cop: :cop:**
+**まずは相談じゃあ〜〜〜 👮 👮 👮**
 
 ---
 
 はっ・・・！
 
-**何が起きたんだろう・・・ :thinking_face:**
+**何が起きたんだろう・・・ 🤔**
 
-**妄想旅、危険だ〜〜 :smiling_imp: :smiling_imp: :smiling_imp:**
+**妄想旅、危険だ〜〜 😈 😈 😈**
 
 ---
 
-カレー食べる場所・・・ :curry:
+カレー食べる場所・・・ 🍛
 
-**探さなきゃ〜〜〜（本能） :mag:**
+**探さなきゃ〜〜〜（本能） 🔍**
 
 ---
 
@@ -321,17 +321,17 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 うーん、やはりこれは・・・
 
-**美観地区かなー？？？ :sunglasses:**
+**美観地区かなー？？？ 😎**
 
 ---
 
 ![美観地区](photo29.jpg)
 
-**いいねっ！ :+1: :+1: :+1:**
+**いいねっ！ 👍 👍 👍**
 
 美観地区で
 
-**渡し舟に乗りながらカレー！ :curry:**
+**渡し舟に乗りながらカレー！ 🍛**
 
 きっと誰もやったことないはずだ！
 
@@ -347,13 +347,13 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**いえーい！ :v:**
+**いえーい！ ✌️**
 
-**ひゃっほーう！ :fork_and_knife: :yum: :+1:**
+**ひゃっほーう！ 🍴 😋 👍**
 
 ひゃああああ！！！
 
-うまそうだよおおおおお！！！！ :stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes:
+うまそうだよおおおおお！！！！ 😝 😝 😝
 
 ---
 
@@ -365,11 +365,11 @@ https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%B1%8B
 
 津山ホルモンうどん！
 
-**監修だゾ！ :star2: :star2: :star2:**
+**監修だゾ！ 🌟 🌟 🌟**
 
 ---
 
-ちなみにどんななんだろ〜？ :thinking_face:
+ちなみにどんななんだろ〜？ 🤔
 
 （ぽちっ）
 
@@ -385,25 +385,25 @@ http://tsuyama-horumonudon.com/
 
 ---
 
-**もう待ち遠しいよー！ :rage:**
+**もう待ち遠しいよー！ 😡**
 
 ---
 
 ![カレー](photo31.jpg)
 
-バキューン！！ :cupid: :cupid:
+バキューン！！ 💘 💘
 
 ---
 
 ![カレー](photo32.jpg)
 
-**バキューン！バキューン！！ :cupid: :cupid: :cupid:**
+**バキューン！バキューン！！ 💘 💘 💘**
 
 ---
 
 生産者に感謝して！
 
-**いただきまーす！！！ :pray: :pray: :pray:**
+**いただきまーす！！！ 🙏 🙏 🙏**
 
 ---
 
@@ -411,7 +411,7 @@ http://tsuyama-horumonudon.com/
 
 ---
 
-**うまっ・・・！ :satisfied: :satisfied: :satisfied:**
+**うまっ・・・！ 😆 😆 😆**
 
 ---
 
@@ -421,7 +421,7 @@ http://tsuyama-horumonudon.com/
 
 ---
 
-**うまうまうまーっ！！！ :satisfied: :satisfied: :satisfied:**
+**うまうまうまーっ！！！ 😆 😆 😆**
 
 ---
 
@@ -441,13 +441,13 @@ http://tsuyama-horumonudon.com/
 
 ![ホアジャオせんせー](photo33.jpg)
 
-**足をくじいてしまってな・・・ :older_man:**
+**足をくじいてしまってな・・・ 👴**
 
-せ、せんせーが・・・！ :tired_face:
+せ、せんせーが・・・！ 😫
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**ホアジャオせんせーが・・・！！！ :tired_face: :tired_face: :tired_face:**
+**ホアジャオせんせーが・・・！！！ 😫 😫 😫**
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
@@ -455,10 +455,10 @@ http://tsuyama-horumonudon.com/
 
 **続く！**
 
-**（ドンッ）  :anger:**
+**（ドンッ）  💢**
 
 ---
 
 **岡山 津山ホルモンカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

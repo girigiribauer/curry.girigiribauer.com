@@ -18,7 +18,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 そのうち、現地でおいしいカレーを
 
-**食べたーい！！ :yum: :yum: :yum:**
+**食べたーい！！ 😋 😋 😋**
 
 絶対に行っちゃうからなー！
 
@@ -32,7 +32,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **Yeah!**
 
-**大分 豊後きのこカレー！ だっ！ :mushroom:**
+**大分 豊後きのこカレー！ だっ！ 🍄**
 
 ---
 
@@ -44,19 +44,19 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 きーのこわっしょい！
 
-**:mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom:**
+**🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄**
 
 わっしょいきのこ！
 
-**:mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom: :mushroom:**
+**🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄 🍄**
 
 ---
 
-そういえば、箱パッケージがないぞ？ :thinking_face: :thinking_face: :thinking_face:
+そういえば、箱パッケージがないぞ？ 🤔 🤔 🤔
 
 そんなもんなくてもおいしい！という、
 
- **自信のあらわれだー！！ :muscle: :muscle: :muscle:**
+ **自信のあらわれだー！！ 💪 💪 💪**
 
 ---
 
@@ -64,7 +64,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo02.jpg)
 
-**Oh, Mushroomy and Sexy!!! :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**Oh, Mushroomy and Sexy!!! 💖 💖 💖**
 
 ---
 
@@ -76,13 +76,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 芳醇な旨味・・・！
 
-**こいつはセクシーすぎるぜ・・・！ :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**こいつはセクシーすぎるぜ・・・！ 💖 💖 💖**
 
 ---
 
 んんっ？
 
-**椎茸農業協同組合** だって？？ :thinking_face:
+**椎茸農業協同組合** だって？？ 🤔
 
 どれどれー？
 
@@ -100,9 +100,9 @@ http://www.osk-shiitake.or.jp/
 
 **しいたけのことなら、俺に聞け・・・**
 
-感ぱないー！！！ :mushroom: :mushroom: :mushroom:
+感ぱないー！！！ 🍄 🍄 🍄
 
-**生産者の方々に感謝！ :pray: :pray: :pray:**
+**生産者の方々に感謝！ 🙏 🙏 🙏**
 
 ---
 
@@ -120,11 +120,11 @@ https://shiitake-himeno.co.jp/reason
 
 **旨味が数倍！！！**
 
-**圧倒的成長！！！ :muscle: :muscle: :muscle:**
+**圧倒的成長！！！ 💪 💪 💪**
 
 ---
 
-**あ〜〜〜〜 :satisfied: :satisfied: :satisfied:**
+**あ〜〜〜〜 😆 😆 😆**
 
 こういう **うんちくに弱い** のよね〜〜〜
 
@@ -134,7 +134,7 @@ https://shiitake-himeno.co.jp/reason
 
 やだもー、 **森のダイヤ** ですって！
 
-**:gem: :gem: :gem:**
+**💎 💎 💎**
 
 も〜〜〜 **しんぼうたまらん！！**
 
@@ -144,7 +144,7 @@ https://shiitake-himeno.co.jp/reason
 
 **食べる場所を！！**
 
-**探そう！！！ :mag: :mag: :mag:**
+**探そう！！！ 🔍 🔍 🔍**
 
 ---
 
@@ -154,11 +154,11 @@ https://shiitake-himeno.co.jp/reason
 
 やっぱり行ったことないところだから、
 
-**定番は押さえないとねー！ :v:**
+**定番は押さえないとねー！ ✌️**
 
 地獄をめぐりながら
 
-**きのこカレー** でしょ！ :mushroom:
+**きのこカレー** でしょ！ 🍄
 
 ---
 
@@ -166,11 +166,11 @@ https://shiitake-himeno.co.jp/reason
 
 おおおおお！！
 
-**景　色　最　高！ :sparkles: :sparkles: :sparkles:**
+**景　色　最　高！ ✨ ✨ ✨**
 
 いいーんじゃないのー？？？
 
-**いいーんです！ :sunglasses: :sunglasses: :sunglasses:**
+**いいーんです！ 😎 😎 😎**
 
 ---
 
@@ -192,7 +192,7 @@ https://shiitake-himeno.co.jp/reason
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**じゃじゃーん！ :curry: :curry: :curry:**
+**じゃじゃーん！ 🍛 🍛 🍛**
 
 ひゅーっ♪
 
@@ -206,7 +206,7 @@ https://shiitake-himeno.co.jp/reason
 
 こりゃーたまらんでしょー！
 
-**確かにパッケージなんか不要だわー :smiley:**
+**確かにパッケージなんか不要だわー 😃**
 
 ---
 
@@ -216,29 +216,29 @@ https://shiitake-himeno.co.jp/reason
 
 **森の！！**
 
-**ダイヤです！！！ :gem: :gem: :gem:**
+**ダイヤです！！！ 💎 💎 💎**
 
 ---
 
-**ではでは、いただきます！ :pray:**
-
----
-
-（モグッ）
-
----
-
-**おおっ・・・！ :flushed:**
+**ではでは、いただきます！ 🙏**
 
 ---
 
 （モグッ）
 
+---
+
+**おおっ・・・！ 😳**
+
+---
+
+（モグッ）
+
 （モグッ）
 
 ---
 
-**これはうめえ〜〜〜！！！ :satisfied: :satisfied: :satisfied:**
+**これはうめえ〜〜〜！！！ 😆 😆 😆**
 
 ---
 
@@ -253,7 +253,7 @@ https://shiitake-himeno.co.jp/reason
 
 カレーと乾きしいたけ、
 
-**ベストマッチです・・・！ :heartbeat: :heartbeat: :heartbeat:**
+**ベストマッチです・・・！ 💓 💓 💓**
 
 ---
 
@@ -263,16 +263,16 @@ https://shiitake-himeno.co.jp/reason
 
 **ホアジャオタイーム！！！**
 
-**ホアジャオが全てを上書きしていく・・・！ :sunglasses:**
+**ホアジャオが全てを上書きしていく・・・！ 😎**
 
 ---
 
 （フリフリフリフリ・・・）
 
-**Oh, Happy powder...! :sparkles: :sparkles: :sparkles:**
+**Oh, Happy powder...! ✨ ✨ ✨**
 
 ---
 
 **大分 豊後きのこカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

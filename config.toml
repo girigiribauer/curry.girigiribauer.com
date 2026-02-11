@@ -1,28 +1,31 @@
 baseURL = "https://curry.girigiribauer.com/"
+enableEmoji = true
 languageCode = "ja-jp"
 title = "お昼に何食べるか考えるのつらい ご当地カレーが食べたい！"
 theme = "curry"
 hasCJKLanguage = true
-Paginate = 100
+[pagination]
+  pagerSize = 100
 preserveTaxonomyNames = true
 EnableGitInfo = false
 pluralizelisttitles = false
-disableKinds = ["section", "taxonomy", "taxonomyTerm", "sitemap"]
-enableEmoji = true
+disableKinds = ["section", "taxonomy", "sitemap"]
 
 [permalinks]
-post = "/:filename/"
+  post = "/:contentbasename/"
 
 [params]
-author = "girigiribauer"
-description = "ご当地カレーを食べよう！といいつつ、全国各地を妄想旅（リアル旅）しながら、おいしいご当地カレーを探していくご当地カレーブログ！"
+  author = "girigiribauer"
+  description = "ご当地カレーを食べよう！といいつつ、全国各地を妄想旅（リアル旅）しながら、おいしいご当地カレーを探していくご当地カレーブログ！"
 
 [[resources]]
-name = "comingsoon"
-src = "images/img-comingsoon.jpg"
+  name = "comingsoon"
+  src = "images/img-comingsoon.jpg"
 
-[markup.goldmark.renderer]
-unsafe = true
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
 
 [build.environment]
-HUGO_VERSION = "0.69.2"
+HUGO_VERSION = "0.154.5"

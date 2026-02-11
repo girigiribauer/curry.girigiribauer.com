@@ -12,7 +12,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **今日はいよいよ福岡県だー！**
 
-**:clap: :clap: :clap:**
+**👏 👏 👏**
 
 ---
 
@@ -24,9 +24,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ---
 
-**どんどんどん！ぱふぱふぱふー！ :tada: :tada: :tada:**
+**どんどんどん！ぱふぱふぱふー！ 🎉 🎉 🎉**
 
-**うぇーい！ :metal: :metal: :metal:**
+**うぇーい！ 🤘 🤘 🤘**
 
 ---
 
@@ -34,7 +34,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 カリィ〜〜ハ！
 
-**コイツダッッッ！ :sunglasses:**
+**コイツダッッッ！ 😎**
 
 ---
 
@@ -50,9 +50,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ---
 
-**ラノベ風 :closed_book: タイトル**
+**ラノベ風 📕 タイトル**
 
-**キターーーー！！！ :japanese_ogre:**
+**キターーーー！！！ 👹**
 
 ---
 
@@ -66,21 +66,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 **Chicken Curry!** がきましたわよー！
 
-こっここっこ :chicken:
+こっここっこ 🐔
 
-**こけこっこー！ :chicken: :chicken: :chicken:**
+**こけこっこー！ 🐔 🐔 🐔**
 
 ---
 
 **にわとり祭りじゃー！！！**
 
-こっこ :chicken: :chicken: :chicken: こっこ :chicken:  :chicken: :chicken:
+こっこ 🐔 🐔 🐔 こっこ 🐔  🐔 🐔
 
-こけこっこー！ :chicken:  :chicken: :chicken:
+こけこっこー！ 🐔  🐔 🐔
 
-こっこ :chicken: :chicken: :chicken: こっこ :chicken:  :chicken: :chicken:
+こっこ 🐔 🐔 🐔 こっこ 🐔  🐔 🐔
 
-**こけこっこー！ :chicken:  :chicken: :chicken:**
+**こけこっこー！ 🐔  🐔 🐔**
 
 ---
 
@@ -91,7 +91,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo02.jpg)
 
-**Oh, Sexy Chicken...!!! :sparkling_heart: :chicken: :sparkling_heart: :chicken: :sparkling_heart:**
+**Oh, Sexy Chicken...!!! 💖 🐔 💖 🐔 💖**
 
 ---
 
@@ -117,15 +117,15 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 要約すると〜
 
-空気うめえ〜！ :chicken:
+空気うめえ〜！ 🐔
 
-**飯うめえ〜！ :chicken: :chicken:**
+**飯うめえ〜！ 🐔 🐔**
 
-**圧倒的成長！ :muscle: :chicken: :muscle: :chicken: :muscle: :chicken:**
+**圧倒的成長！ 💪 🐔 💪 🐔 💪 🐔**
 
 の鳥ってことだな！
 
-**UMASOU!!! :yum:**
+**UMASOU!!! 😋**
 
 ---
 
@@ -155,7 +155,7 @@ https://www.hakatahanamidori.co.jp/cpm/intro/
 
 鶏を育てて **水炊き** にしてるのかあ。
 
-**生産者に感謝！ :pray:**
+**生産者に感謝！ 🙏**
 
 ---
 
@@ -169,7 +169,7 @@ https://www.hakatahanamidori.co.jp/item/p_00048.php
 
 うほー！！
 
-**たまらん！！ :pig_nose: :pig_nose: :pig_nose:**
+**たまらん！！ 🐽 🐽 🐽**
 
 ---
 
@@ -179,7 +179,7 @@ https://www.hakatahanamidori.co.jp/item/p_00048.php
 
 **たくさんあるよねー！**
 
-**うらやましいぞ、このやろう！ :rage: :rage: :rage:**
+**うらやましいぞ、このやろう！ 😡 😡 😡**
 
 ---
 
@@ -195,7 +195,7 @@ https://www.hakatahanamidori.co.jp/item/p_00048.php
 
 https://retty.news/26581/
 
-**やっぱラーメンだよねー！！！ :ramen: :ramen: :ramen:**
+**やっぱラーメンだよねー！！！ 🍜 🍜 🍜**
 
 いつか行きたい
 
@@ -207,7 +207,7 @@ https://retty.news/26581/
 
 落ち着いたら
 
-**絶対行っちゃうからねー！ :rage: :rage:**
+**絶対行っちゃうからねー！ 😡 😡**
 
 ---
 
@@ -225,11 +225,11 @@ https://retty.news/26581/
 
 ---
 
-**それ脂肪フラグやー :meat_on_bone: :meat_on_bone: :meat_on_bone:**
+**それ脂肪フラグやー 🍖 🍖 🍖**
 
-**ラーメン！ :ramen: :ramen: :ramen: わっしょい！ :fish_cake: :fish_cake: :fish_cake:**
+**ラーメン！ 🍜 🍜 🍜 わっしょい！ 🍥 🍥 🍥**
 
-**ラーメン！ :ramen: :ramen: :ramen: わっしょい！ :fish_cake: :fish_cake: :fish_cake:**
+**ラーメン！ 🍜 🍜 🍜 わっしょい！ 🍥 🍥 🍥**
 
 ---
 
@@ -241,11 +241,11 @@ https://ichiran.com/mori/main.php
 
 一蘭マニアなのです・・・！
 
-**:ramen: :ramen: :ramen:**
+**🍜 🍜 🍜**
 
 一蘭の森にも行きたいよぅ・・・！
 
-**現地で食べたいよぅ・・・！ :yum: :yum: :yum:**
+**現地で食べたいよぅ・・・！ 😋 😋 😋**
 
 ---
 
@@ -255,13 +255,13 @@ https://ichiran.com/mori/main.php
 
 **ラーメンブログ** になりかけてた・・・！
 
-**福岡・・・恐ろしい子・・・！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**福岡・・・恐ろしい子・・・！ 😈 😈 😈**
 
 ---
 
 はやく食べる場所
 
-**さがさなきゃ！ :mag: :mag: :mag:**
+**さがさなきゃ！ 🔍 🔍 🔍**
 
 ---
 
@@ -275,7 +275,7 @@ https://ichiran.com/mori/main.php
 
 まだ **ラーメンから離れてない** のかって？
 
-**いいじゃないか！ :rage:**
+**いいじゃないか！ 😡**
 
 みんなが屋台でラーメン食ってるそばで
 
@@ -293,7 +293,7 @@ https://ichiran.com/mori/main.php
 
 雰囲気あって
 
-**いいぞぉ〜〜〜！ :smiley_cat: :smiley_cat: :smiley_cat:**
+**いいぞぉ〜〜〜！ 😺 😺 😺**
 
 ---
 
@@ -309,11 +309,11 @@ https://ichiran.com/mori/main.php
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**じゃじゃじゃーん！！！ :tada: :tada: :tada:**
+**じゃじゃじゃーん！！！ 🎉 🎉 🎉**
 
 ひゃあああああああ！！
 
-**なにこれでかーい！ :sparkles: :sparkles: :sparkles:**
+**なにこれでかーい！ ✨ ✨ ✨**
 
 ---
 
@@ -327,7 +327,7 @@ https://ichiran.com/mori/main.php
 
 ![](photo11.jpg)
 
-**はわわわわ〜〜〜。 :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**はわわわわ〜〜〜。 😻 😻 😻**
 
 **もうたまらーん！**
 
@@ -337,7 +337,7 @@ https://ichiran.com/mori/main.php
 
 では、
 
-**いただきまーす！ :pray: :pray: :pray:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
@@ -345,7 +345,7 @@ https://ichiran.com/mori/main.php
 
 ---
 
-**ぴよぴよ・・・！ :baby_chick:**
+**ぴよぴよ・・・！ 🐤**
 
 ---
 
@@ -355,7 +355,7 @@ https://ichiran.com/mori/main.php
 
 ---
 
-**うまーい〜〜〜！！！ :satisfied: :satisfied: :satisfied:**
+**うまーい〜〜〜！！！ 😆 😆 😆**
 
 ---
 
@@ -380,7 +380,7 @@ https://ichiran.com/mori/main.php
 
 （ふりふりふりふり・・・）
 
-**:innocent: :innocent: :innocent:**
+**😇 😇 😇**
 
 ｱｱｱｱ...!!!
 
@@ -394,10 +394,10 @@ https://ichiran.com/mori/main.php
 
 **福岡 手羽元カレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**
 
 ---
 
 これで沖縄・九州のカレー
 
-**完　食　だっ！ :crown: :crown: :crown:**
+**完　食　だっ！ 👑 👑 👑**

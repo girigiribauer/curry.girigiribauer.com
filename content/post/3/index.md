@@ -8,7 +8,7 @@ draft: false
 slug: 3
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**カレー前線、北上中！ :cherry_blossom: :cherry_blossom: :cherry_blossom:**
+**カレー前線、北上中！ 🌸 🌸 🌸**
 
 今日は宮崎へやってきたぞ！
 
@@ -23,9 +23,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ---
 
-段ボール :package: のカレー、
+段ボール 📦 のカレー、
 
-**食べても食べても全然減らないよー！ :yum: :yum: :yum:**
+**食べても食べても全然減らないよー！ 😋 😋 😋**
 
 ---
 
@@ -39,9 +39,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ---
 
-**トマト！ :tomato:**
+**トマト！ 🍅**
 
-**Tomato!! :tomato: :tomato: :tomato:**
+**Tomato!! 🍅 🍅 🍅**
 
 はやくパッケージが見たい！！
 
@@ -49,7 +49,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![カレー](photo06.jpg)
 
-**Wow! Tomatoish!! :tomato: :tomato: :tomato: :tomato: :tomato: :tomato:**
+**Wow! Tomatoish!! 🍅 🍅 🍅 🍅 🍅 🍅**
 
 > トマトをたっぷり使い
 
@@ -57,21 +57,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ---
 
-:tomato: が、たっぷり・・・？
+🍅 が、たっぷり・・・？
 
 ということは・・・？
 
 ---
 
-**トマト祭りじゃー！ :tomato: :tomato: :tomato:**
+**トマト祭りじゃー！ 🍅 🍅 🍅**
 
 とーまとわっしょい！
 
-**:tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato:**
+**🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅**
 
 わっしょいとまと！
 
-**:tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato: :tomato:**
+**🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅 🍅**
 
 ---
 
@@ -79,19 +79,19 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo01.jpg)
 
-**Oh, Healthy and Sexy!!! :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**Oh, Healthy and Sexy!!! 💖 💖 💖**
 
 ---
 
 こんな **Health and Sexy!** なトマトカレーを作ってくれた、
 
-生産者の方々に敬礼！ :pray:
+生産者の方々に敬礼！ 🙏
 
 ![生産者](photo02.jpg)
 
-ありがたやー :pray:
+ありがたやー 🙏
 
-**ありがたやー :pray:**
+**ありがたやー 🙏**
 
 ---
 
@@ -117,23 +117,23 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 ---
 
-**・・・はっ！ :open_mouth:**
+**・・・はっ！ 😮**
 
 このブログ、
 
-**ご当地カレーブログだった・・・！！ :open_mouth:**
+**ご当地カレーブログだった・・・！！ 😮**
 
 ---
 
 ここはぐっとこらえて、
 
-**カレーを食べる場所をさがさなきゃ！ :sunglasses:**
+**カレーを食べる場所をさがさなきゃ！ 😎**
 
 ---
 
 どこにしようかなー
 
-宮崎のどこで食べよかなー :round_pushpin:
+宮崎のどこで食べよかなー 📍
 
 
 ---
@@ -142,11 +142,11 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 おおっ、 **高千穂峡** 、きいたことあるぞ！
 
-**川から滝が見られちゃうやつ！ :sparkles: :sparkles: :sparkles:**
+**川から滝が見られちゃうやつ！ ✨ ✨ ✨**
 
 ---
 
-**いいーんじゃないでしょうか！ :sunglasses:**
+**いいーんじゃないでしょうか！ 😎**
 
 では移動ー！
 
@@ -174,7 +174,7 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 **滝を見ながら**
 
-**トマト :tomato: カレー :curry: を食べる**
+**トマト 🍅 カレー 🍛 を食べる**
 
 **初めての人です！** ＼コンニチワ／
 
@@ -190,17 +190,17 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**どどーん！ :curry: :curry: :curry:**
+**どどーん！ 🍛 🍛 🍛**
 
-おおーっ！ :clap: :clap: :clap:
+おおーっ！ 👏 👏 👏
 
 ---
 
 ![正面](photo07.jpg)
 
-**ばばーん！ :curry: :curry: :curry:**
+**ばばーん！ 🍛 🍛 🍛**
 
-おおーっ！ :clap: :clap: :clap:
+おおーっ！ 👏 👏 👏
 
 前回までのは、スタンダードなカレーだったけど、
 今回のはやっぱ色合いからして違いますねー。
@@ -217,11 +217,11 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 ---
 
-**そろそろ我慢できないぞ？？？ :rage: :rage: :rage:**
+**そろそろ我慢できないぞ？？？ 😡 😡 😡**
 
 早く食べたーい！
 
-**では、いただきます！ :pray:**
+**では、いただきます！ 🙏**
 
 ---
 
@@ -229,7 +229,7 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 ---
 
-**むむっ・・・！ :flushed:**
+**むむっ・・・！ 😳**
 
 ---
 
@@ -239,7 +239,7 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 ---
 
-**うまうまー！！！ :satisfied: :satisfied: :satisfied:**
+**うまうまー！！！ 😆 😆 😆**
 
 ---
 
@@ -251,7 +251,7 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 おいしい野菜ジュースとカレーを一緒に味わってるみたいだなー
 リアル **「カレーは飲み物」** だこれ！
 
-**うまーい！ :curry: :curry: :curry:**
+**うまーい！ 🍛 🍛 🍛**
 
 ---
 
@@ -293,7 +293,7 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 **ハッピーな気持ちになりたい分だけ**
 
-**フリフリすればいいと思うゾ！ :sunglasses:**
+**フリフリすればいいと思うゾ！ 😎**
 
 （フリフリフリフリ・・・）
 
@@ -301,4 +301,4 @@ https://www.amazon.co.jp/dp/B00OL6EN2K/
 
 **宮崎 高千穂生まれのトマトカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

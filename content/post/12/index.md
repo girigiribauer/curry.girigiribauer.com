@@ -12,27 +12,27 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 今日もカレーの時間が
 
-**やってきたよおー！！！ :v: :v: :v:**
+**やってきたよおー！！！ ✌️ ✌️ ✌️**
 
 ---
 
-ひゃっほーい！ :curry:
+ひゃっほーい！ 🍛
 
-ひゃっほーい！ひゃっほーーい！ :curry:
+ひゃっほーい！ひゃっほーーい！ 🍛
 
-**ほほほーい！ :pig: :pig:**
+**ほほほーい！ 🐷 🐷**
 
 ---
 
 ![唐揚げ](photo01.jpg)
 
-**唐揚げ10個ドーン！ :boom:**
+**唐揚げ10個ドーン！ 💥**
 
 ---
 
 今日のカレーは〜〜〜？？？
 
-**なんじゃろなー？ :thinking_face:**
+**なんじゃろなー？ 🤔**
 
 ---
 
@@ -44,25 +44,25 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 はいっ！
 
-**徳島 地鶏カレー！ :curry:**
+**徳島 地鶏カレー！ 🍛**
 
-**どんどんぱふぱふー！ :tada: :tada:**
+**どんどんぱふぱふー！ 🎉 🎉**
 
 ---
 
 正確には〜
 
-**徳島県産阿波尾鶏使用 地鶏カレー！ :curry:**
+**徳島県産阿波尾鶏使用 地鶏カレー！ 🍛**
 
 きたー！！！
 
 ---
 
-エライヤッチャ！ :dancers:
+エライヤッチャ！ 👯
 
-エライヤッチャ！ :dancers:
+エライヤッチャ！ 👯
 
-**ヨーイヨーイヨーイヨーイ！！ :dancers: :dancers: :dancers:**
+**ヨーイヨーイヨーイヨーイ！！ 👯 👯 👯**
 
 おーい！
 
@@ -78,7 +78,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 とな？
 
-**どういうことなの・・・！ :thinking_face:**
+**どういうことなの・・・！ 🤔**
 
 （ダジャレなの・・・？）
 
@@ -90,13 +90,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 作ってる人は真剣に
 
-**考えてるのだ！！ :cop: :cop: :cop:**
+**考えてるのだ！！ 👮 👮 👮**
 
 ---
 
 さあさあ！
 
-**今日も生産者に感謝・・・！ :pray: :pray: :pray:**
+**今日も生産者に感謝・・・！ 🙏 🙏 🙏**
 
 ---
 
@@ -110,13 +110,13 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo04.jpg)
 
-**Oh! Sexy Dancing...!!! :sparkling_heart: :dancer: :sparkling_heart: :dancer: :sparkling_heart:**
+**Oh! Sexy Dancing...!!! 💖 💃 💖 💃 💖**
 
 ---
 
 ![唐揚げ](photo01.jpg)
 
-**唐揚げ10個ドーン！ :boom:**
+**唐揚げ10個ドーン！ 💥**
 
 ---
 
@@ -136,7 +136,7 @@ http://ilovetokushima.com/?p=279
 
 行ったことないからわかんないけど、
 
-**どんなのがあるんだろー？ :speaker:**
+**どんなのがあるんだろー？ 🔈**
 
 ---
 
@@ -157,7 +157,7 @@ http://ilovetokushima.com/?p=279
 >
 > ア、ヤットサー　ア、ヤットヤットー
 
-**ア、ヤットヤットー！ :satisfied:**
+**ア、ヤットヤットー！ 😆**
 
 ---
 
@@ -165,17 +165,17 @@ http://ilovetokushima.com/?p=279
 
 https://www.pakutaso.com/20200422121web-27.html
 
-あ、ヤットヤットー！ :satisfied:
+あ、ヤットヤットー！ 😆
 
 **フリー素材の方のヤットさん** だー！
 
-**あ、ヤットヤットー！ :satisfied: :satisfied: :satisfied:**
+**あ、ヤットヤットー！ 😆 😆 😆**
 
 ---
 
 ![唐揚げ](photo01.jpg)
 
-**唐揚げ10個ドーン！ :boom:**
+**唐揚げ10個ドーン！ 💥**
 
 ---
 
@@ -183,7 +183,7 @@ https://www.pakutaso.com/20200422121web-27.html
 
 唐揚げに頼るんじゃありません！
 
-**:stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes:**
+**😝 😝 😝**
 
 ---
 
@@ -203,7 +203,7 @@ https://www.awanavi.jp/document/report/23363.html
 
 **うだつが上がらない**
 
-の **うだつー！ :sunglasses:**
+の **うだつー！ 😎**
 
 行ってみたいんだよね〜
 
@@ -219,7 +219,7 @@ https://www.awanavi.jp/document/report/23363.html
 
 行きたい！
 
-**行きたいぞ！ :rage: :rage: :rage:**
+**行きたいぞ！ 😡 😡 😡**
 
 ---
 
@@ -249,7 +249,7 @@ https://sirabee.com/2015/12/22/71525/
 
 こういうの〜〜
 
-**しゅき〜〜〜〜 :heart_eyes: :heart_eyes: :heart_eyes:**
+**しゅき〜〜〜〜 😍 😍 😍**
 
 ---
 
@@ -267,7 +267,7 @@ https://gigazine.net/news/20111007_tokushima_burger_machiasobi7/
 
 こういう現地でしか食えないの〜〜〜
 
-**しゅき〜〜〜〜 :heart_eyes: :heart_eyes: :heart_eyes:**
+**しゅき〜〜〜〜 😍 😍 😍**
 
 ---
 
@@ -275,7 +275,7 @@ https://gigazine.net/news/20111007_tokushima_burger_machiasobi7/
 
 **ダメだ〜〜〜**
 
-**妄想グルメ旅、危険だ〜 :imp: :imp: :imp:**
+**妄想グルメ旅、危険だ〜 👿 👿 👿**
 
 ---
 
@@ -283,13 +283,13 @@ https://gigazine.net/news/20111007_tokushima_burger_machiasobi7/
 
 カレー食べる場所を
 
-**探さなきゃ！ :mag:**
+**探さなきゃ！ 🔍**
 
 ---
 
-今日はどこにしようかなー :fork_and_knife: :yum: :fork_and_knife:
+今日はどこにしようかなー 🍴 😋 🍴
 
-**今日はどこで食べよかなー :fork_and_knife: :yum: :fork_and_knife:**
+**今日はどこで食べよかなー 🍴 😋 🍴**
 
 よーしここだ！
 
@@ -299,7 +299,7 @@ https://gigazine.net/news/20111007_tokushima_burger_machiasobi7/
 
 ![鳴門海峡](photo12.jpg)
 
-**なるとかいきょう〜 :fish_cake: :fish_cake: :fish_cake:**
+**なるとかいきょう〜 🍥 🍥 🍥**
 
 ---
 
@@ -307,25 +307,25 @@ https://gigazine.net/news/20111007_tokushima_burger_machiasobi7/
 
 天候や場所、
 
-お金 :moneybag: かかっちゃうところだって
+お金 💰 かかっちゃうところだって
 
-**ひとっ飛びー！ :money_with_wings: :money_with_wings: :money_with_wings:**
+**ひとっ飛びー！ 💸 💸 💸**
 
 ---
 
 ![鳴門海峡](photo13.jpg)
 
-**いえーい！ :v: :v: :v:**
+**いえーい！ ✌️ ✌️ ✌️**
 
 最高のロケーションだぜ〜
 
-渦だぜ〜〜 :fish_cake:
+渦だぜ〜〜 🍥
 
 ---
 
 ところでこのクルーズ船、
 
-なんだろう〜？ :thinking_face:
+なんだろう〜？ 🤔
 
 （ぽちっ）
 
@@ -337,7 +337,7 @@ https://www.uzu-shio.com/
 
 こんなのが **淡路島** から出てるの！？
 
-**関西人、ずるいぞずるいぞ！ :rage: :rage: :rage:**
+**関西人、ずるいぞずるいぞ！ 😡 😡 😡**
 
 ---
 
@@ -355,7 +355,7 @@ https://www.uzu-shio.com/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**パンパカパーン！ :tada: :tada:**
+**パンパカパーン！ 🎉 🎉**
 
 たった5分でカレーの完成だー！
 
@@ -369,7 +369,7 @@ https://www.uzu-shio.com/
 
 **ア、ヤットサー！**
 
-**ア、ヤットヤットー！ :satisfied: :satisfied: :satisfied:**
+**ア、ヤットヤットー！ 😆 😆 😆**
 
 ---
 
@@ -383,7 +383,7 @@ https://www.uzu-shio.com/
 
 旨そう！うまそう！
 
-**UMASOU!!! :yum: :yum: :yum:**
+**UMASOU!!! 😋 😋 😋**
 
 ---
 
@@ -397,7 +397,7 @@ https://www.uzu-shio.com/
 
 ではでは、
 
-**いただきまーす！ :pray: :pray: :pray:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
@@ -405,7 +405,7 @@ https://www.uzu-shio.com/
 
 ---
 
-**うまぁ〜いー！！！ :satisfied: :satisfied: :satisfied:**
+**うまぁ〜いー！！！ 😆 😆 😆**
 
 ---
 
@@ -415,7 +415,7 @@ https://www.uzu-shio.com/
 
 ---
 
-**うまぁぁぁぁ〜いー！！！ :satisfied: :satisfied: :satisfied:**
+**うまぁぁぁぁ〜いー！！！ 😆 😆 😆**
 
 ---
 
@@ -435,17 +435,17 @@ https://www.uzu-shio.com/
 
 もう・・・そろそろ・・・
 
-いいよね・・・！ :yum: :yum: :yum:
+いいよね・・・！ 😋 😋 😋
 
 ---
 
 体が・・・！
 
-**ｳｽﾞｲﾃ...!!! :confounded:**
+**ｳｽﾞｲﾃ...!!! 😖**
 
 ﾎｱｼﾞｬｵ...ﾎｼｲ...!!!
 
-**ﾎｱｼﾞｬｵ...ﾎｼｲ...ｯｯｯ!!! :tired_face:**
+**ﾎｱｼﾞｬｵ...ﾎｼｲ...ｯｯｯ!!! 😫**
 
 ---
 
@@ -467,16 +467,16 @@ https://www.uzu-shio.com/
 
 ![ホアジャオせんせー](photo18.jpg)
 
-**ほわわわわーん！ :innocent: :innocent: :innocent: :innocent: :innocent: :innocent: :innocent: :innocent:**
+**ほわわわわーん！ 😇 😇 😇 😇 😇 😇 😇 😇**
 
 ---
 
 **徳島 地鶏カレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**
 
 ---
 
 これで四国のカレー
 
-**完　食　だっ！ :crown: :crown: :crown:**
+**完　食　だっ！ 👑 👑 👑**

@@ -23,17 +23,17 @@ https://twicolle-plus.com/articles/358201
 
 今日は **雑なところ** を
 
-**雑にお届け** するぞ・・・！ :neutral_face:
+**雑にお届け** するぞ・・・！ 😐
 
 ---
 
-紹介も雑！これ！ :neutral_face:
+紹介も雑！これ！ 😐
 
 ![パッケージ](photo02.jpg)
 
-**愛知 名古屋コーチンカレー！ :tada:**
+**愛知 名古屋コーチンカレー！ 🎉**
 
-**うぇ〜〜〜い :metal:**
+**うぇ〜〜〜い 🤘**
 
 ---
 
@@ -41,27 +41,27 @@ https://twicolle-plus.com/articles/358201
 
 ![バックショット](photo03.jpg)
 
-**Sexy Chicken...!!! :sparkling_heart: :chicken: :sparkling_heart: :chicken: :sparkling_heart:**
+**Sexy Chicken...!!! 💖 🐔 💖 🐔 💖**
 
-**うぇ〜〜〜い :metal: :metal:**
+**うぇ〜〜〜い 🤘 🤘**
 
 ---
 
 だが、 **生産者さん** には雑じゃなく
 
-**きちんと感謝！！ :pray: :pray:**
+**きちんと感謝！！ 🙏 🙏**
 
-ありがたや〜〜〜 :pray:
+ありがたや〜〜〜 🙏
 
-ありがたや〜〜〜 :pray:
+ありがたや〜〜〜 🙏
 
 ---
 
-**名古屋コーチン** なんじゃろな？？ :thinking_face:
+**名古屋コーチン** なんじゃろな？？ 🤔
 
-**日本三大地鶏** 、の1つなんだって！ :sunglasses:
+**日本三大地鶏** 、の1つなんだって！ 😎
 
-**すごーい！ :heartbeat: :heartbeat: :heartbeat:**
+**すごーい！ 💓 💓 💓**
 
 ---
 
@@ -69,13 +69,13 @@ https://twicolle-plus.com/articles/358201
 
 https://www.cookdoor.jp/family-restaurant/dictionary/13674_resta_065/
 
-なるほどなるほど〜？ :thinking_face:
+なるほどなるほど〜？ 🤔
 
 > 秋田県の比内地鶏、愛知県の名古屋コーチン、鹿児島県エリアの薩摩地鶏を日本三大地鶏と公式に呼ばれています。
 
 だって〜！
 
-**へえ〜〜〜 :hatching_chick: :hatching_chick: :hatching_chick:**
+**へえ〜〜〜 🐣 🐣 🐣**
 
 秋田はまだ食べてないし、鹿児島は神話豚だったから、薩摩地鶏食べてないなー！
 
@@ -83,11 +83,11 @@ https://www.cookdoor.jp/family-restaurant/dictionary/13674_resta_065/
 
 **現地で食べなきゃ** だ！
 
-**チキン祭り、開催の予感・・・！ :chicken:**
+**チキン祭り、開催の予感・・・！ 🐔**
 
 ---
 
-**愛知のご当地謎CMのコーナー！ :movie_camera:**
+**愛知のご当地謎CMのコーナー！ 🎥**
 
 （ぽちっ）
 
@@ -99,7 +99,7 @@ http://www.aichisev.co.jp/
 
 **やばそう・・・！**
 
-CM がやばいやつ・・・！ :dizzy_face: :dizzy_face: :dizzy_face:
+CM がやばいやつ・・・！ 😵 😵 😵
 
 ---
 
@@ -107,7 +107,7 @@ CM がやばいやつ・・・！ :dizzy_face: :dizzy_face: :dizzy_face:
 
 https://www.youtube.com/watch?v=pup7bYe4dJo
 
-**ひゃああああ！ :scream: :scream: :scream:**
+**ひゃああああ！ 😱 😱 😱**
 
 これは危険・・・！
 
@@ -117,21 +117,21 @@ https://www.youtube.com/watch?v=pup7bYe4dJo
 
 **愛知県県民** かどうか分かっちゃうんだって！
 
-**怖い！ :dizzy_face:**
+**怖い！ 😵**
 
 ---
 
 **愛知県民に偽装** するときは
 
-**みんなこのフレーズを覚えよう！ :v:**
+**みんなこのフレーズを覚えよう！ ✌️**
 
-これで君も立派な愛知県民だ！ :sunglasses:
+これで君も立派な愛知県民だ！ 😎
 
 ---
 
 **名古屋のことを知りたい** ときは〜
 
-ここだー！ :mag:
+ここだー！ 🔍
 
 （ぽちっ）
 
@@ -141,17 +141,17 @@ https://www.youtube.com/watch?v=pup7bYe4dJo
 
 https://jouhou.nagoya/
 
-**名古屋情報通！ :sparkles: :sparkles: :sparkles:**
+**名古屋情報通！ ✨ ✨ ✨**
 
 名古屋の **うまいもん情報** が
 
-**勝手に流れてくるゾ！ :star2: :yum: :star2:**
+**勝手に流れてくるゾ！ 🌟 😋 🌟**
 
 ---
 
-おっなんだこの情報は〜？？ :mag:
+おっなんだこの情報は〜？？ 🔍
 
-調査だ調査だー！ :rage: :rage: :rage:
+調査だ調査だー！ 😡 😡 😡
 
 ---
 
@@ -159,31 +159,31 @@ https://jouhou.nagoya/
 
 https://jouhou.nagoya/umino-dia/
 
-なにこれー :thinking_face:
+なにこれー 🤔
 
-**劇場居酒屋** だって！ :astonished:
+**劇場居酒屋** だって！ 😲
 
 ---
 
 ![劇場居酒屋 海のダイア](photo09.jpg)
 
-わー！ :dizzy:
+わー！ 💫
 
-**一瞬地雷 :bomb: かと** 思ったけど！
+**一瞬地雷 💣 かと** 思ったけど！
 
-**旨そう！ウマソウ！ :yum:**
+**旨そう！ウマソウ！ 😋**
 
-**UMASOU...!!! :yum: :yum:**
+**UMASOU...!!! 😋 😋**
 
 すごい、 **23時から夜定食** とかやってるんですって！
 
-**素敵・・・！ :two_hearts: :two_hearts:**
+**素敵・・・！ 💕 💕**
 
 ---
 
 **名古屋に旅行** にきたとき
 
-**到着が深夜になっても安心だね！ :bulb:**
+**到着が深夜になっても安心だね！ 💡**
 
 ---
 
@@ -195,7 +195,7 @@ https://jouhou.nagoya/umino-dia/
 
 **名古屋に・・・**
 
-**旅行・・・？？？ :thinking_face: :thinking_face:**
+**旅行・・・？？？ 🤔 🤔**
 
 ---
 
@@ -213,27 +213,27 @@ https://rocketnews24.com/2018/09/06/1112642/
 
 名古屋、 **何もない・・・！！（2018年）**
 
-**うぇ〜〜〜い :metal: :metal:**
+**うぇ〜〜〜い 🤘 🤘**
 
-**うぇ〜〜〜い :metal: :metal:**
+**うぇ〜〜〜い 🤘 🤘**
 
-2連覇だぜ〜〜〜 :v:
+2連覇だぜ〜〜〜 ✌️
 
-**圧倒的だぜ〜〜〜 :muscle: :muscle: :muscle:**
+**圧倒的だぜ〜〜〜 💪 💪 💪**
 
 ---
 
 だが・・・
 
-**逆に考えるんだ・・・！ :two_men_holding_hands:**
+**逆に考えるんだ・・・！ 👬**
 
 **地価もそこまで高くなく、**
 
 **日本のど真ん中** にあるってことは
 
-**日本全国どこでも旅行しやすい場所 :car: :ferry: :rocket:**
+**日本全国どこでも旅行しやすい場所 🚗 ⛴️ 🚀**
 
-だということに・・・！ :bulb: :bulb: :bulb:
+だということに・・・！ 💡 💡 💡
 
 ---
 
@@ -247,7 +247,7 @@ https://www.japan-mfg.jp/content/dam/sitebuilder/rxjp/mfg-japan/documents/2018/j
 
 **ど真ん中を拠点にする生活！**
 
-**最高じゃないか！ :sparkles: :sparkles: :sparkles:**
+**最高じゃないか！ ✨ ✨ ✨**
 
 ---
 
@@ -261,7 +261,7 @@ https://www.japan-mfg.jp/content/dam/sitebuilder/rxjp/mfg-japan/documents/2018/j
 
 https://www.domatsuri.com/overview/
 
-**日本ど真ん中まつり！ :izakaya_lantern:**
+**日本ど真ん中まつり！ 🏮**
 
 やばい！
 
@@ -269,7 +269,7 @@ https://www.domatsuri.com/overview/
 
 すでに **既成事実化** してる・・・！
 
-**なんておそろしい子・・・！ :smiling_imp:**
+**なんておそろしい子・・・！ 😈**
 
 ---
 
@@ -279,25 +279,25 @@ https://www.domatsuri.com/overview/trajectory/
 
 へーすごーい！
 
-結構 **若いお祭り** なのね :baby:
+結構 **若いお祭り** なのね 👶
 
 1999年に学生さんが始めたものが
 
-もう今や **200万人集めるお祭り** :star2:
+もう今や **200万人集めるお祭り** 🌟
 
-なんだって・・・ :tada: :tada: :tada:
+なんだって・・・ 🎉 🎉 🎉
 
-**スゴスギ・・・ :muscle:**
+**スゴスギ・・・ 💪**
 
 ---
 
 お祭りじゃ
 
-**お腹膨れないぞ！ :rage: :rage: :rage:**
+**お腹膨れないぞ！ 😡 😡 😡**
 
 美味いもん・・・！
 
-**美味いもんはいずこに・・・！ :yum:**
+**美味いもんはいずこに・・・！ 😋**
 
 （ぽちぽちぽちー）
 
@@ -307,39 +307,39 @@ https://www.domatsuri.com/overview/trajectory/
 
 https://www.manchinken.com/menu/
 
-**どん！ :boom:**
+**どん！ 💥**
 
-**まんちんけーん！ :kissing_cat:**
+**まんちんけーん！ 😽**
 
 ![うまや](photo16.jpg)
 
 http://www.umaya.co.jp/
 
-**どどん！ :boom:**
+**どどん！ 💥**
 
-**うまやー！ :kissing_cat:**
+**うまやー！ 😽**
 
 ![すがきや](photo17.jpg)
 
 https://www.sugakiya.co.jp/
 
-**どどどん！ :boom:**
+**どどどん！ 💥**
 
-**すがきやー！ :kissing_cat:**
-
-・
+**すがきやー！ 😽**
 
 ・
 
 ・
 
-って、ラーメンばっかじゃないかーい！ :ramen:
+・
+
+って、ラーメンばっかじゃないかーい！ 🍜
 
 **ノンノンノン！**
 
 **すがきやはラーメンではなくすがきや・・・！**
 
-**へりくつ・・・ :smiling_imp:**
+**へりくつ・・・ 😈**
 
 ---
 
@@ -347,7 +347,7 @@ https://www.sugakiya.co.jp/
 
 https://www.yamachan.co.jp/
 
-**どどどどん！ :boom:**
+**どどどどん！ 💥**
 
 **山ちゃんー！**
 
@@ -357,7 +357,7 @@ https://www.yamachan.co.jp/
 
 http://www.kimoya.jp/
 
-**どどどどどん！ :boom:**
+**どどどどどん！ 💥**
 
 **きもやー！**
 
@@ -369,11 +369,11 @@ http://www.kimoya.jp/
 
 なんだと？
 
-**肝屋を・・・知らない・・・？ :thinking_face:**
+**肝屋を・・・知らない・・・？ 🤔**
 
 ---
 
-**説明しよう！ :person_with_blond_hair: (ｷﾘｯ)**
+**説明しよう！ 👱 (ｷﾘｯ)**
 
 **肝屋とは、つまり肝だらけで**
 
@@ -381,17 +381,17 @@ http://www.kimoya.jp/
 
 **コロッケさえも肝でできている**
 
-**肝料理専門店なのだ・・・！ :yum: :yum: :yum:**
+**肝料理専門店なのだ・・・！ 😋 😋 😋**
 
 ---
 
-**:zzz: :zzz: :zzz:**
+**💤 💤 💤**
 
 はっ！！
 
-**妄想グルメ旅は危険すぎる・・・！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**妄想グルメ旅は危険すぎる・・・！ 😈 😈 😈**
 
-そういえば **カレーブログ :curry:** だった・・・
+そういえば **カレーブログ 🍛** だった・・・
 
 さてさて〜？
 
@@ -399,7 +399,7 @@ http://www.kimoya.jp/
 
 ![マップ](photo21.jpg)
 
-**どこで食べましょうかね〜？？ :mag:**
+**どこで食べましょうかね〜？？ 🔍**
 
 ---
 
@@ -409,7 +409,7 @@ http://www.kimoya.jp/
 
 **名古屋港水族館**
 
-なんていいんじゃないでしょうか！ :star2:
+なんていいんじゃないでしょうか！ 🌟
 
 ---
 
@@ -421,7 +421,7 @@ http://www.kimoya.jp/
 
 潜ってるところから見れるやつ〜〜（語彙力〜）
 
-**イルカ見ながらカレーだ！ :fork_and_knife: :yum: :+1:**
+**イルカ見ながらカレーだ！ 🍴 😋 👍**
 
 ---
 
@@ -437,9 +437,9 @@ http://www.kimoya.jp/
 
 **愛知 名古屋コーチンカレー！**
 
-の **完成形ー！ :tada: :tada: :tada:**
+の **完成形ー！ 🎉 🎉 🎉**
 
-わーいやったー :curry:
+わーいやったー 🍛
 
 ---
 
@@ -447,35 +447,35 @@ http://www.kimoya.jp/
 
 おお〜 **ねっとり系だ・・・！**
 
-**旨そう！ :yum:**
+**旨そう！ 😋**
 
 ---
 
 ![カレー](photo25.jpg)
 
-うわあああ〜〜〜！ :tired_face: :tired_face:
+うわあああ〜〜〜！ 😫 😫
 
-もう **我慢できないぞー！ :rage:**
+もう **我慢できないぞー！ 😡**
 
-**いただきまーす！ :pray: :pray: :pray:**
-
----
-
-（パクッ）
-
----
-
-**ほふっ・・・！ :satisfied:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
 （パクッ）
 
+---
+
+**ほふっ・・・！ 😆**
+
+---
+
+（パクッ）
+
 （パクッ）
 
 ---
 
-**うまいうまーい〜〜〜！！！ :satisfied: :satisfied: :satisfied:**
+**うまいうまーい〜〜〜！！！ 😆 😆 😆**
 
 ---
 
@@ -494,7 +494,7 @@ http://www.kimoya.jp/
 
 （ﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘﾌﾘ...）
 
-**・・・雑！ :innocent:**
+**・・・雑！ 😇**
 
 ---
 
@@ -518,4 +518,4 @@ http://www.kimoya.jp/
 
 **愛知 名古屋コーチンカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

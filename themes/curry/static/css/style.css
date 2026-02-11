@@ -3,7 +3,7 @@
  */
 
 body {
-  width: 100vw;
+  width: 100%;
   position: relative;
   margin: 0;
   color: #805000;
@@ -39,6 +39,7 @@ img {
   padding: 0 0.5rem;
   background: rgba(255, 255, 255, 0.7);
 }
+
 @media only screen and (max-width: 768px) {
   .globalheader {
     padding: 0 0.5rem;
@@ -72,7 +73,7 @@ img {
  */
 
 .sitetitle {
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   position: relative;
   z-index: 2;
@@ -83,7 +84,7 @@ img {
   background-attachment: fixed;
 }
 
-.sitetitle > .heading {
+.sitetitle>.heading {
   position: relative;
   z-index: 2;
   margin: 0;
@@ -95,8 +96,9 @@ img {
   text-shadow: 0.125rem 0.125rem 0.25rem #ffc055;
   font-feature-settings: "palt";
 }
+
 @media only screen and (max-width: 768px) {
-  .sitetitle > .heading {
+  .sitetitle>.heading {
     font-size: 1.25rem;
   }
 }
@@ -108,7 +110,7 @@ img {
  */
 
 .singletitle {
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   box-sizing: border-box;
   position: relative;
@@ -122,7 +124,7 @@ img {
   background-attachment: fixed;
 }
 
-.singletitle > .no {
+.singletitle>.no {
   line-height: 1.0;
   color: #ffc055;
   text-shadow: 0.25rem 0.25rem 0.25rem #714700;
@@ -130,14 +132,15 @@ img {
   font-size: 3.5rem;
   font-family: 'Indie Flower', cursive;
 }
+
 @media only screen and (max-width: 768px) {
-  .singletitle > .no {
+  .singletitle>.no {
     text-shadow: 0.125rem 0.125rem 0.125rem #714700;
     font-size: 2rem;
   }
 }
 
-.singletitle > .heading {
+.singletitle>.heading {
   position: relative;
   z-index: 2;
   margin: 0;
@@ -149,17 +152,19 @@ img {
   text-shadow: 0.125rem 0.125rem 0.25rem #ffc055;
   font-feature-settings: "palt";
 }
+
 @media only screen and (max-width: 768px) {
-  .singletitle > .heading {
+  .singletitle>.heading {
     font-size: 1.25rem;
   }
 }
 
-.singletitle > .feast {
+.singletitle>.feast {
   font-size: 3.5rem;
 }
+
 @media only screen and (max-width: 768px) {
-  .singletitle > .feast {
+  .singletitle>.feast {
     font-size: 1.75rem;
   }
 }
@@ -175,6 +180,7 @@ img {
   z-index: 2;
   background: #ffa100;
 }
+
 @media only screen and (max-width: 768px) {
   .articlebox {
     max-width: none;
@@ -245,6 +251,7 @@ img {
   max-width: 33.3%;
   flex: 0 0 33.3%;
 }
+
 @media only screen and (max-width: 768px) {
   .articles .box {
     max-width: none;
@@ -285,6 +292,7 @@ img {
   max-width: 33.3%;
   flex: 0 0 33.3%;
 }
+
 @media only screen and (max-width: 768px) {
   .neighbor-articles .box {
     max-width: none;
@@ -317,40 +325,44 @@ img {
   line-height: 1.4;
 }
 
-.wanted > .box {
+.wanted>.box {
   position: relative;
   background-color: #ffc055;
   border: 2rem solid #ffa000;
 }
+
 @media only screen and (max-width: 768px) {
-  .wanted > .box {
+  .wanted>.box {
     padding: 10vh 10vw;
     font-size: 0.875rem;
   }
 }
+
 @media only screen and (min-width: 769px) {
-  .wanted > .box {
+  .wanted>.box {
     padding: 10vh 10vw;
     font-size: 1.25rem;
   }
 }
 
-.wanted > .box:after {
+.wanted>.box:after {
   content: '';
   position: absolute;
   z-index: 1;
   background: url('/images/icon-curry.svg') no-repeat 50% 50%;
 }
+
 @media only screen and (max-width: 768px) {
-  .wanted > .box:after {
+  .wanted>.box:after {
     width: 1.5rem;
     height: 1.5rem;
     right: 0.35rem;
     bottom: 0.45rem;
   }
 }
+
 @media only screen and (min-width: 769px) {
-  .wanted > .box:after {
+  .wanted>.box:after {
     width: 3rem;
     height: 3rem;
     right: 0.7rem;
@@ -361,11 +373,13 @@ img {
 .wanted h2 {
   margin: 0;
 }
+
 @media only screen and (max-width: 768px) {
   .wanted h2 {
     font-size: 125%;
   }
 }
+
 @media only screen and (min-width: 769px) {
   .wanted h2 {
     font-size: 150%;
@@ -409,18 +423,20 @@ img {
 .article {
   background: #ffc055;
 }
+
 @media only screen and (max-width: 768px) {
   .article {
     padding: 2rem 0;
   }
 }
+
 @media only screen and (min-width: 769px) {
   .article {
     padding: 8rem 4rem;
   }
 }
 
-.article > .box {
+.article>.box {
   width: 80vw;
   min-height: 1000px;
   box-sizing: border-box;
@@ -429,15 +445,17 @@ img {
   word-break: break-all;
   overflow-wrap: break-word;
 }
+
 @media only screen and (max-width: 768px) {
-  .article > .box {
+  .article>.box {
     width: 85vw;
     padding: 1rem;
     font-size: 1rem;
   }
 }
+
 @media only screen and (min-width: 769px) {
-  .article > .box {
+  .article>.box {
     max-width: 800px;
     padding: 3rem 2rem;
     font-size: 1.5rem;
@@ -461,7 +479,7 @@ img {
   margin: 3rem 0;
 }
 
-.article p > img {
+.article p>img {
   margin: 0;
 }
 

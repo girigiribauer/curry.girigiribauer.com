@@ -8,21 +8,21 @@ draft: false
 slug: 9
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**おたよりが、きているよ！ :email:**
+**おたよりが、きているよ！ 📧**
 
 えーっと、なになに？
 
 ---
 
-「 **ホアジャオ** ってなんですか？ :baby:」
+「 **ホアジャオ** ってなんですか？ 👶」
 
-「 **おいしいんですか？ :baby:** 」
+「 **おいしいんですか？ 👶** 」
 
 ---
 
 なるほどー！
 
-きみはまだ、 **ホアジャオ** を知らないんだね！ :eyes: :eyes: :eyes:
+きみはまだ、 **ホアジャオ** を知らないんだね！ 👀 👀 👀
 
 ホアジャオは
 
@@ -36,21 +36,21 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 色んなものに振りかけると
 
-**絶対おいしいゾ！ :star2: :star2: :star2:**
+**絶対おいしいゾ！ 🌟 🌟 🌟**
 
-**パパやママにおねだりしてみてね！ :sunglasses:**
+**パパやママにおねだりしてみてね！ 😎**
 
 ---
 
 さてさて！
 
-**今日のカレーは何かなー？ :man_with_turban:**
+**今日のカレーは何かなー？ 👳‍♂️**
 
 ---
 
 ![パッケージ](photo01.jpg)
 
-**パンパカパーン！ :tada: :tada: :tada:**
+**パンパカパーン！ 🎉 🎉 🎉**
 
 **土佐ジローカレー！**
 
@@ -62,9 +62,9 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![トサカ](photo02.jpg)
 
-**ででんっ！！ :chicken:**
+**ででんっ！！ 🐔**
 
-**ﾄﾞﾔｧ...! :chicken: :chicken: :chicken:**
+**ﾄﾞﾔｧ...! 🐔 🐔 🐔**
 
 ---
 
@@ -76,7 +76,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![バックショット](photo03.jpg)
 
-**Oh, Sexy Cute...!!! :sparkling_heart: :sparkling_heart: :sparkling_heart:**
+**Oh, Sexy Cute...!!! 💖 💖 💖**
 
 ---
 
@@ -88,7 +88,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 お、おまえ・・・
 
-**次郎** じゃなかったのか・・・！ :sweat_smile:
+**次郎** じゃなかったのか・・・！ 😅
 
 ---
 
@@ -96,7 +96,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 土佐ジローを専門に出してるお店、
 
-**あるんだねえ〜 :smiley:**
+**あるんだねえ〜 😃**
 
 （ぽちっ）
 
@@ -110,7 +110,7 @@ http://tosajiro.com/inn/stay.html
 
 その『 **風景の味がする** 』ってキャッチコピー
 
-**ずるーい！ :stuck_out_tongue_closed_eyes:**
+**ずるーい！ 😝**
 
 ---
 
@@ -120,7 +120,7 @@ http://tosajiro.com/inn/stay.html
 
 やっぱり
 
-**ずるーい！ :stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes:**
+**ずるーい！ 😝 😝 😝**
 
 ---
 
@@ -130,11 +130,11 @@ http://tosajiro.com/inn/stay.html
 
 **うまいやつやーん！！！**
 
-**新鮮じゃないと食えないやつ！ :yum: :yum: :yum:**
+**新鮮じゃないと食えないやつ！ 😋 😋 😋**
 
-じゅるりー :yum:
+じゅるりー 😋
 
-**じゅるりじゅるりー :yum:**
+**じゅるりじゅるりー 😋**
 
 ---
 
@@ -142,17 +142,17 @@ http://tosajiro.com/inn/stay.html
 
 あー、これ **宿泊** もやってんの？
 
-**あーこれ絶対やばいやつぅー！ :rage:**
+**あーこれ絶対やばいやつぅー！ 😡**
 
-やばい！ :rage:
+やばい！ 😡
 
-**これはやば〜〜〜い！！！ :rage: :rage: :rage:**
+**これはやば〜〜〜い！！！ 😡 😡 😡**
 
 ---
 
 ![龍馬](photo07.jpg)
 
-**やばいぜよ・・・！！！ :smiling_imp:**
+**やばいぜよ・・・！！！ 😈**
 
 ---
 
@@ -160,7 +160,7 @@ http://tosajiro.com/inn/stay.html
 
 高知と言えば、
 
-**坂本龍馬だよね！！ :sparkles: :sparkles:**
+**坂本龍馬だよね！！ ✨ ✨**
 
 ---
 
@@ -168,7 +168,7 @@ http://tosajiro.com/inn/stay.html
 
 それにまつわるもの
 
-あるのかなあ？ :thinking_face:
+あるのかなあ？ 🤔
 
 ---
 
@@ -180,17 +180,17 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 **龍馬（わし）の水ぜよ・・・！**
 
-**:thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔**
 
 ---
 
-**龍馬と書いて、わし・・・？ :thinking_face:**
+**龍馬と書いて、わし・・・？ 🤔**
 
 ---
 
 ![龍馬](photo07.jpg)
 
-**わからんぜよ・・・！！！ :thinking_face:**
+**わからんぜよ・・・！！！ 🤔**
 
 ---
 
@@ -202,9 +202,9 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ![龍馬](photo07.jpg)
 
-**水分と塩分は大事ぜよ・・・！ :sweat:**
+**水分と塩分は大事ぜよ・・・！ 😓**
 
-**なんでも末尾に「ぜよ」ってつければいいってもんじゃないぜよ・・・！ :boom: :boom: :boom:**
+**なんでも末尾に「ぜよ」ってつければいいってもんじゃないぜよ・・・！ 💥 💥 💥**
 
 ---
 
@@ -212,13 +212,13 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 じゃなかった、
 
-**食べるぞー！ :curry: :fork_and_knife: :yum:**
+**食べるぞー！ 🍛 🍴 😋**
 
 ---
 
 今日はどこにしようかなー？
 
-**なんか良い場所ないかなー？ :mag:**
+**なんか良い場所ないかなー？ 🔍**
 
 （ぽちっ）
 
@@ -234,13 +234,13 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 **色んなお店がたくさん、**
 
-**くっついてるところでしょ！ :beer:**
+**くっついてるところでしょ！ 🍺**
 
 ---
 
 いきたい！
 
-**いきたいいきたい、いきたいぞー！ :sunglasses:**
+**いきたいいきたい、いきたいぞー！ 😎**
 
 ---
 
@@ -248,7 +248,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 おおーなるほどー。
 
-**高知城の近く** にあるのかあ :thinking_face:
+**高知城の近く** にあるのかあ 🤔
 
 **よさこい祭り** も
 
@@ -258,13 +258,13 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ![ひろめ市場2](photo12.jpg)
 
-**うほほほー！ :beer:**
+**うほほほー！ 🍺**
 
 ---
 
 ![ひろめ市場3](photo13.jpg)
 
-**うほほほー！！ :beers: :beers: :beers:**
+**うほほほー！！ 🍻 🍻 🍻**
 
 よーし **ここで飲もうぜ！**
 
@@ -272,7 +272,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ![龍馬](photo07.jpg)
 
-**飲もうぜよ・・・！！ :beers: :beers: :beers:**
+**飲もうぜよ・・・！！ 🍻 🍻 🍻**
 
 ---
 
@@ -286,9 +286,9 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**じゃじゃじゃーん！！！ :tada: :tada: :tada:**
+**じゃじゃじゃーん！！！ 🎉 🎉 🎉**
 
-**ふっふーぅ！ :star2: :star2: :star2:**
+**ふっふーぅ！ 🌟 🌟 🌟**
 
 ---
 
@@ -296,7 +296,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 見た目はザ・カレーって感じで
 
-**イイ・・・！ :+1: :+1: :+1:**
+**イイ・・・！ 👍 👍 👍**
 
 ---
 
@@ -306,15 +306,15 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 もうたまら〜〜〜ん！
 
-目の前の **カレー :curry:** に
+目の前の **カレー 🍛** に
 
-**釘付けだー！ :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**釘付けだー！ 😻 😻 😻**
 
 ---
 
 では、生産者に感謝して〜
 
-**いただきまーす！ :pray: :pray: :pray:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
@@ -322,7 +322,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ---
 
-**おお〜っ！ :cupid:**
+**おお〜っ！ 💘**
 
 ---
 
@@ -332,7 +332,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ---
 
-**うまいぜよ〜〜〜！！！ :satisfied: :satisfied: :satisfied:**
+**うまいぜよ〜〜〜！！！ 😆 😆 😆**
 
 ---
 
@@ -355,7 +355,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 **ハッピーパウダー、ホアジャオ**
 
-に決まってるじゃないかー！ :sparkles: :sparkles: :sparkles:
+に決まってるじゃないかー！ ✨ ✨ ✨
 
 ---
 
@@ -373,7 +373,7 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 ![ホアジャオ](photo16.jpg)
 
-**Let's Powder Time...! :innocent: :innocent: :innocent:**
+**Let's Powder Time...! 😇 😇 😇**
 
 （ふりふりふりふり・・・）
 
@@ -381,4 +381,4 @@ https://web.ako-kasei.co.jp/PR/washinomizu/
 
 **高知 土佐ジローカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**

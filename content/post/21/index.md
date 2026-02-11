@@ -8,7 +8,7 @@ draft: false
 slug: 21
 tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー"]
 ---
-**カレー前線北上中！ :cherry_blossom: :cherry_blossom: :cherry_blossom:**
+**カレー前線北上中！ 🌸 🌸 🌸**
 
 ---
 
@@ -16,17 +16,17 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 とうとう **大阪** まで
 
-**きちゃったぜ〜〜〜 :sunglasses:**
+**きちゃったぜ〜〜〜 😎**
 
 ---
 
-**うぇ〜〜〜〜 :train: :train: :train:**
+**うぇ〜〜〜〜 🚋 🚋 🚋**
 
 ---
 
-**わ〜〜〜 :barber: :barber: :barber:**
+**わ〜〜〜 💈 💈 💈**
 
-**わ〜わ〜〜〜 :barber: :barber: :barber:**
+**わ〜わ〜〜〜 💈 💈 💈**
 
 ---
 
@@ -34,7 +34,7 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 ![乳首ドリル](photo01.jpg)
 
-**乳首ドリル！ :barber:**
+**乳首ドリル！ 💈**
 
 **せーへんのかーい！**
 
@@ -44,27 +44,27 @@ tags: ["47都道府県のご当地カレーシリーズ", "レトルトカレー
 
 https://www.tokyo-sports.co.jp/entame/494081/attachment/%e5%90%89%e7%94%b0%e8%a3%95/
 
-何この **乳首ドリル光線・・・ :barber: :sparkles:**
+何この **乳首ドリル光線・・・ 💈 ✨**
 
-**パワー :muscle:** を感じる・・・！
+**パワー 💪** を感じる・・・！
 
 ---
 
 今日のカレーは **これっ！**
 
-**しゅぱっ！ :rocket:**
+**しゅぱっ！ 🚀**
 
 ---
 
 ![ラーメン](photo03.jpg)
 
-**大阪ブラックー！ :ramen: :black_joker:**
+**大阪ブラックー！ 🍜 🃏**
 
 ---
 
 ---
 
-**カレー :curry: たべへんのかーい！**
+**カレー 🍛 たべへんのかーい！**
 
 ---
 
@@ -76,13 +76,13 @@ https://www.tokyo-sports.co.jp/entame/494081/attachment/%e5%90%89%e7%94%b0%e8%a3
 
 昔大阪で食べた
 
-**ラーメン画像** を出してしまった〜 :ramen:
+**ラーメン画像** を出してしまった〜 🍜
 
 ---
 
-うっかり〜 :stuck_out_tongue_closed_eyes:
+うっかり〜 😝
 
-**うっかり〜〜！ :stuck_out_tongue_closed_eyes: :stuck_out_tongue_closed_eyes:**
+**うっかり〜〜！ 😝 😝**
 
 ---
 
@@ -96,33 +96,33 @@ http://king-emon.jp/
 
 大阪に寄ったときには
 
-**また絶対行っちゃうんだからね！ :rage:**
+**また絶対行っちゃうんだからね！ 😡**
 
 ---
 
 さてさて〜
 
-**今日のカレー :curry: は〜？**
+**今日のカレー 🍛 は〜？**
 
 ---
 
 ![パッケージ](photo06.jpg)
 
-**はいっ！ :open_hands:**
+**はいっ！ 👐**
 
-**大阪 せんば自由軒の混ぜカレー！ :tada:**
+**大阪 せんば自由軒の混ぜカレー！ 🎉**
 
 おおーっ！
 
 なんか美味しいお店って聞いたことある！
 
-ついこの前も食べてみて！って言われたゾ！ :yum:
+ついこの前も食べてみて！って言われたゾ！ 😋
 
 ---
 
 わくわくー！
 
-**わくわくーわくわくー！ :yum:**
+**わくわくーわくわくー！ 😋**
 
 ---
 
@@ -132,19 +132,19 @@ http://king-emon.jp/
 
 ![バックショット](photo07.jpg)
 
-**ババン！ :boom:**
+**ババン！ 💥**
 
-Oh, Diamond Sexy...!!! :sparkling_heart: :gem: :sparkling_heart: :gem: :sparkling_heart:
+Oh, Diamond Sexy...!!! 💖 💎 💖 💎 💖
 
 ---
 
 しかしまだ、この時は
 
-**思いもよらない罠 :bomb:** が
+**思いもよらない罠 💣** が
 
 仕組まれていることに
 
-**気づきもしないのだった・・・！！ :crystal_ball:**
+**気づきもしないのだった・・・！！ 🔮**
 
 ---
 
@@ -170,11 +170,11 @@ Oh, Diamond Sexy...!!! :sparkling_heart: :gem: :sparkling_heart: :gem: :sparklin
 
 **超有名店** なのかー？
 
-知らなかったぜ〜〜 :dizzy_face: :zzz:
+知らなかったぜ〜〜 😵 💤
 
 大阪・難波にある！って書いてあるぞ〜
 
-**んんっ？ :thinking_face:**
+**んんっ？ 🤔**
 
 ---
 
@@ -186,7 +186,7 @@ Oh, Diamond Sexy...!!! :sparkling_heart: :gem: :sparkling_heart: :gem: :sparklin
 
 よく分からないまま
 
-今まで **謎に包まれてたんだぞ :thinking_face:**
+今まで **謎に包まれてたんだぞ 🤔**
 
 ---
 
@@ -194,9 +194,9 @@ Oh, Diamond Sexy...!!! :sparkling_heart: :gem: :sparkling_heart: :gem: :sparklin
 
 **「なんば」と「なにわ」** って
 
-**どう違うんですかー？ :baby:**
+**どう違うんですかー？ 👶**
 
-ふむふむ？そうそう :grin:
+ふむふむ？そうそう 😁
 
 （ぽちっ）
 
@@ -208,11 +208,11 @@ Oh, Diamond Sexy...!!! :sparkling_heart: :gem: :sparkling_heart: :gem: :sparklin
 >
 > このなにわも、難波と書くことがあります
 
-**わかったようでわからーん！w :innocent:**
+**わかったようでわからーん！w 😇**
 
 大阪の人！
 
-**正解を教えてくれよな！ :+1:**
+**正解を教えてくれよな！ 👍**
 
 （なんなら現地で！）
 
@@ -224,13 +224,13 @@ https://www.azami-house.com/aruaru.html
 
 **ここで唐突の大阪あるあるー！**
 
-**どんどんぱふぱふー！ :confetti_ball: :tada:**
+**どんどんぱふぱふー！ 🎊 🎉**
 
 > 基本的には2回言う
 >
 > テンションあがったら4回言う
 
-**盛ってる盛ってる！ :sparkles: :sparkles:**
+**盛ってる盛ってる！ ✨ ✨**
 
 ---
 
@@ -240,7 +240,7 @@ https://www.azami-house.com/aruaru.html
 
 よく聞くんだよなあ〜
 
-**わからん〜 :thinking_face: :thinking_face: :thinking_face:**
+**わからん〜 🤔 🤔 🤔**
 
 普通に電気関連の会社じゃあないの？
 
@@ -252,9 +252,9 @@ https://www.azami-house.com/aruaru.html
 
 https://www.ksdh.or.jp/web-movie/kansaijin/
 
-**うほっ！ :panda_face:**
+**うほっ！ 🐼**
 
-**なんなんだ :scream: :scream: :scream:**
+**なんなんだ 😱 😱 😱**
 
 この **関西あるあるが凝縮**
 
@@ -274,7 +274,7 @@ https://www.ksdh.or.jp/web-movie/kansaijin/
 
 こういうのに **条件反射** してしまうのか
 
-**危険だ〜〜〜！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**危険だ〜〜〜！ 😈 😈 😈**
 
 かんさい〜でんき **ほ〜あんきょ〜かい〜♪**
 
@@ -286,7 +286,7 @@ https://www.ksdh.or.jp/web-movie/kansaijin/
 >
 > KYK〜♪
 
-ってなあに？ :thinking_face:
+ってなあに？ 🤔
 
 ---
 
@@ -296,11 +296,11 @@ https://www.tonkatu-kyk.co.jp/tonkatu
 
 おお〜
 
-**地元のおいしいとんかつ・・・！ :pig: :pig: :pig:**
+**地元のおいしいとんかつ・・・！ 🐷 🐷 🐷**
 
-ああ〜 :yum:
+ああ〜 😋
 
-**こういうのしゅき〜 :heartpulse: :heartpulse: :heartpulse:**
+**こういうのしゅき〜 💗 💗 💗**
 
 ---
 
@@ -318,9 +318,9 @@ https://www.tonkatu-kyk.co.jp/tonkatu
 
 https://www.chitose-nikusui.com/
 
-**にくしゅい〜〜〜 :heart_eyes_cat: :heart_eyes_cat: :heart_eyes_cat:**
+**にくしゅい〜〜〜 😻 😻 😻**
 
-ごいりょく〜 :kissing_cat: :kissing_cat: :kissing_cat:
+ごいりょく〜 😽 😽 😽
 
 ---
 
@@ -332,7 +332,7 @@ https://www.chitose-nikusui.com/
 
 だぞ！
 
-この公式 **テストに出るぞー！ :100:**
+この公式 **テストに出るぞー！ 💯**
 
 ---
 
@@ -340,11 +340,11 @@ https://www.chitose-nikusui.com/
 
 うまいもんの妄想旅
 
-**いつも脱線して危険すぎる〜！ :smiling_imp: :smiling_imp: :smiling_imp:**
+**いつも脱線して危険すぎる〜！ 😈 😈 😈**
 
 ---
 
-**カレー食うぞー！ :curry:**
+**カレー食うぞー！ 🍛**
 
 普通に考えたら
 
@@ -352,7 +352,7 @@ https://www.chitose-nikusui.com/
 
 今日は趣向を凝らして
 
-**ちょっと違うところで食べちゃうぞ！ :fork_and_knife: :yum: :curry:**
+**ちょっと違うところで食べちゃうぞ！ 🍴 😋 🍛**
 
 ---
 
@@ -360,7 +360,7 @@ https://www.chitose-nikusui.com/
 
 大阪！
 
-こうしてみると、 **意外と縦に長い！ :ramen:**
+こうしてみると、 **意外と縦に長い！ 🍜**
 
 ---
 
@@ -368,11 +368,11 @@ https://www.chitose-nikusui.com/
 
 **枚方（ひらかた）・・・**
 
-なんだかとっても気になる・・・ :thinking_face:
+なんだかとっても気になる・・・ 🤔
 
 ---
 
-**どれどれ〜？ :mag:**
+**どれどれ〜？ 🔍**
 
 （ぽちっ）
 
@@ -384,9 +384,9 @@ https://www.chitose-nikusui.com/
 
 ここが噂に聞く
 
-**ひらかたパーク！ :circus_tent:**
+**ひらかたパーク！ 🎪**
 
-通称 **ひらぱー** かあ！ :circus_tent: :circus_tent: :circus_tent:
+通称 **ひらぱー** かあ！ 🎪 🎪 🎪
 
 ---
 
@@ -402,21 +402,21 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 ・
 
-**:thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔**
 
 ---
 
 ![ひらぱー](photo23.jpg)
 
-**おお〜〜！！！ :star2: :star2: :star2:**
+**おお〜〜！！！ 🌟 🌟 🌟**
 
-観覧車！ **景色最高 :sparkles: じゃないかあ！**
+観覧車！ **景色最高 ✨ じゃないかあ！**
 
 ひらぱーの観覧車で
 
 自由軒のカレーを食う・・・！
 
-**なんという圧倒的自由・・・！ :monkey:**
+**なんという圧倒的自由・・・！ 🐒**
 
 ---
 
@@ -430,15 +430,15 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 ![フライパンで調理の記述](photo08.jpg)
 
-:thinking_face:
+🤔
 
-:thinking_face: :thinking_face:
+🤔 🤔
 
-**:thinking_face: :thinking_face: :thinking_face:**
+**🤔 🤔 🤔**
 
 ---
 
-**ど、どゆこと・・・！？ :fearful: :fearful: :fearful:**
+**ど、どゆこと・・・！？ 😨 😨 😨**
 
 ---
 
@@ -460,7 +460,7 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 **・・・とは限らない！**
 
-**固定観念の破壊・・・！ :boom: :boom: :boom:**
+**固定観念の破壊・・・！ 💥 💥 💥**
 
 ---
 
@@ -468,13 +468,13 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 **追加で必要** らしい・・・！
 
-**き、今日は食えない・・・！！ :sob: :sob: :sob:**
+**き、今日は食えない・・・！！ 😭 😭 😭**
 
 ---
 
 ここにきて！
 
-**初の1日お預け・・・！ :broken_heart: :broken_heart: :broken_heart:**
+**初の1日お預け・・・！ 💔 💔 💔**
 
 ---
 
@@ -482,83 +482,83 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 日を改めて！
 
-**いくさの準備は整ったり〜！ :zap: :zap: :zap:**
+**いくさの準備は整ったり〜！ ⚡ ⚡ ⚡**
 
-**るーるーるーるー！！！ :rage: :rage: :rage:**
+**るーるーるーるー！！！ 😡 😡 😡**
 
 ---
 
-**こっちの通りに作っていくぞ！ :muscle: :muscle: :muscle:**
+**こっちの通りに作っていくぞ！ 💪 💪 💪**
 
 ![調理法](photo24.jpg)
 
-カレールーを軽くいためて！ :curry:
+カレールーを軽くいためて！ 🍛
 
-ご飯を混ぜて！ :rice:
+ご飯を混ぜて！ 🍚
 
-**盛り付け！ :curry: :curry: :curry:**
+**盛り付け！ 🍛 🍛 🍛**
 
 ---
 
 ![カレールーをいためる](photo25.jpg)
 
-**いため〜の :curry:**
+**いため〜の 🍛**
 
 ---
 
 ![ご飯を混ぜる](photo26.jpg)
 
-**まぜ〜の :rice:**
+**まぜ〜の 🍚**
 
 ---
 
 ![物足りなさ](photo27.jpg)
 
-**もりつけ〜の！ :curry:**
+**もりつけ〜の！ 🍛**
 
-むー :thinking_face:
+むー 🤔
 
-なんだか若干の物足りなさ :thinking_face: :thinking_face: :thinking_face:
+なんだか若干の物足りなさ 🤔 🤔 🤔
 
 ---
 
 ![卵とウスターソース](photo28.jpg)
 
-**そこにこいつだー！ :egg:**
+**そこにこいつだー！ 🥚**
 
 ---
 
 ![カレーとパッケージ](heroimage.jpg)
 
-**じゃじゃーん！！ :tada: :tada: :tada:**
+**じゃじゃーん！！ 🎉 🎉 🎉**
 
-1日延期ののち、ようやく **完成！ :confetti_ball:**
+1日延期ののち、ようやく **完成！ 🎊**
 
 ---
 
-**やったー！ :crown:**
+**やったー！ 👑**
 
-**わ〜〜〜 :barber: :barber: :barber:**
+**わ〜〜〜 💈 💈 💈**
 
-**わ〜わ〜〜〜 :barber: :barber: :barber:**
+**わ〜わ〜〜〜 💈 💈 💈**
 
-**まぜまぜしたい・・・！ :open_hands:**
+**まぜまぜしたい・・・！ 👐**
 
 ---
 
 ![まぜまぜしたい](photo29.jpg)
 
-**まぜまぜしたい・・・！ :open_hands: :open_hands:**
+**まぜまぜしたい・・・！ 👐 👐**
 
-**まぜまぜしたい・・・！ :fork_and_knife: :rage: :fork_and_knife:**
+**まぜまぜしたい・・・！ 🍴 😡 🍴**
 
-もう1日待たされて **我慢できないよう！ :tired_face: :tired_face: :tired_face:**
+もう1日待たされて **我慢できないよう！ 😫 😫 😫**
 
 ---
 
 生産者に感謝して〜
 
-**いただきまーす！ :pray: :pray: :pray:**
+**いただきまーす！ 🙏 🙏 🙏**
 
 ---
 
@@ -566,7 +566,7 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 ---
 
-**もぐっ・・・！ :flushed:**
+**もぐっ・・・！ 😳**
 
 ---
 
@@ -576,7 +576,7 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 ---
 
-**うまいぞー！！！ :satisfied: :satisfied: :satisfied:**
+**うまいぞー！！！ 😆 😆 😆**
 
 ---
 
@@ -590,13 +590,13 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 でも **ライスを混ぜて調理する** とは
 
-**盲点だったぜ・・・ :eyes:**
+**盲点だったぜ・・・ 👀**
 
 ---
 
 レトルトだと思って食べようとしたら
 
-**いつのまにか調理させられていた :fork_and_knife:**
+**いつのまにか調理させられていた 🍴**
 
 レトルトカレー界の **叙述トリック・・・**
 
@@ -610,10 +610,10 @@ http://www.hirakatapark.co.jp/hirapar_niisan/
 
 せ、せんせーの出番が・・・！！
 
-**ﾎｱ〜〜〜〜 :innocent: :innocent: :innocent:**
+**ﾎｱ〜〜〜〜 😇 😇 😇**
 
 ---
 
 **大阪 せんば自由軒の混ぜカレー**
 
-**おいしゅうございました！ :pray: :pray: :pray:**
+**おいしゅうございました！ 🙏 🙏 🙏**
